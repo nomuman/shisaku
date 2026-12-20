@@ -1,10 +1,12 @@
 # SHISAKU
 
-**人類の叡智を、AIの判断力に。**　[English](README.md)
+[English](README.md) · [レビューの全文](examples/reading/out/report.md) · [採点の内訳](examples/reading/ballots.json)
 
-読書アプリで5分のタイマーが鳴った瞬間、読みかけの段落に「読了」と記録された。時間が過ぎたことから、どこまで読んだと判断できるだろう。読者自身がその記録を訂正できるだろうか。
+**5分経ったら、読みかけのページも「読了」にしていい？**
 
-SHISAKU は、哲学者や表現者の思想を手がかりに、同じ企画や画面を複数の視点から検討します。名前は「思索」と「試作」に由来します。[英語の実行例](examples/reading/out/report.md)では、デカルトとスピノザの視点から、時間の記録と読了の判断を分ける改善案が出ました。
+あと2段落を残してタイマーが鳴る。前のページには戻れるのに、読了の記録は取り消せない。読書アプリを題材にした[作例](examples/reading/out/report.md)では、5分の合図は残し、「読み続ける」「読了にして進む」を読者が選び、後から取り消せるようにする案が出ました。
+
+SHISAKU は、哲学者や表現者の考え方を手がかりに企画や画面を検討するスキルです。各レビュアーが判断の根拠を示し、異なる意見と照らし合わせて、次に試すことを提案します。
 
 ## 導入
 
@@ -42,9 +44,12 @@ Aは本人の記述、Bは間接資料、Cは研究者の解釈、Dは現代へ�
 ## 作例を再生する
 
 ```sh
-python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out out/reading
+mkdir -p out
+folder=$(mktemp -d out/reading.XXXXXX) &&
+  python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out "$folder" &&
+  printf '%s\n' "$folder/report.html"
 ```
 
-同梱した結果からHTML、Markdown、JSONを生成します。読書アプリは架空の題材です。実行済みの点検と今後の検証は[検証記録](docs/validation.md)にまとめました。700問は採点用の問題数であり、正答数を表しません。
+リポジトリの先頭で実行し、最後に表示されたパスのHTMLを開いてください。実行ごとに `out/` 配下に新しいフォルダを作るので、前の結果も残ります。架空の読書アプリについて同梱の採点結果を再計算し、HTML・Markdown・JSONを生成します。実行済みの点検と今後の検証は[検証記録](docs/validation.md)にまとめました。700問は採点用の問題数であり、正答数を表しません。
 
 [出典と利用条件](docs/sources.md) · [評者の追加](skills/shisaku/references/contributing.md) · [MITライセンス](LICENSE)

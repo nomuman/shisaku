@@ -7,7 +7,10 @@ Run these offline from the root with Python 3.10 or later.
 ```sh
 python3 -B skills/shisaku/scripts/shisaku.py validate
 python3 -B -m unittest discover -s tests -v
-python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out out/replay
+mkdir -p out
+folder=$(mktemp -d out/reading.XXXXXX) &&
+  python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out "$folder" &&
+  printf '%s\n' "$folder/report.html"
 ```
 
 The development preview passed the structural validator and 29 automated tests in Python 3.12. The catalog has 14 perspectives, 115 passage or scholarship records, 90 concepts and 700 prompts. Structural validation cannot establish historical accuracy. Review the [source policy](sources.md).
