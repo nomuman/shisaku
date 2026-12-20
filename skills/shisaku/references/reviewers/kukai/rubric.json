@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "What does a single cue mean? / 一つの合図が何を意味するか",
+    "max": 20,
+    "source": "syllable",
+    "test": "High when one cue identifies the actual transition. Low when an attempt sounds like completion. / 実際の変化を言い当てられれば高く、試行が完了に聞こえれば低い。"
+  },
+  {
+    "criterion": "Timing and distinction / 長短や間で区別できるか",
+    "max": 20,
+    "source": "inflection",
+    "test": "High if users distinguish two states at normal speed. Low if a delay or rhythm makes them interchangeable. / 通常の速さで区別できれば高く、遅延やリズムで取り違えれば低い。"
+  },
+  {
+    "criterion": "Agreement across senses / 感覚ごとの手掛かりが整合するか",
+    "max": 20,
+    "source": "objects",
+    "test": "High if available channels support the same decision separately and together. Low if a vibration contradicts the label. / 各経路でも併用時でも判断が一致すれば高く、振動が表示と矛盾すれば低い。"
+  },
+  {
+    "criterion": "Action, words and attention / 動作・言葉・注意がかみ合うか",
+    "max": 20,
+    "source": "practice",
+    "test": "High when action and wording let people attend to the intended result. Low when the required movement obscures it. / 操作と言葉が結果への注意を支えれば高く、手の動きで結果が隠れれば低い。"
+  },
+  {
+    "criterion": "Interpretations in context / 状況による受け取り方の差に対応するか",
+    "max": 20,
+    "source": "discernment",
+    "test": "High if different audiences can check and correct a reading. Low if a plausible misreading persists without recourse. / 異なる利用者が読みを確かめ直せれば高く、誤解を直せないままなら低い。"
+  }
+]

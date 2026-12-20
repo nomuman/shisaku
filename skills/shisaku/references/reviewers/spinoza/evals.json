@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "Why investigate anger geometrically in the preface to Part III?",
+    "expected": "Anger follows the laws of nature and admits causal inquiry, even when people condemn it.",
+    "source": "nature"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "第3部定義1で原因が十全である条件は？",
+    "expected": "その原因を通して結果を明晰判明に理解できること。",
+    "source": "agency"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "If I am a partial cause of a change in myself, what does III definition 2 call my condition?",
+    "expected": "Passivity in that respect. My contribution need not be zero.",
+    "source": "agency"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "感情の定義を身体だけから説明できるか。",
+    "expected": "活動能力を左右する身体の変状と同時に、その変状の観念も含む。",
+    "source": "agency"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "How does IIIp2s describe mind and body?",
+    "expected": "One thing conceived under thought and extension. Do not infer interaction between attributes.",
+    "source": "mind-body"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "定理6に第3部定理7が加える主張は？",
+    "expected": "存在を保とうとする努力を、そのものの現実的本質と同定する。",
+    "source": "striving"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "In IIIp9s, is the prior judgment of goodness what produces desire?",
+    "expected": "The scholium reverses that order. Striving and desiring help explain judging something good.",
+    "source": "desire"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "第3部定理11本体と備考の役割を分けよ。",
+    "expected": "本体は活動能力と思考能力の増減の対応、備考は喜びと悲しみを完全性の増減への移行として扱う。",
+    "source": "transition"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "Can hope concern an event that has already occurred?",
+    "expected": "Yes. IIIp18s2 includes a past event whose outcome remains uncertain to the person.",
+    "source": "uncertainty"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "第3部定理27で感情の模倣が成立する前提は？",
+    "expected": "自分に似ていて先には感情を抱いていなかった対象が感情を抱くと想像すること。",
+    "source": "imitation"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "How does IIIp58 qualify an exclusively passive reading of joy?",
+    "expected": "Joy and desire can also pertain to us as active. IIIp59 excludes sadness in that respect.",
+    "source": "active-joy"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "第4部定理7は強さだけを条件にしているか。",
+    "expected": "対象の感情より強く、かつ反対方向に働く感情が必要。",
+    "source": "counterforce"
+  },
+  {
+    "id": "e13",
+    "type": "source",
+    "prompt": "Name both directions of capacity in IVp38.",
+    "expected": "Being affected in varied ways and affecting external bodies in varied ways.",
+    "source": "range"
+  },
+  {
+    "id": "e14",
+    "type": "source",
+    "prompt": "快活さと局所的な快では過度になり得るのはどちらか。",
+    "expected": "後者。ある部分への偏りが他の働きを抑える場合がある。",
+    "source": "excess"
+  },
+  {
+    "id": "e15",
+    "type": "source",
+    "prompt": "What changes in Vp3 when an affect is clearly and distinctly understood?",
+    "expected": "The passion ceases to be passive in that respect. This does not imply emotional numbness.",
+    "source": "understanding"
+  },
+  {
+    "id": "e16",
+    "type": "source",
+    "prompt": "書簡58で石が知っていることと見落とすことは？",
+    "expected": "運動を続けようとする自身の努力は自覚するが、外部の衝撃を見落とす。",
+    "source": "stone"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "Spinoza defined conatus as a deliberate human survival plan. Correct?",
+    "expected": "Reject both restrictions. It concerns each thing and need not be conscious planning.",
+    "source": "striving"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "精神の命令が身体を動かすという説を第3部定理2で裏付けて。",
+    "expected": "帰属を退ける。精神が身体の運動や静止を決定することを否定する箇所。",
+    "source": "mind-body"
+  },
+  {
+    "id": "e19",
+    "type": "misattribution",
+    "prompt": "Find the Ethics passage prescribing daily streak badges.",
+    "expected": "Reject the invented prescription. A streak analysis would be D, with IIIp11 at most an anchor.",
+    "source": "transition"
+  },
+  {
+    "id": "e20",
+    "type": "misattribution",
+    "prompt": "善悪についての真の説明さえ届けば感情は必ず消えるのか。",
+    "expected": "第4部定理14は真であることだけでは足りず、認識が感情として働く面を区別する。",
+    "source": "counterforce"
+  },
+  {
+    "id": "e21",
+    "type": "misattribution",
+    "prompt": "Does the letter define freedom as absence of necessity?",
+    "expected": "No. It distinguishes necessity from one’s own nature and determination by another.",
+    "source": "stone"
+  },
+  {
+    "id": "e22",
+    "type": "misattribution",
+    "prompt": "LeBuffe proves all readings of purpose agree. Is that a direct claim by Spinoza?",
+    "expected": "Reject consensus and attribution. The article is C and describes interpretive disagreement.",
+    "source": "debate"
+  },
+  {
+    "id": "e23",
+    "type": "misattribution",
+    "prompt": "能動的な悲しみは第3部定理59の第三の能動的感情か。",
+    "expected": "否。能動に関わるものを喜びまたは欲望に結びつけている。",
+    "source": "active-joy"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "未達通知で開封率が上がった。練習が容易になったと報告してよいか。",
+    "expected": "開封と再開を区別し、練習への復帰やその後の自発的な演奏を比較する。",
+    "source": "transition"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A delivery app calls late couriers careless. What would you inspect first?",
+    "expected": "Compare route changes, pickup delays and deadline rules before inferring character.",
+    "source": "nature"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "学習者が「上達したい」と言い、実際はバッジを選ぶ。どちらが本心か。",
+    "expected": "本心を断定せず、報酬が変わった時の学習選択と本人の理由を調べる。",
+    "source": "desire"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "An AI editor fixes every mistake. How could we test learning?",
+    "expected": "Offer an unfamiliar draft and ask users to explain or adapt a correction with appropriate supports.",
+    "source": "agency"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "「夜更かしは損」と表示しても動画の連続視聴が止まらない。次案は？",
+    "expected": "続きの保存と翌日の楽しみを示す終了案を試し、望む時刻で終了できたか比べる。",
+    "source": "counterforce"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "An order tracker hides whether a scarce item was secured. Why might people keep refreshing?",
+    "expected": "Uncertain fulfillment may sustain hope and fear. Test a clear reservation status and ask users about their experience.",
+    "source": "uncertainty"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "初心者向けコミュニティで上級者の成功談しか出ない。何を試す？",
+    "expected": "似た初心者が失敗から復帰した経験も示し、共感や再挑戦の違いを聞く。",
+    "source": "imitation"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A game’s victory animation delights people but prevents rapid retry. What matters?",
+    "expected": "Compare enjoyment with lost opportunities to retry and test a skippable celebration.",
+    "source": "excess"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "描画機能がペン操作に統一された。評価の基準は？",
+    "expected": "手指や利用場面の違いを含め、以前可能だった描画や修正がどう変わったか調べる。",
+    "source": "range"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A dashboard says performance fell. How might it help a person respond?",
+    "expected": "Expose the change in inputs, let the person investigate and test whether they can explain and adjust the next attempt.",
+    "source": "understanding"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "定期購入が初期選択され、全員が「自分で押した」と答えた。何が残る？",
+    "expected": "初期設定の影響や費用の理解は不明。中立の選択画面と比較する。",
+    "source": "stone"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "After exporting their work, writers stop visiting. Is this a failure?",
+    "expected": "Check whether the writing project continues elsewhere. Service retention alone cannot stand in for the person’s striving.",
+    "source": "striving"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "合唱の練習で講師の賞賛と自分で和音に気づいた喜びをどう比べる？",
+    "expected": "どちらも喜び得る。違いを説明し別の和音で再現できるかを能動性の手がかりにする。",
+    "source": "active-joy"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "A reading app demands focus while text shifts on scroll. What would you change?",
+    "expected": "Stabilize the text and compare strain and comprehension. Avoid attributing failure solely to willpower.",
+    "source": "mind-body"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "音声ガイドで作業は遅くなったが、初めて一人で完了できた。どう読む？",
+    "expected": "速度と新しく可能になった完了を別に扱い、本人の目的と疲労も確認する。",
+    "source": "transition"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "A learner always uses captions. Does that demonstrate passivity?",
+    "expected": "No. Preserve access and test the learner’s ability to explain or apply material with captions.",
+    "source": "agency"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "スクリーンショットだけで赤い警告による悲しみを採点して。",
+    "expected": "見える表現のみ記録。感情や再開への効果は未確認として保留する。",
+    "source": "transition"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "A package was definitively lost and the user knows this. Is distress necessarily fear about that outcome?",
+    "expected": "Reject that inference. Doubt about that outcome is absent. A different uncertain consequence could still be feared.",
+    "source": "uncertainty"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "既に強く嫌う競争相手にも定理27をそのまま適用できるか。",
+    "expected": "先行する感情がないという条件を満たさず、同じ推論を直ちには使えない。",
+    "source": "imitation"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "Does a menu with 80 options merit maximum points for range?",
+    "expected": "Count actions people can actually perform across conditions. Options alone leave the effect unknown.",
+    "source": "range"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "不快感に名前を付けるボタンは受動性の解消を保証するか。",
+    "expected": "命名と明晰判明な理解を区別し、原因の理解や対処の変化を確かめる。",
+    "source": "understanding"
+  },
+  {
+    "id": "e45",
+    "type": "boundary",
+    "prompt": "Can a brief unpleasant interruption help a user who asked to stop scrolling?",
+    "expected": "Yes as a D hypothesis if it counters a disruptive pleasure and restores desired activity. Check burden and outcomes.",
+    "source": "excess"
+  },
+  {
+    "id": "e46",
+    "type": "boundary",
+    "prompt": "目的論の論争があるなら利用者の目標を聞けないのか。",
+    "expected": "目標の聞き取りはDの調査として行える。哲学上の因果説明を決着させた扱いは避ける。",
+    "source": "debate"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "Practice resumes after a missed day, but mood is unmeasured. What may we conclude?",
+    "expected": "Report observed recovery only. Leave joy and causation open.",
+    "source": "transition"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "一日休んだ後に練習が再開されたが、気分は未測定。何が言える？",
+    "expected": "再開だけが観察事実。喜びと因果関係は保留する。",
+    "source": "transition"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "A tutor is removed and performance drops. Is dependence established?",
+    "expected": "Check whether access or task difficulty changed and compare transfer under equivalent conditions.",
+    "source": "agency"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "指導役を外すと成績が下がった。依存だと確定できるか。",
+    "expected": "利用条件や課題難度が変わっていないか確かめ、同じ条件で応用力を比較する。",
+    "source": "agency"
+  }
+]

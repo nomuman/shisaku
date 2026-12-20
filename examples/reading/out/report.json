@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "title": "What counts as a finished section?",
+  "subject": "A reading app turns public domain books into five-minute daily sessions. Every 5 minutes the screen automatically advances to the next section and marks the previous one complete. The reader can go back, but cannot change the completion state. The goal is to help new readers develop a sustainable reading habit while understanding the story.",
+  "summary": "Keep the five-minute milestone. Save the reader’s place and let them mark a section read or undo that decision. The open question is whether easier recovery improves story recall enough to justify an extra choice. This review of a fictional brief pairs Spinoza’s question about what the reader can do after an interruption with Descartes’s question about what the timer establishes.",
+  "lang": "en",
+  "mode": "custom",
+  "operation": "review",
+  "panel": [
+    "spinoza",
+    "descartes"
+  ],
+  "execution": "parallel",
+  "rounds": 0,
+  "agreements": [
+    "Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically."
+  ],
+  "minority": [],
+  "tensions": [
+    "Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.",
+    "The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience."
+  ],
+  "actions": [
+    "At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.",
+    "Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.",
+    "The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines."
+  ],
+  "critical": [
+    "At five minutes, a reader who still has two paragraphs left gets the same permanent completion mark as someone who finished. Back restores access to those paragraphs, but the reader cannot correct the record."
+  ],
+  "impact": [
+    "A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.",
+    "An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.",
+    "Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.",
+    "Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it."
+  ],
+  "reviews": [
+    {
+      "id": "spinoza",
+      "finding": "After an interruption, a reader may resume beyond an event needed to follow the story.",
+      "reason": "Ask what produced the result and what the reader can do next. A short session makes daily practice manageable. An unattended section can still receive full credit, which contradicts the section label. Back lets readers recover the text, but the record can remain wrong after every interruption. Readers who use the mark only as a time log might find the extra choice unnecessary. Test whether they can resume and explain the missed event. The only personal criterion scored was recovery of activity. The brief gives no evidence of pressure, originality, motivation or transfer to other situations.",
+      "evidence": "Five minutes triggers both a page change and a completion mark, even when the reader is away. Going back leaves the mark unchanged.",
+      "scores": [
+        10,
+        0,
+        7.5,
+        null,
+        7.5,
+        null,
+        5
+      ],
+      "personal_scores": [
+        10,
+        null,
+        null,
+        null,
+        null
+      ],
+      "source_id": "agency",
+      "checked": true,
+      "verification": "An independent checker read the Latin text of Ethics III, Definitions 1–3, with the preface and Proposition 1 (Wikisource revision 248481). Definition 2 distinguishes acting as an adequate cause from undergoing something of which one is only a partial cause. This is a claim about causation. A button press alone cannot establish agency or understanding.",
+      "initial": null,
+      "personal_rubric": [
+        {
+          "criterion": "Change in power to act / 活動能力の変化",
+          "max": 20,
+          "source": "transition",
+          "test": "High when a previously blocked task becomes possible after a setback. Low when the flow adds a demonstrated barrier to resuming. / つまずいた後に再開できれば高く、再開を妨げることが確認できれば低く評価。"
+        },
+        {
+          "criterion": "Understanding causes / 原因の理解",
+          "max": 20,
+          "source": "understanding",
+          "test": "High when people can explain and repair a recurring obstacle. Low when feedback blames them despite a known external cause. / 繰り返す障害の原因を理解して対処できれば高く、外因が判明しても個人を責めれば低く評価。"
+        },
+        {
+          "criterion": "Action after the cue / 合図を離れた後の能動性",
+          "max": 20,
+          "source": "agency",
+          "test": "High when people can adapt a method to a new task. Low when removing the reward demonstrably ends even desired practice. / 方法を別の課題に応用できれば高く、報酬を外すと望む練習まで止まる場合は低く評価。"
+        },
+        {
+          "criterion": "Response to competing affects / 相反する感情への対応",
+          "max": 20,
+          "source": "counterforce",
+          "test": "High when a valued alternative demonstrably helps someone move past discouragement. Low when repeated warnings intensify observed avoidance. / 魅力ある別の手段で落胆を乗り越えられれば高く、警告の反復で回避が増えれば低く評価。"
+        },
+        {
+          "criterion": "Range of activity / 活動の幅",
+          "max": 20,
+          "source": "range",
+          "test": "High when a skill transfers across conditions or modes. Low when one rewarded action demonstrably displaces other valued abilities. / 条件や手段が変わっても技能が生かせれば高く、報酬対象の行為が他の大切な技能を損なえば低く評価。"
+        }
+      ],
+      "name": "Spinoza",
+      "source": {
+        "id": "agency",
+        "kind": "A",
+        "work": "Ethica / Ethics / エチカ",
+        "locator": "III, Definitions 1–3 / 第3部定義1–3 / IIId1–3",
+        "url": "https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum",
+        "note": "Acting requires being an adequate cause. In undergoing something one is only a partial cause. / 結果を自らの本性から説明できれば能動、部分的な原因にとどまれば受動。",
+        "edition": "Latin Wikisource, rev. 248481 (transcription)"
+      },
+      "score": 40.0,
+      "initial_score": 40.0,
+      "personal": 50.0,
+      "personal_coverage": 20,
+      "coverage": 75,
+      "status": "valid",
+      "change": ""
+    },
+    {
+      "id": "descartes",
+      "finding": "The timer can be right about elapsed time while the section record is wrong.",
+      "reason": "A short interval can support a routine, though the automatic transition can interrupt reading. The status would be defensible if it referred only to the interval. Applying it to the section bundles two events and commits before the reader can confirm finishing. Navigation offers partial recovery, yet the same error can recur. These limits explain the low scores for evidence, sequence, exceptions and control. The brief offers no comparison for originality. Let readers confirm completion separately, then test next-day recall to assess understanding.",
+      "evidence": "A reader on the penultimate paragraph at five minutes receives a completed section. The reader can revisit it but cannot defer or reverse that judgment.",
+      "scores": [
+        14,
+        4,
+        8,
+        7.5,
+        5,
+        null,
+        4
+      ],
+      "personal_scores": [
+        5,
+        6,
+        2,
+        5,
+        0
+      ],
+      "source_id": "suspend",
+      "checked": true,
+      "verification": "An independent checker read the French Fourth Meditation in V. Cousin’s 1824 edition, vol. I, pp. 293–308 (Wikisource revision 1837137). The paragraph beginning “Or, si je m’abstiens” advises withholding judgment when understanding is unclear. Even a true judgment reached by chance can misuse the will. Applying this to a progress record is an analogy.",
+      "initial": null,
+      "personal_rubric": [
+        {
+          "criterion": "Basis of the claim / 主張の根拠",
+          "max": 20,
+          "source": "evidence",
+          "test": "High when a displayed status matches a verified event. Low when missing data becomes a claim of failure. / 確認済みの出来事に表示が対応すれば高く、欠測を失敗と断定すれば低く評価。"
+        },
+        {
+          "criterion": "Separable difficulties / 困難の分割",
+          "max": 20,
+          "source": "division",
+          "test": "High when a failed step can be isolated and corrected. Low when one vague error conflates independent causes. / 失敗した工程を特定し修正できれば高く、異なる原因が一つの曖昧なエラーに混ざれば低く評価。"
+        },
+        {
+          "criterion": "Order of dependencies / 前提と結論の順序",
+          "max": 20,
+          "source": "order",
+          "test": "High when prerequisites can be checked before commitment. Low when a binding choice precedes essential terms. / 確定前に前提を確かめられれば高く、重要条件を知る前に確定させれば低く評価。"
+        },
+        {
+          "criterion": "Coverage of exceptions / 例外の網羅",
+          "max": 20,
+          "source": "review",
+          "test": "High when success, interruption and recovery have consistent outcomes. Low when a reproduced exception leaves contradictory states. / 成功、中断、復帰で結果が整合すれば高く、再現できる例外で状態が矛盾すれば低く評価。"
+        },
+        {
+          "criterion": "Judgment under uncertainty / 不確かな状況での判断",
+          "max": 20,
+          "source": "suspend",
+          "test": "High when a user can defer a disputed conclusion and still take a justified next step. Low when progress forces unsupported assent. / 結論を保留しても根拠のある次の行動が取れれば高く、進むために根拠のない同意を強いるなら低く評価。"
+        }
+      ],
+      "name": "Descartes",
+      "source": {
+        "id": "suspend",
+        "kind": "A",
+        "work": "Méditations métaphysiques / Meditations on First Philosophy / 省察",
+        "locator": "Méditation IV, withholding judgment and accidentally judging truly / 第四省察 判断の保留と偶然に正しい判断",
+        "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me",
+        "note": "A lucky true judgment can still misuse the will when the matter is unclear. Withhold assent in that case. / 不明な事柄を偶然正しく判断しても意志の誤用になり得る。その場合は判断を控える。",
+        "edition": "French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137"
+      },
+      "score": 47.2222,
+      "initial_score": 47.2222,
+      "personal": 18.0,
+      "personal_coverage": 100,
+      "coverage": 90,
+      "status": "valid",
+      "change": ""
+    }
+  ],
+  "pool": 2,
+  "valid": 2,
+  "weights": [
+    20,
+    15,
+    15,
+    15,
+    15,
+    10,
+    10
+  ],
+  "axes": [
+    "Core value",
+    "Coherence",
+    "Usability",
+    "Well-being",
+    "Agency & ethics",
+    "Originality",
+    "Sustainability"
+  ],
+  "score": 43.6111,
+  "initial_score": 43.6111,
+  "missing": [],
+  "spread": 7.2222,
+  "target_met": false,
+  "comparison": []
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "term": "Enlightenment / 啓蒙",
+    "aliases": [
+      "Aufklärung"
+    ],
+    "source": "judgment",
+    "meaning": "Emerging from dependence in the use of one's understanding. / 自分の悟性を使う際の他者への依存を脱すること。",
+    "related": [
+      "Public use of reason / 理性の公的使用",
+      "Autonomy / 自律"
+    ]
+  },
+  {
+    "term": "Public use of reason / 理性の公的使用",
+    "aliases": [
+      "öffentlicher Gebrauch der Vernunft"
+    ],
+    "source": "public",
+    "meaning": "Addressing the reading public as a scholar. / 学者として読者公衆に語ること。",
+    "related": [
+      "Enlightenment / 啓蒙"
+    ]
+  },
+  {
+    "term": "Acting from duty / 義務からの行為",
+    "aliases": [
+      "aus Pflicht"
+    ],
+    "source": "merchant",
+    "meaning": "Duty supplies the motive. Conformity alone leaves that open. / 義務が動機となること。外形上の一致だけでは判別できない。",
+    "related": [
+      "Universal law / 普遍的法則"
+    ]
+  },
+  {
+    "term": "Universal law / 普遍的法則",
+    "aliases": [
+      "allgemeines Gesetz",
+      "Maxime"
+    ],
+    "source": "law",
+    "meaning": "A test of whether the agent can will a maxim universally. / 行為の主観的原則を普遍的に意志できるかという吟味。",
+    "related": [
+      "Contradiction / 矛盾",
+      "Autonomy / 自律"
+    ]
+  },
+  {
+    "term": "Contradiction / 矛盾",
+    "aliases": [
+      "Widerspruch"
+    ],
+    "source": "contradiction",
+    "meaning": "A difficulty in conceiving or in willing a universalized rule. / 普遍化した規則の思考または意志に生じる不整合。",
+    "related": [
+      "Universal law / 普遍的法則",
+      "False promise / 虚偽の約束"
+    ]
+  },
+  {
+    "term": "False promise / 虚偽の約束",
+    "aliases": [
+      "lügenhaftes Versprechen"
+    ],
+    "source": "promise",
+    "meaning": "An assurance made with the intention of failing to fulfill it. / 守る意思がないのにする約束。",
+    "related": [
+      "Humanity as an end / 目的としての人間性",
+      "Universal law / 普遍的法則"
+    ]
+  },
+  {
+    "term": "Humanity as an end / 目的としての人間性",
+    "aliases": [
+      "Menschheit",
+      "Zweck an sich selbst"
+    ],
+    "source": "humanity",
+    "meaning": "Respecting rational nature in oneself and others. / 自他の理性的な本性を尊重すること。",
+    "related": [
+      "Dignity / 尊厳",
+      "Furthering others’ ends / 他者の目的の促進"
+    ]
+  },
+  {
+    "term": "Furthering others’ ends / 他者の目的の促進",
+    "aliases": [
+      "Zwecke anderer"
+    ],
+    "source": "support",
+    "meaning": "Positive assistance toward others’ ends within one's power. / 可能な範囲で他者の目的を積極的に助けること。",
+    "related": [
+      "Humanity as an end / 目的としての人間性"
+    ]
+  },
+  {
+    "term": "Dignity / 尊厳",
+    "aliases": [
+      "Würde"
+    ],
+    "source": "dignity",
+    "meaning": "Worth without an exchange equivalent. / 等価物で置き換えられない価値。",
+    "related": [
+      "Humanity as an end / 目的としての人間性",
+      "Autonomy / 自律"
+    ]
+  },
+  {
+    "term": "Autonomy / 自律",
+    "aliases": [
+      "Autonomie des Willens"
+    ],
+    "source": "autonomy",
+    "meaning": "The will's capacity for universal self-legislation. / 意志が自ら普遍的な法を立てること。",
+    "related": [
+      "Universal law / 普遍的法則",
+      "Humanity as an end / 目的としての人間性"
+    ]
+  }
+]

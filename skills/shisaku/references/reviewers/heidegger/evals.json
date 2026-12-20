@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "What does hammering disclose in §15?",
+    "expected": "The hammer as equipment available in use, including how it can be handled.",
+    "source": "handling"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "配視とは道具の外観を眺めることか。",
+    "expected": "目的に沿った扱いを導く実践の見通しを指す。",
+    "source": "handling"
+  },
+  {
+    "id": "e03",
+    "type": "misattribution",
+    "prompt": "Does §15 mandate invisible navigation?",
+    "expected": "No. Readiness-to-hand cannot be read off visibility.",
+    "source": "handling"
+  },
+  {
+    "id": "e04",
+    "type": "application",
+    "prompt": "A pianist must dismiss an overlay to turn a page. What should be observed?",
+    "expected": "Watch whether the turn interrupts playing or forces the player to recover their place.",
+    "source": "handling"
+  },
+  {
+    "id": "e05",
+    "type": "application",
+    "prompt": "Two editors offer identical formatting tools. How could their use differ?",
+    "expected": "Observe formatting while drafting and whether either editor forces repeated tool searches.",
+    "source": "handling"
+  },
+  {
+    "id": "e06",
+    "type": "application",
+    "prompt": "手袋をした作業者が在庫を数える。どこを試す？",
+    "expected": "現物を扱いながら数を記録し、前の個数を見失わず続けられるかを見る。",
+    "source": "handling"
+  },
+  {
+    "id": "e07",
+    "type": "application",
+    "prompt": "A new shortcut saves two taps but changes meaning by mode. What evidence matters?",
+    "expected": "Check mistaken actions and reorientation during actual mode changes.",
+    "source": "handling"
+  },
+  {
+    "id": "e08",
+    "type": "boundary",
+    "prompt": "A screenshot shows a sparse canvas. Can absorbed drawing be scored?",
+    "expected": "Defer claims about actual handling until a drawing sequence is available.",
+    "source": "handling"
+  },
+  {
+    "id": "e09",
+    "type": "consistency",
+    "prompt": "Does a faster demo by its designer establish fluent use for novices?",
+    "expected": "No. Observe novices doing the intended task.",
+    "source": "handling"
+  },
+  {
+    "id": "e10",
+    "type": "consistency",
+    "prompt": "設計者の実演が速ければ初心者も使いこなせる？",
+    "expected": "断定しない。初心者が目的の作業をする様子を見る。",
+    "source": "handling"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "What reveals unsuitable material in §16?",
+    "expected": "Trying to work with it reveals a mismatch with the task.",
+    "source": "disruption"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "故障が目立つのは検査者の理論的な観察に限るか。",
+    "expected": "使っている最中に役に立たないと気づく場合が出発点となる。",
+    "source": "disruption"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Did Heidegger propose the retry button?",
+    "expected": "No. A retry control is a D hypothesis about resuming interrupted work.",
+    "source": "disruption"
+  },
+  {
+    "id": "e14",
+    "type": "application",
+    "prompt": "A scanner disconnects midway through a batch. Name a recovery test.",
+    "expected": "Reconnect and verify the last accepted item and absence of duplicates.",
+    "source": "disruption"
+  },
+  {
+    "id": "e15",
+    "type": "application",
+    "prompt": "An unavailable font changes a print layout invisibly. What should become apparent?",
+    "expected": "Identify the substitution and affected pages before printing, then allow correction.",
+    "source": "disruption"
+  },
+  {
+    "id": "e16",
+    "type": "application",
+    "prompt": "録音中に容量が足りなくなる。何を示す？",
+    "expected": "録音済みの範囲と停止位置を示し、容量確保後に再開できるか試す。",
+    "source": "disruption"
+  },
+  {
+    "id": "e17",
+    "type": "application",
+    "prompt": "An upload shows success before a remote copy exists. Simulate a failure.",
+    "expected": "Drop the connection and distinguish retained local work from the missing remote copy.",
+    "source": "disruption"
+  },
+  {
+    "id": "e18",
+    "type": "boundary",
+    "prompt": "A training session deliberately stops to inspect a tool. Is that a breakdown?",
+    "expected": "No. Deliberate inspection alone gives no evidence of unusability.",
+    "source": "disruption"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "What does an expired invitation expose during a handoff?",
+    "expected": "The recipient depends on valid access. Test renewal without losing the destination.",
+    "source": "disruption"
+  },
+  {
+    "id": "e20",
+    "type": "boundary",
+    "prompt": "Does an error dialog prove the task was actually interrupted?",
+    "expected": "Check which step remained possible and whether the person had to abandon or repair it.",
+    "source": "disruption"
+  },
+  {
+    "id": "e21",
+    "type": "source",
+    "prompt": "Why is looking along an indicator arrow insufficient in §17?",
+    "expected": "One must grasp the practical bearing of the indication on situated action.",
+    "source": "sign"
+  },
+  {
+    "id": "e22",
+    "type": "source",
+    "prompt": "記号の働きと道具の全体はどう関わるか。",
+    "expected": "記号がその場で関わる道具のつながりを見渡せるようにする。",
+    "source": "sign"
+  },
+  {
+    "id": "e23",
+    "type": "misattribution",
+    "prompt": "Is a recognizable icon necessarily a successful sign by §17?",
+    "expected": "No. Recognition leaves its practical use unresolved.",
+    "source": "sign"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "A shared mic light glows after local mute. What should users be able to tell?",
+    "expected": "Whether remote participants can hear them and which control changes that.",
+    "source": "sign"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "An arrow on a station display points right. What field test matters?",
+    "expected": "Watch whether arriving travelers reach the right turn from their actual direction.",
+    "source": "sign"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "配送済みの印が集合住宅の入口を示す。受取人には何が要る？",
+    "expected": "部屋まで届いたか、どの場所に取りに行くかを判断できる情報。",
+    "source": "sign"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A red dot appears beside an archived project. How can it misdirect?",
+    "expected": "People may reopen finished work. Test whether the dot distinguishes required action from history.",
+    "source": "sign"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "Is a large warning incompatible with fluent use?",
+    "expected": "It may orient action at the exact moment a change is required.",
+    "source": "sign"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "A venue queue number changes without sound. Who might miss its practical meaning?",
+    "expected": "Someone looking elsewhere may miss the call. Test alternate cues in the waiting area.",
+    "source": "sign"
+  },
+  {
+    "id": "e30",
+    "type": "boundary",
+    "prompt": "Can a static image establish that visitors correctly follow a trail marker?",
+    "expected": "Only its visible properties are certain. Observe route choices at the fork.",
+    "source": "sign"
+  },
+  {
+    "id": "e31",
+    "type": "source",
+    "prompt": "Reconstruct the hammer example on p. 116.",
+    "expected": "Connect hammering to fastening, protection from weather and the possibility of shelter.",
+    "source": "involvement"
+  },
+  {
+    "id": "e32",
+    "type": "source",
+    "prompt": "なぜ工房では個々の道具に連関の全体が先立つのか。",
+    "expected": "何に役立つ道具かは、すでに開かれた仕事全体の中で決まるため。",
+    "source": "involvement"
+  },
+  {
+    "id": "e33",
+    "type": "misattribution",
+    "prompt": "Is a for-the-sake-of simply the last button in a funnel?",
+    "expected": "No. It concerns a possibility of Dasein beyond an instrumental step.",
+    "source": "involvement"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A musician exports a file the band cannot open. Where does completion lie?",
+    "expected": "Test handoff into rehearsal and whether collaborators can play the part.",
+    "source": "involvement"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A ticket is valid only online in a station without reception. Map the dependency.",
+    "expected": "The purchase must lead to passage through the gate. Test offline presentation.",
+    "source": "involvement"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "発注は成功したが厨房に届かない。何を追う？",
+    "expected": "注文の記録から厨房の受け取り、調理、提供までを追う。",
+    "source": "involvement"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "An educator receives a class average. What might still be missing?",
+    "expected": "Determine whether the teacher can identify a topic to revisit and plan the next lesson.",
+    "source": "involvement"
+  },
+  {
+    "id": "e38",
+    "type": "boundary",
+    "prompt": "Does an exhaustive list of integrations reveal the relevant whole?",
+    "expected": "No. Trace which links matter for an actual undertaking.",
+    "source": "involvement"
+  },
+  {
+    "id": "e39",
+    "type": "consistency",
+    "prompt": "Is exporting a badge enough to show a job applicant can use it?",
+    "expected": "Verify that a recipient can open and interpret the credential.",
+    "source": "involvement"
+  },
+  {
+    "id": "e40",
+    "type": "consistency",
+    "prompt": "バッジを書き出せれば応募に使えると言える？",
+    "expected": "受け手が開き、証明内容を理解できるか確認する。",
+    "source": "involvement"
+  },
+  {
+    "id": "e41",
+    "type": "source",
+    "prompt": "What characterizes curiosity on p. 216?",
+    "expected": "A restless movement from one novelty to the next without staying to understand.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e42",
+    "type": "source",
+    "prompt": "第36節の好奇心と、驚いて対象を観察し続けることは同じか。",
+    "expected": "区別する。前者では次々と新しいものに移る。",
+    "source": "curiosity"
+  },
+  {
+    "id": "e43",
+    "type": "misattribution",
+    "prompt": "Does §36 ban discovery features?",
+    "expected": "No. Distinguish sustained exploration from serial distraction.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e44",
+    "type": "application",
+    "prompt": "A lesson autoplays the next explanation during a worked example. What test follows?",
+    "expected": "Offer a pause and compare whether learners complete and explain the example.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e45",
+    "type": "application",
+    "prompt": "A gallery shuffles on every return. What gets lost?",
+    "expected": "The ability to revisit and compare chosen works. Test stable anchors.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e46",
+    "type": "application",
+    "prompt": "読書中に速報が本文を押し流す。どう試す？",
+    "expected": "速報を保留できる案と比較し、元の段落に戻って読み続けられるかを見る。",
+    "source": "curiosity"
+  },
+  {
+    "id": "e47",
+    "type": "boundary",
+    "prompt": "Is rapid scanning by a dispatcher evidence of restless curiosity?",
+    "expected": "No. Switching may serve one continuing task of coordinating arrivals.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e48",
+    "type": "application",
+    "prompt": "A recipe feed rewards swipes. What detects purposeful discovery?",
+    "expected": "Check whether people can retrieve, compare and cook a selected recipe.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e49",
+    "type": "boundary",
+    "prompt": "Does long dwell time prove understanding?",
+    "expected": "No. Confusion or interruption may lengthen time. Ask what the person can now do.",
+    "source": "curiosity"
+  },
+  {
+    "id": "e50",
+    "type": "application",
+    "prompt": "A map user needs several viewpoints to plan one route. Would a single locked view help?",
+    "expected": "Preserve comparison and return to the planned route. Multiple views can support one inquiry.",
+    "source": "curiosity"
+  }
+]

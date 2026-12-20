@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "What belongs to the figure in the white patch example?",
+    "expected": "The boundary is perceived as belonging to the patch, even though the ground adjoins it.",
+    "source": "field"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "白い斑点は無関係な感覚点の集まりとして現れるか。",
+    "expected": "各点は地に対して図を形づくる働きを持ち、最初から関係がある。",
+    "source": "field"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Does the white patch appear to cut the background into disconnected pieces?",
+    "expected": "It appears laid on a continuing ground. Explain how this bears on perceiving a whole.",
+    "source": "field"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "机にもたれる例で両手が際立つ理由は。",
+    "expected": "体を支えるという課題に姿勢がまとまり、他の部位はその背景に含まれる。",
+    "source": "posture"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "Distinguish situational from positional spatiality.",
+    "expected": "Task-oriented bodily orientation differs from stating an object’s coordinates relative to others.",
+    "source": "posture"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "身体についていう「ここ」はどのような起点か。",
+    "expected": "課題を前にした身体が座標の起点をなすと説明する。",
+    "source": "posture"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "Why can a competent typist fail a verbal key-location quiz?",
+    "expected": "Skilled performance may embody familiarity without an explicit coordinate map.",
+    "source": "typing"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "打鍵の習慣を各文字への条件反射で尽くせるか。",
+    "expected": "文章のまとまりに応じて運動が組織される点を示し、個々の反射への還元を退ける。",
+    "source": "typing"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "What does the organist do in rehearsal that differs from drawing a map?",
+    "expected": "The player works pedals and stops and explores the new instrument through musical action.",
+    "source": "organ"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "なぜ別のオルガンでの試奏が、単純な反射の置換説を問い直すのか。",
+    "expected": "配置の変化に短時間で全体として適応する例であることを述べる。",
+    "source": "organ"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "In the familiar cane example where does tactile exploration come to be directed?",
+    "expected": "Toward things met at the tip through the cane, beyond local pressure on the hand.",
+    "source": "cane"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "慣れた杖の例が知覚的習慣にもなる理由は。",
+    "expected": "動かし方とともに、触れて感じ取れるものの範囲も変わるため。",
+    "source": "cane"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Does the introduction prescribe a minimum interface contrast ratio?",
+    "expected": "Reject that attribution. A quantitative threshold needs a separate design or standards source.",
+    "source": "field"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "親指だけで全操作ができるべきだという著者の規則があるか。",
+    "expected": "姿勢と課題の関係を手がかりにした現代の仮説と明記する。",
+    "source": "posture"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Did the author conduct a controlled keyboard-layout usability trial here?",
+    "expected": "The typist is an example in his analysis. The passage does not establish a controlled comparison.",
+    "source": "typing"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Is the rehearsal interval a universal onboarding time limit?",
+    "expected": "Reject a universal limit. It belongs to an illustrative case of an experienced musician.",
+    "source": "organ"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "杖の事例から振動通知を常に使うべきだと引用できるか。",
+    "expected": "杖を介した知覚と現代の振動設計を区別し、後者をDとする。",
+    "source": "cane"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Did Merleau-Ponty present the organist case as his own documented field study?",
+    "expected": "Note the reference to Chevalier in note 255. Do not claim firsthand experimental data.",
+    "source": "organ"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "A tooltip covers the chart point under inspection. What would you change and observe?",
+    "expected": "Offset the tooltip and see whether the point remains identifiable while comparing adjacent values.",
+    "source": "field"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "地図上の経路が店舗広告に埋もれる。何を比較するか。",
+    "expected": "同じ経路で広告の有無や位置を変え、曲がる地点を見失うか比べる。",
+    "source": "field"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "A standing commuter must pinch a ticket while holding a rail. What alternative would you test?",
+    "expected": "Offer a one-handed enlargement and test it while the other hand remains occupied.",
+    "source": "posture"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "譜めくりが演奏を止める。操作回数以外の観察は。",
+    "expected": "演奏中の両手の位置、視線の移動、ペダルなどの代替手段を観察する。",
+    "source": "posture"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "A toolbar reorders by recent use after every command. How could it hinder skilled operators?",
+    "expected": "Compare misreaches and pauses over repeated sequences against a stable arrangement.",
+    "source": "typing"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "左右のスワイプが画面ごとに逆転する。どう試すか。",
+    "expected": "同じ目的で画面をまたぐ操作を繰り返し、逆方向への動きと修正を記録する。",
+    "source": "typing"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "An audio engineer moves to a console with different faders. What counts as adaptation?",
+    "expected": "After rehearsal test recovery of a desired mix, recording hesitations and listening judgments.",
+    "source": "organ"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "タブレットから大画面に移行した描画アプリで何を測るか。",
+    "expected": "試し描きの前後で、狙った線を引き直しなしで描けるかと手の動きの変化を見る。",
+    "source": "organ"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A stylus produces a delayed cursor. How would you assess mediation?",
+    "expected": "Compare lag conditions and ask whether attention stays on the line or shifts to chasing the pointer.",
+    "source": "cane"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "振動で編集中の境界を知らせる。何を成功とするか。",
+    "expected": "振動の意味を読み解くため作業を中断せず、境界で操作を止められるか確かめる。",
+    "source": "cane"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "A pale selection highlight looks clear at rest but disappears during dragging. How should it be reviewed?",
+    "expected": "Check figure and ground in motion and against changing content, separate from resting visibility.",
+    "source": "field"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "A desk kiosk assumes the visitor is standing. What evidence would you seek for seated use?",
+    "expected": "Test sightlines, reach and completion from a seated posture without extrapolating from standing trials.",
+    "source": "posture"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "メニュー名は答えられないが迷わず編集できる。技能をどう扱うか。",
+    "expected": "名称の想起と操作の実演を別々に記録し、後者の成功を認める。",
+    "source": "typing"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "A gamepad user changes controllers. What is more informative than button-name recall?",
+    "expected": "Rehearse a familiar sequence and observe recovery of timing and control with the new layout.",
+    "source": "organ"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A screen reader announces row numbers after every syllable. What would you compare?",
+    "expected": "Vary announcement placement and see whether users follow the text and locate rows without losing the passage.",
+    "source": "cane"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "録音画面の大きなタイマーが停止状態の表示を圧倒する。検証案は。",
+    "expected": "タイマーの強調を弱め、録音中と停止後の区別ができるかを見る。",
+    "source": "field"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A phone control is reachable only after changing grip. How should you judge it?",
+    "expected": "Observe the actual grip transition and alternatives across intended tasks before assigning a burden.",
+    "source": "posture"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "An editor uses a wheel to locate audio cuts. What user report supports incorporation?",
+    "expected": "The editor describes finding the cut by listening while turning, with little need to inspect the wheel.",
+    "source": "cane"
+  },
+  {
+    "id": "e37",
+    "type": "boundary",
+    "prompt": "Can a screenshot alone show that a left-handed player can reach every control?",
+    "expected": "No. Identify layout facts, then request posture-specific trials or reports.",
+    "source": "posture"
+  },
+  {
+    "id": "e38",
+    "type": "boundary",
+    "prompt": "高い明暗差だけで目的のボタンが見つかると言えるか。",
+    "expected": "周囲の競合や操作時の遮蔽も確認する。明暗差単独では断定しない。",
+    "source": "field"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "An expert succeeds quickly once. Is habit formation in novices established?",
+    "expected": "No. Observe repeated novice use and distinguish prior skill from learning here.",
+    "source": "typing"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "Must every update preserve every old control position?",
+    "expected": "Adaptation can occur. Check the cost of rehearsal and whether the intended task recovers.",
+    "source": "organ"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "杖の記述から、全ての視覚障害者の体験を代弁できるか。",
+    "expected": "一つの分析の射程に限り、個々の利用者の報告と使用条件を求める。",
+    "source": "cane"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "Is a hidden shortcut preferable because experts use it fluently?",
+    "expected": "Assess discovery and alternatives for new users separately from practiced speed.",
+    "source": "typing"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "The reviewer reports sensory overload from a static mockup. What needs qualification?",
+    "expected": "Describe visible competing elements and reserve claims about experienced overload for actual reports.",
+    "source": "field"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "楽器の例を根拠に初見の利用者にも即応を期待してよいか。",
+    "expected": "熟練者の試奏と初学者の習得の違いを示し、初回の試行を求める。",
+    "source": "organ"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "The top button is visible but reach has not been tested. What can be credited?",
+    "expected": "Record visibility only. Withhold reach for the relevant posture.",
+    "source": "posture"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "上部のボタンは見えるが、手が届くかは未検証。何を認めるか。",
+    "expected": "見えることだけを記録し、想定姿勢で届くかは保留する。",
+    "source": "posture"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A learner names every key but misses during performance. Is fluency established?",
+    "expected": "Credit location recall separately. The missed actions count against demonstrated fluency.",
+    "source": "typing"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "キーを全て言い当てても実演では押し間違える。流暢さは確認できたか。",
+    "expected": "位置の想起と実演を分け、誤操作を流暢さへの反証として扱う。",
+    "source": "typing"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "The vibration is detectable but users must stop to decode it. Is mediation fluent?",
+    "expected": "Acknowledge detection and report the interruption as evidence against fluent mediation.",
+    "source": "cane"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "振動には気づくが、解読のために作業が止まる。滑らかに使えているか。",
+    "expected": "振動の検出を認め、作業中断を滑らかな利用への反証として記録する。",
+    "source": "cane"
+  }
+]

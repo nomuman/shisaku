@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Visibility of observation / 閲覧状況の把握",
+    "max": 20,
+    "source": "tower",
+    "test": "High if people can tell when and to whom they are visible. Low if they must assume continuous inspection. / 閲覧者と時間が分かれば高く、常に監視を想定させるなら低くする。"
+  },
+  {
+    "criterion": "Revisability of categories / 分類の訂正",
+    "max": 20,
+    "source": "subject",
+    "test": "High if correcting a status updates downstream uses. Low if one event fixes a permanent identity. / 訂正が利用先まで届けば高く、一件で人物像が固定されれば低くする。"
+  },
+  {
+    "criterion": "Practical refusal / 拒否の実効性",
+    "max": 20,
+    "source": "action",
+    "test": "High if refusal preserves the core service. Low if the decline path silently removes essential access. / 断っても主要機能を使えれば高く、無告知で失えば低くする。"
+  },
+  {
+    "criterion": "Consequences of objection / 異議への応答",
+    "max": 20,
+    "source": "resistance",
+    "test": "High if a contested decision can be reviewed and reversed. Low if appeal merely logs dissent. / 再審と撤回が可能なら高く、申し立てを記録するだけなら低くする。"
+  },
+  {
+    "criterion": "Limits on role privileges / 権限の制約",
+    "max": 20,
+    "source": "map",
+    "test": "High if reviewer access has an enforced purpose and expiry. Low if privileges accumulate without review. / 目的と期限が実際に守られれば高く、権限が無審査で増えれば低くする。"
+  }
+]

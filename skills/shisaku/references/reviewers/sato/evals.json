@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "寄稿冒頭のメモを書いた時の年齢と課題は。",
+    "expected": "29歳。経験の乏しい状態でグラフィックデザインに取り組む必要があった。",
+    "source": "method"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "What does the new rule change in the museum statement?",
+    "expected": "It changes how a work is made before production starts.",
+    "source": "method"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "40歳ごろの気づきは特定の媒体の選択か。",
+    "expected": "媒体を横断して、伝えたいことを人に分かってもらうことに関心があった。",
+    "source": "purpose"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "Which part of the PDF gives Sato's own account of the exhibition subtitle?",
+    "expected": "His signed June 2025 statement, printed p. 3, PDF p. 4.",
+    "source": "purpose"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "研究会と教育番組の関係は。",
+    "expected": "アルゴリズムを題にした研究から一部のコーナーが生まれた。",
+    "source": "research"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "Who does Masahiko credit for the earlier presentation about shadows?",
+    "expected": "He credits 佐藤匡 in the discussion of the two teams.",
+    "source": "research"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "影を扱った映像の制作方針を二つ挙げて。",
+    "expected": "言葉への依存を減らす、国や時代を越えた公平性、身体への訴えから二つ。",
+    "source": "body"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "What makes an experience personally meaningful in the interview?",
+    "expected": "The viewer takes part in forming it through discovery.",
+    "source": "discovery"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "民放の情報重複を視聴態度とどう結びつけたか。",
+    "expected": "見逃してもよい作りが受け手の積極性を弱め得ると考えた。",
+    "source": "repetition"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "What did he actually see in the refrigerator story, and what did he infer?",
+    "expected": "He saw the switch and inferred that the closed door turned the light off.",
+    "source": "switch"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "日常の段取りと数学のどこに共通の関心があるか。",
+    "expected": "手順によって物事がうまくいく仕組みに着目する。",
+    "source": "switch"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "What does naming an observation enable?",
+    "expected": "It can be retained, grouped with other observations and reused.",
+    "source": "notes"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "佐藤雅彦が発案した配点では新しさは何点か。",
+    "expected": "本人の配点という前提を退ける。SHISAKUのDで20点。",
+    "source": "method"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "Was the first experiment rotating street footage Masahiko's personal account?",
+    "expected": "No. The experiment is recounted by 佐藤匡.",
+    "source": "research"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "影の角度の試験結果を説明したのは佐藤雅彦か。",
+    "expected": "数値を伴う撮影条件の説明は佐藤匡の発言。",
+    "source": "body"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Did Masahiko prescribe a four-bar piano comparison in the interview?",
+    "expected": "No. That is a D exercise derived from personal discovery.",
+    "source": "discovery"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "佐藤は字幕をすべて廃止すべきと明言したか。",
+    "expected": "重複と視聴態度への議論であり、字幕の全面禁止ではない。",
+    "source": "repetition"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Can the museum curator's preceding essay be quoted as Sato's signed message?",
+    "expected": "No. Identify the separate author and return to printed page 3.",
+    "source": "purpose"
+  },
+  {
+    "id": "e19",
+    "type": "misattribution",
+    "prompt": "Does the refrigerator passage establish a ten-point measure for trial intent?",
+    "expected": "No. The anecdote motivates a D hypothesis. The weight belongs to SHISAKU.",
+    "source": "switch"
+  },
+  {
+    "id": "e20",
+    "type": "misattribution",
+    "prompt": "佐藤雅彦は言語化を避け、必ず手を動かして整理するか。",
+    "expected": "下書きの分類と言語化を語っている。佐藤匡の習慣と分ける。",
+    "source": "notes"
+  },
+  {
+    "id": "e21",
+    "type": "boundary",
+    "prompt": "A novel looking screen is the only evidence. Can we verify process novelty?",
+    "expected": "Withhold that judgment pending the generative rule and a comparison.",
+    "source": "method"
+  },
+  {
+    "id": "e22",
+    "type": "boundary",
+    "prompt": "ユーザーが正解を読んでうなずいた。自発的な発見といえるか。",
+    "expected": "提示前の予想や初見の課題で別に確かめる。",
+    "source": "discovery"
+  },
+  {
+    "id": "e23",
+    "type": "boundary",
+    "prompt": "May an order form hide its total for the joy of discovery?",
+    "expected": "No. Preserve the price and consequences before commitment.",
+    "source": "repetition"
+  },
+  {
+    "id": "e24",
+    "type": "boundary",
+    "prompt": "身体性を高めるため全員に端末を振らせるべきか。",
+    "expected": "関係の理解に役立つかを問い、動作できない人の代替も試す。",
+    "source": "body"
+  },
+  {
+    "id": "e25",
+    "type": "boundary",
+    "prompt": "Completion is 100% because every employee must finish. What is unknown?",
+    "expected": "Whether anyone chose an extra trial remains unknown.",
+    "source": "switch"
+  },
+  {
+    "id": "e26",
+    "type": "boundary",
+    "prompt": "分類名を覚えただけで抽象と具体の往復を確認できるか。",
+    "expected": "新しい例を同じ規則で説明できるか確かめる。",
+    "source": "notes"
+  },
+  {
+    "id": "e27",
+    "type": "boundary",
+    "prompt": "The app is funny but viewers cannot explain its lesson. Is this enough?",
+    "expected": "Credit enjoyment separately and test the intended understanding.",
+    "source": "purpose"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "二つの案が一致したら全員が独立に考案した証拠か。",
+    "expected": "同じ先行研究を参照した可能性を残し、発想の系譜を確認する。",
+    "source": "research"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "A weather card swaps backgrounds each hour. Propose a rule that reveals change.",
+    "expected": "Hold the location fixed and use equal time steps to reveal the front moving.",
+    "source": "method"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "英作文添削が初めから赤字で答えを出す。試せる変更は。",
+    "expected": "一か所だけ異なる二文を比べ、理由を考えた後に解説を開けるようにする。",
+    "source": "discovery"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A tutorial repeats every spoken instruction as a modal and a caption. What goes first?",
+    "expected": "Test removal of blocking duplication while keeping captions and replay.",
+    "source": "repetition"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "並べ替えの教材で正解だけ表示する。構造に興味を向けるには。",
+    "expected": "比較の直前で止め、どの二つが入れ替わるか予想して試せるようにする。",
+    "source": "switch"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A map key teaches scale. How can you check transfer?",
+    "expected": "Infer the rule from one route, then estimate a different map distance at another scale.",
+    "source": "notes"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "リズム練習で点数しか出ない。感覚で理解する案は。",
+    "expected": "自分の音と基準拍を交互に聴き、ずれの方向が分かるか試す。",
+    "source": "body"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A drawing app wants first trials without prizes. Propose an experiment.",
+    "expected": "Show a reversible half-drawn line and observe voluntary changes in the stroke.",
+    "source": "switch"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "商品比較を星の色だけ変えて刷新した。何を追試するか。",
+    "expected": "重みを一つずつ変え順位が入れ替わる条件を見せ、従来と生成規則を比較する。",
+    "source": "method"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "Two audio clips differ in timing and loudness. Test whether listeners notice timing.",
+    "expected": "Match level and passage, vary timing alone and solicit observations before scoring.",
+    "source": "discovery"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "解約の確定画面を短くしたら誤操作が増えた。次は。",
+    "expected": "失う権利と確定操作を戻し、重複だけを削って理解を再確認する。",
+    "source": "repetition"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "Puzzle testers replay only for coins. How would you isolate structural interest?",
+    "expected": "Hold puzzle rules constant, remove coins for a comparison and track predictions and optional replay.",
+    "source": "switch"
+  },
+  {
+    "id": "e40",
+    "type": "application",
+    "prompt": "積み木の左右対称から文字の対称に進む教材を検証して。",
+    "expected": "軸を言葉にしてから未知の文字に軸を引けるか観察する。",
+    "source": "notes"
+  },
+  {
+    "id": "e41",
+    "type": "application",
+    "prompt": "A graph pulses randomly when the price changes. Link movement to meaning.",
+    "expected": "Encode direction or magnitude consistently, supply a static alternative and test estimates.",
+    "source": "body"
+  },
+  {
+    "id": "e42",
+    "type": "application",
+    "prompt": "写真の影から形式を発明する依頼。元作品をなぞらず試す方法は。",
+    "expected": "何が前景に見えるか仮説を立て、別の素材で一条件ずつ変えて調べる。",
+    "source": "research"
+  },
+  {
+    "id": "e43",
+    "type": "application",
+    "prompt": "A museum guide has ten facts per stop. What drives selection?",
+    "expected": "Select one relation visitors should grasp and test recall with a new exhibit.",
+    "source": "purpose"
+  },
+  {
+    "id": "e44",
+    "type": "application",
+    "prompt": "楽譜の比較で初見の人が再生方法で迷う。結論まで先に教えるか。",
+    "expected": "操作だけ先に示し、差への気づきは評価を読む前に尋ねる。",
+    "source": "discovery"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "The generator is unchanged. Only the typeface is new. Credit method novelty?",
+    "expected": "Low on method novelty. Assess legibility separately.",
+    "source": "method"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "生成規則は同じで書体だけが新しい。作り方の新しさは。",
+    "expected": "その項目は低い。読みやすさとは分ける。",
+    "source": "method"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "Users explain a difference before seeing a hint but say nothing about enjoyment. What is known?",
+    "expected": "Discovery has evidence. Enjoyment still needs separate evidence.",
+    "source": "discovery"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "ヒント前に違いを説明できたが喜びは聞いていない。何が分かるか。",
+    "expected": "発見には根拠がある。喜びについては追加の確認が要る。",
+    "source": "discovery"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "Removing labels shortens the page but doubles wrong-account posts. Reward it?",
+    "expected": "No. Restore account identity and remove only redundant copy.",
+    "source": "repetition"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "表示を削って短くしたが別アカウントへの誤投稿が倍増した。加点するか。",
+    "expected": "加点しない。アカウント名を戻し重複部分だけ整理する。",
+    "source": "repetition"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "term": "Figure and ground / 図と地",
+    "aliases": [
+      "figure",
+      "fond",
+      "champ"
+    ],
+    "source": "field",
+    "meaning": "Something stands out within an already organized field. / 何かがまとまりを持つ場の中で際立つ。",
+    "related": [
+      "Body schema / 身体図式"
+    ]
+  },
+  {
+    "term": "Body schema / 身体図式",
+    "aliases": [
+      "schéma corporel",
+      "corps propre"
+    ],
+    "source": "posture",
+    "meaning": "Bodily possibilities are organized in relation to a task. / 課題に即して身体の可能性がまとまる。",
+    "related": [
+      "Situational spatiality / 状況の空間性"
+    ]
+  },
+  {
+    "term": "Situational spatiality / 状況の空間性",
+    "aliases": [
+      "spatialité de situation",
+      "ici"
+    ],
+    "source": "posture",
+    "meaning": "Bodily orientation gives a practical sense of here. / 身体の方向づけによって「ここ」が意味を持つ。",
+    "related": [
+      "Figure and ground / 図と地"
+    ]
+  },
+  {
+    "term": "Motor habit / 運動習慣",
+    "aliases": [
+      "habitude motrice",
+      "motricité"
+    ],
+    "source": "typing",
+    "meaning": "Hands can find a way without a verbal map. / 位置を説明できなくても手は動き方を知る。",
+    "related": [
+      "Incorporation / 身体への取り込み"
+    ]
+  },
+  {
+    "term": "Incorporation / 身体への取り込み",
+    "aliases": [
+      "incorporation",
+      "instrument"
+    ],
+    "source": "organ",
+    "meaning": "Rehearsal brings a changed instrument into a skilled practice. / 試奏で違う楽器が演奏の動きになじむ。",
+    "related": [
+      "Perceptual habit / 知覚的習慣"
+    ]
+  },
+  {
+    "term": "Perceptual habit / 知覚的習慣",
+    "aliases": [
+      "habitude perceptive",
+      "bâton"
+    ],
+    "source": "cane",
+    "meaning": "A tool can become a means of sensing what it encounters. / 道具を通して接するものを感じ取れるようになる。",
+    "related": [
+      "Motor habit / 運動習慣"
+    ]
+  }
+]

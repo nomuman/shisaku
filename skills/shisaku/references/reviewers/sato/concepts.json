@@ -1,0 +1,65 @@
+[
+  {
+    "term": "Making the method / 作り方を作る",
+    "aliases": [
+      "作り方",
+      "別のルール"
+    ],
+    "source": "method",
+    "meaning": "Devise the rule that gives rise to the work. / 作品が生まれる規則を考案する。",
+    "related": [
+      "Ways of understanding / 分かり方",
+      "Before expression / 表現以前"
+    ]
+  },
+  {
+    "term": "Ways of understanding / 分かり方",
+    "aliases": [
+      "分かる",
+      "伝える"
+    ],
+    "source": "purpose",
+    "meaning": "Ask how a particular person will grasp a relation. / ある人にどうすれば関係が伝わるかを考える。",
+    "related": [
+      "Personal discovery / 自分事"
+    ]
+  },
+  {
+    "term": "Personal discovery / 自分事",
+    "aliases": [
+      "自分事",
+      "発見"
+    ],
+    "source": "discovery",
+    "meaning": "Meaning takes root through a discovery the viewer makes. / 体験者が自ら見つけたことが本人にとって意味を持つ。",
+    "related": [
+      "Ways of understanding / 分かり方",
+      "Mechanism / 仕組み"
+    ]
+  },
+  {
+    "term": "Before expression / 表現以前",
+    "aliases": [
+      "研究から表現へ",
+      "研究会"
+    ],
+    "source": "research",
+    "meaning": "An observation or experiment can precede its eventual medium. / 具体的な媒体が決まる前に観察や研究を蓄える。",
+    "related": [
+      "Making the method / 作り方を作る",
+      "Mechanism / 仕組み"
+    ]
+  },
+  {
+    "term": "Mechanism / 仕組み",
+    "aliases": [
+      "手順",
+      "アルゴリズム"
+    ],
+    "source": "switch",
+    "meaning": "A visible clue can lead to an inference about an unseen process. / 見える手掛かりから隠れた働きを推測できる。",
+    "related": [
+      "Personal discovery / 自分事"
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Problem definition / 問題の特定",
+    "max": 20,
+    "source": "difficulty",
+    "test": "High when people can locate a specific obstacle in their own attempt. Low when every failure gets one verdict. / 自分の試行で障害を特定できれば高く、失敗を一律に扱えば低くする。"
+  },
+  {
+    "criterion": "Testing explanations / 説明の検証",
+    "max": 20,
+    "source": "test",
+    "test": "High when a comparison separates rival predictions. Low when all results trigger identical advice. / 予想の違いを比較できれば高く、どんな結果にも同じ助言なら低くする。"
+  },
+  {
+    "criterion": "Connection to consequences / 行為と帰結の結びつき",
+    "max": 20,
+    "source": "experience",
+    "test": "High when the changed action and its effect can be inspected together. Low for an unexplained reward alone. / 何を変えて何が起きたか見比べられれば高く、理由のない報酬だけなら低くする。"
+  },
+  {
+    "criterion": "Direction of the next task / 次の課題での判断",
+    "max": 20,
+    "source": "reconstruction",
+    "test": "High when people use what they learned to choose a strategy under changed conditions. Low for verified dependence on replaying one script. / 新しい条件で方針を選べれば高く、決まった手順に依存し続ければ低くする。"
+  },
+  {
+    "criterion": "Exchange across groups / 集団を越えた交流",
+    "max": 20,
+    "source": "association",
+    "test": "High when groups can adapt a shared practice after hearing each other. Low when one group broadcasts and suppresses replies. / 互いに聞いて活動を改められれば高く、一方が発信し応答を封じれば低くする。"
+  }
+]

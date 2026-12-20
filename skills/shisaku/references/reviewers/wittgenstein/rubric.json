@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Distinguishable operations / 操作の区別",
+    "max": 20,
+    "source": "handles",
+    "test": "High if people can predict different effects of similar controls. Low if a persistent change looks momentary. / 違う働きを予測できるか、持続的な変更が一時的に見えるか。"
+  },
+  {
+    "criterion": "Role of the utterance / 発話の役割",
+    "max": 20,
+    "source": "game",
+    "test": "High when participants know who is doing what and how to reply. Low when a request reads as confirmation. / 応答すべき人と内容が分かるか、依頼が確定に見えるか。"
+  },
+  {
+    "criterion": "Fit with actual use / 実際の用法との一致",
+    "max": 20,
+    "source": "use",
+    "test": "High when wording predicts the observed outcome in a task. Low when the next action contradicts the familiar use. / 言葉から結果を予測できるか、慣れた用法と実際が食い違うか。"
+  },
+  {
+    "criterion": "Useful groupings / 分類の適切さ",
+    "max": 20,
+    "source": "family",
+    "test": "High when near cases are findable and exceptions clear. Low when a single assumed trait hides useful members. / 近い例と例外を探せるか、一つの特徴のせいで必要な対象が消えるか。"
+  },
+  {
+    "criterion": "Learnable criteria / 習得できる判断基準",
+    "max": 20,
+    "source": "rule",
+    "test": "High when people can apply the instruction to fresh cases and correct errors. Low when every case seems equally defensible. / 初見の例に使い誤りを直せるか、何でも正当化できてしまうか。"
+  }
+]

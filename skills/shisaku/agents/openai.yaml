@@ -1,0 +1,4 @@
+interface:
+  display_name: "SHISAKU"
+  short_description: "Review ideas and UX with source-grounded thinkers"
+  default_prompt: "Use $shisaku to review this product idea, verify sources, and show which changes are worth testing."

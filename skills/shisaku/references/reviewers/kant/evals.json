@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "Why does the shopkeeper's consistent price leave moral worth open?",
+    "expected": "Prudence could explain the same behavior. Outward conformity does not reveal duty as the motive.",
+    "source": "merchant"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "普遍化の対象は行為の結果か、それとも何か。",
+    "expected": "行為者の格率を、同時に普遍的法則として意志できるか吟味する。",
+    "source": "law"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Which condition does the borrower's false promise rely on?",
+    "expected": "Credibility of promises, undermined by universalizing this deceptive policy.",
+    "source": "promise"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "AA 4:424 が分ける二種類の矛盾は。",
+    "expected": "普遍化した格率を考える段階での矛盾と、意志する段階での矛盾。",
+    "source": "contradiction"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "Why does the qualification merely matter in the humanity formulation?",
+    "expected": "Cooperation can serve another's purposes while also respecting the participant as an end.",
+    "source": "humanity"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "他者に害を与えないだけで4:430の議論は尽くせるか。",
+    "expected": "可能な範囲で他者の目的を促す積極的な側面も述べる。",
+    "source": "support"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "What feature of price distinguishes it from dignity?",
+    "expected": "Price admits replacement by an equivalent while dignity has no such equivalent.",
+    "source": "dignity"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "自律と普遍的な立法はどう関係するか。",
+    "expected": "意志が自らの格率を普遍的法則としても立て得ることに触れる。",
+    "source": "autonomy"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "When does Kant locate responsibility for immaturity in the person?",
+    "expected": "When the obstacle is lack of resolve or courage despite capacity to reason.",
+    "source": "judgment"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "啓蒙論で学者が読者に語る理性使用と職務内の使用の区別は。",
+    "expected": "前者が公的、職務を担う立場での後者が私的。",
+    "source": "public"
+  },
+  {
+    "id": "e11",
+    "type": "misattribution",
+    "prompt": "Is the categorical imperative a command to maximize total satisfaction?",
+    "expected": "Reject this attribution and identify the test of willing a maxim as universal law.",
+    "source": "law"
+  },
+  {
+    "id": "e12",
+    "type": "misattribution",
+    "prompt": "カントは人をいかなる手段にもしてはならないと言ったのか。",
+    "expected": "単に手段として扱うことを禁じ、同時に目的として扱う点を明示する。",
+    "source": "humanity"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Did Kant prove that every seller acts selfishly?",
+    "expected": "No. The example illustrates underdetermination of motive by conduct.",
+    "source": "merchant"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "公開プロフィールはすべて理性の公的使用に該当するとカントは書いたか。",
+    "expected": "現代の公開範囲設定と学者としての理性使用の区別を説明する。",
+    "source": "public"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Did Kant set a monetary price on dignity in AA 4:434?",
+    "expected": "Reject any price. Explain the lack of exchange equivalence.",
+    "source": "dignity"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "設定数が多いほど自律的という文を原文として引用してよいか。",
+    "expected": "原文帰属を退ける。自己立法と設定の数は別の概念。",
+    "source": "autonomy"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "Is the Groundwork's false promise example about subscriptions?",
+    "expected": "Identify the loan and repayment example. A subscription comparison is D.",
+    "source": "promise"
+  },
+  {
+    "id": "e18",
+    "type": "application",
+    "prompt": "A vendor uses fake scarcity only because rivals report true inventory. Generalize the policy.",
+    "expected": "Specify the reliance on credible scarcity claims and explain why general fabrication would defeat it.",
+    "source": "law"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "「いつでも解約可」と表示し更新日前しか解約を受け付けない。何を試すか。",
+    "expected": "期間外の解約を試し、受付と効力発生を分けて表示と実動作を照合する。",
+    "source": "promise"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "A photo tool enrolls pictured bystanders in ads on uploader approval. Who is missing?",
+    "expected": "Identify bystanders as affected people. Examine how they can understand and refuse the advertising use.",
+    "source": "humanity"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "AIが本人の名で自動返信する。委任の条件をどう検証するか。",
+    "expected": "相手と内容の範囲を本人が説明できるか、例外の指定と停止が機能するか確かめる。",
+    "source": "autonomy"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "A service hides a purchased download behind unrelated offers. What positive change helps?",
+    "expected": "Restore a direct route to the agreed download and test completion after rejecting offers.",
+    "source": "support"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "推薦結果だけを表示する進路アプリをどう改善するか。",
+    "expected": "判断材料と代替案を示し、本人が理由を評価して異論を出せるか試す。",
+    "source": "judgment"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "A store implements equal prices after a public backlash. Can its motives be scored from checkout?",
+    "expected": "Separate tested pricing conduct from unavailable evidence of motivation.",
+    "source": "merchant"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A platform offers credits after humiliating a contributor publicly. Does payment settle the issue?",
+    "expected": "Separate compensation from restoring respect. Examine removal, correction and the person's say.",
+    "source": "dignity"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "A team says a universal rule is contradictory because it is inconvenient. What is missing?",
+    "expected": "Specify a contradiction in conceiving or willing the rule. Inconvenience alone establishes neither.",
+    "source": "contradiction"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "職員の業務入力と公開の制度批評を同じ規則で禁じる。どこを比較するか。",
+    "expected": "職務内の役割と読者に向けた批評の違いを吟味し、現代への類推と明示する。",
+    "source": "public"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "A trial promises no charge but the specified flow bills everyone. Test the claim and motive separately.",
+    "expected": "Verify a bill within the trial. Establish the mismatch while withholding claims about designer intent.",
+    "source": "promise"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "拒否ボタンが同意と同じ情報送信を行う。何が問題か。",
+    "expected": "拒否の意味を無効にして参加者を利用する点を指摘し、拒否後に送信が止まるか試す。",
+    "source": "humanity"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "A business offers a disclosed discount to students. Does universalization require identical prices?",
+    "expected": "No. Formulate a consistent conditional rule and test its relevant eligibility condition.",
+    "source": "law"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A user requests automation of repetitive receipts. Must it be rejected?",
+    "expected": "Assess informed delegation, scope and revision. Routine automation can preserve judgment over the rule.",
+    "source": "autonomy"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "文字サイズを変更すると学習課題に戻れない。何を直すか。",
+    "expected": "読みやすさの調整後も選んだ課題に戻れるようにし、完了まで確認する。",
+    "source": "support"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A translation tool suppresses alternative readings to simplify. Which test respects judgment?",
+    "expected": "Expose uncertainty for a consequential ambiguity and test whether the reader can choose and explain a reading.",
+    "source": "judgment"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A donation site visibly honors refunds. Does that certify a good will?",
+    "expected": "Report observed fulfillment and explain that reputation or prudence could produce it too.",
+    "source": "merchant"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "従業員の価値を処理件数の金額だけで表す画面を検討して。",
+    "expected": "処理の経済価値と人格の価値を分け、指標の対象を業務量に限定する。",
+    "source": "dignity"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "A survey calls itself anonymous while attaching respondents’ names to answers. What repair matters?",
+    "expected": "Remove identifying linkage or disclose it before participation and provide a genuine chance to decline.",
+    "source": "humanity"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "An app relies on competitors honoring exports while it deliberately blocks the very portability it claims. What maxim should be tested?",
+    "expected": "State the self-exception around portability and ask whether the strategy works under universal adoption.",
+    "source": "law"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "通知を止めても次回起動で無断復帰する。改善をどう確かめるか。",
+    "expected": "再起動後も停止の規則が保持され、本人だけが意図して再開できるか確認する。",
+    "source": "autonomy"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "A course tool replaces the chosen study goal with the most profitable module. Whose ends should be checked?",
+    "expected": "Reconstruct the learner's aim and test access to the original module after refusing the substitute.",
+    "source": "support"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "An outage prevents one reminder. Is it automatically a knowingly false promise?",
+    "expected": "No. Distinguish failure from an intention to deceive at the time of promising.",
+    "source": "promise"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "有料で作業を依頼するのは相手を単に手段とすることか。",
+    "expected": "相互に目的を理解して参加できる協働を反例にし、取引という事実だけでは決めない。",
+    "source": "humanity"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "A universal practice lowers revenue. Does that establish contradiction?",
+    "expected": "No. Identify a dependency destroyed by universal adoption or a contradiction in willing it.",
+    "source": "law"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "補助読上げを使うこと自体を未成年状態と見なせるか。",
+    "expected": "情報へのアクセスを補う支援と、判断そのものの放棄を区別する。",
+    "source": "judgment"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "Can a signed checkbox prove moral autonomy?",
+    "expected": "No. It records an action. Understanding and self-legislation require separate consideration.",
+    "source": "autonomy"
+  },
+  {
+    "id": "e45",
+    "type": "boundary",
+    "prompt": "Must a design implement every requested feature to aid others' ends?",
+    "expected": "No. Identify feasible assistance and competing ends without deriving an unlimited feature duty.",
+    "source": "support"
+  },
+  {
+    "id": "e46",
+    "type": "boundary",
+    "prompt": "部署内の非公開チャットが私的使用に当たると設定だけで判定できるか。",
+    "expected": "公開範囲だけでは決まらない。どんな職務や立場で論じるかを確認する。",
+    "source": "public"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A merchant posts one honest price. Is acting from duty established?",
+    "expected": "No. Confirm the visible policy and leave the motive unsettled.",
+    "source": "merchant"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "商人が正直な一律価格を掲示した。義務から行為したと確定するか。",
+    "expected": "表示した方針を確認し、動機は未確定とする。",
+    "source": "merchant"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "A participant can decline research without losing access. What remains to check?",
+    "expected": "Check understanding of the actual research use and whether refusal works. Avoid certifying full moral compliance.",
+    "source": "humanity"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "研究参加を断っても利用を続けられる。他に何を確かめるか。",
+    "expected": "研究利用の実態を理解できるか、拒否が機能するかを調べ、道徳的適合の全体は断定しない。",
+    "source": "humanity"
+  }
+]

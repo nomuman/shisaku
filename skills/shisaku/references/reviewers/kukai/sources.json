@@ -1,0 +1,65 @@
+[
+  {
+    "id": "syllable",
+    "kind": "A",
+    "work": "空海 / Kūkai, 声字実相義 / Shōji jissō gi",
+    "locator": "T2429, vol. 77, 402b04–08",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2429_,77,0402",
+    "note": "The syllable A is treated as an utterance, a name of the Dharma body and an entry into the non-arising of phenomena. / 阿の発声、法身の名、諸法本不生の義を一字に見る。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "resonance",
+    "kind": "A",
+    "work": "空海 / Kūkai, 声字実相義 / Shōji jissō gi",
+    "locator": "T2429, vol. 77, 402b10–19",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2429_,77,0402",
+    "note": "The verse relates sound to five elements, language to ten realms, signs to six kinds of objects and reality to the Dharma body. The gloss distinguishes basis and activity. / 頌は五大と響き、十界と言語、六塵と文字、法身と実相を結ぶ。続く釈は体と用を分ける。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "inflection",
+    "kind": "A",
+    "work": "空海 / Kūkai, 声字実相義 / Shōji jissō gi",
+    "locator": "T2429, vol. 77, 402b25–28",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2429_,77,0402",
+    "note": "Sound takes patterned form through duration, pitch and modulation. The account then relates pattern and naming through mutual dependence. / 声の長短・高低・抑揚に文を捉え、文と名字の相互依存を説く。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "objects",
+    "kind": "A",
+    "work": "空海 / Kūkai, 声字実相義 / Shōji jissō gi",
+    "locator": "T2429, vol. 77, 402c20–22",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2429_,77,0402",
+    "note": "Visible form, sound, scent, taste, touch and mental objects each have the character of signs. / 色・声・香・味・触・法のいずれにも文字としての相がある。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "discernment",
+    "kind": "A",
+    "work": "空海 / Kūkai, 声字実相義 / Shōji jissō gi",
+    "locator": "T2429, vol. 77, 402c23–29",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2429_,77,0402",
+    "note": "The verse and gloss allow forms to occasion confusion or awakening depending on the perceiver. / 色が受け手に応じて迷いにも悟りにも通じると説く。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "practice",
+    "kind": "A",
+    "work": "空海 / Kūkai, 即身成仏義 / Sokushin jōbutsu gi",
+    "locator": "T2428, vol. 77, 383a08–14",
+    "url": "https://21dzk.l.u-tokyo.ac.jp/SAT/ddb-sat2.php?kaeri=&mode=detail&nonum=&useid=2428_,77,0383",
+    "note": "Body, speech and mind figure in mutual empowerment. A practitioner makes a seal, recites mantra and abides in meditative concentration. / 身・語・心の三密の加持を説き、行者の印契・真言の読誦・三摩地を挙げる。",
+    "edition": "大正新脩大藏經 / Taishō canon, SAT DB, kanbun"
+  },
+  {
+    "id": "embodiment",
+    "kind": "C",
+    "work": "John Krummel, Kūkai",
+    "locator": "Introduction and §3.9, Enlightenment via Embodiment",
+    "url": "https://plato.stanford.edu/entries/kukai/",
+    "note": "Krummel situates embodiment in Shingon practice and the relation of practitioner and cosmos. / 身体を通じた成仏を真言密教の実践と行者と宇宙の関係から解釈する。",
+    "edition": "Stanford Encyclopedia of Philosophy, 2026 revision"
+  }
+]

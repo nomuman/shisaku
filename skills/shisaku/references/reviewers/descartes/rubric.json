@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Basis of the claim / 主張の根拠",
+    "max": 20,
+    "source": "evidence",
+    "test": "High when a displayed status matches a verified event. Low when missing data becomes a claim of failure. / 確認済みの出来事に表示が対応すれば高く、欠測を失敗と断定すれば低く評価。"
+  },
+  {
+    "criterion": "Separable difficulties / 困難の分割",
+    "max": 20,
+    "source": "division",
+    "test": "High when a failed step can be isolated and corrected. Low when one vague error conflates independent causes. / 失敗した工程を特定し修正できれば高く、異なる原因が一つの曖昧なエラーに混ざれば低く評価。"
+  },
+  {
+    "criterion": "Order of dependencies / 前提と結論の順序",
+    "max": 20,
+    "source": "order",
+    "test": "High when prerequisites can be checked before commitment. Low when a binding choice precedes essential terms. / 確定前に前提を確かめられれば高く、重要条件を知る前に確定させれば低く評価。"
+  },
+  {
+    "criterion": "Coverage of exceptions / 例外の網羅",
+    "max": 20,
+    "source": "review",
+    "test": "High when success, interruption and recovery have consistent outcomes. Low when a reproduced exception leaves contradictory states. / 成功、中断、復帰で結果が整合すれば高く、再現できる例外で状態が矛盾すれば低く評価。"
+  },
+  {
+    "criterion": "Judgment under uncertainty / 不確かな状況での判断",
+    "max": 20,
+    "source": "suspend",
+    "test": "High when a user can defer a disputed conclusion and still take a justified next step. Low when progress forces unsupported assent. / 結論を保留しても根拠のある次の行動が取れれば高く、進むために根拠のない同意を強いるなら低く評価。"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "term": "Nonaction / 無為",
+    "aliases": [
+      "無為",
+      "无为",
+      "wuwei",
+      "wu wei"
+    ],
+    "source": "less",
+    "meaning": "Read as reducing deliberate imposition while allowing something to be accomplished. / 作為を減らしても事が成るという読み。",
+    "related": [
+      "Spontaneity / 自然",
+      "Yielding / 柔弱"
+    ]
+  },
+  {
+    "term": "Spontaneity / 自然",
+    "aliases": [
+      "自然",
+      "ziran",
+      "自ずから"
+    ],
+    "source": "self",
+    "meaning": "What happens of itself, here in the people's account of completion. / 民の立場から見て自ずから成ること。",
+    "related": [
+      "Nonaction / 無為",
+      "Use of absence / 無の用"
+    ]
+  },
+  {
+    "term": "Use of absence / 無の用",
+    "aliases": [
+      "無",
+      "有無",
+      "無之以為用"
+    ],
+    "source": "use",
+    "meaning": "An opening enables a use that the surrounding form supports. / 周囲の形に支えられた空きが使い道を生む。",
+    "related": [
+      "Spontaneity / 自然",
+      "Sufficiency and stopping / 知足と知止"
+    ]
+  },
+  {
+    "term": "Sufficiency and stopping / 知足と知止",
+    "aliases": [
+      "知足",
+      "知止",
+      "zhizu",
+      "zhizhi"
+    ],
+    "source": "enough",
+    "meaning": "Recognize enough and the point at which to stop. / 足りる量と止め時を見極める。",
+    "related": [
+      "Nonaction / 無為"
+    ]
+  },
+  {
+    "term": "Yielding / 柔弱",
+    "aliases": [
+      "柔弱",
+      "柔",
+      "rou"
+    ],
+    "source": "water",
+    "meaning": "The water image unsettles a simple equation of hardness with power. / 水の例が硬さと強さを同一視する見方を揺さぶる。",
+    "related": [
+      "Nonaction / 無為"
+    ]
+  }
+]

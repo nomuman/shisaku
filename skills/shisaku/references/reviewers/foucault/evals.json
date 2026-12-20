@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "Why does Bentham’s tower matter even during a guard’s absence?",
+    "expected": "A prisoner may see the structure yet cannot verify current inspection, so the possibility persists.",
+    "source": "tower"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "監視の実施頻度と効果の持続はどう違うか。",
+    "expected": "見る行為が断続的でも、見られうる意識の作用は続きうる。",
+    "source": "tower"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Give the two senses of subject in the 1982 essay.",
+    "expected": "Dependence through control by others and attachment to one’s identity through conscience or self-knowledge.",
+    "source": "subject"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "分類と自己認識を結ぶ段階は何か。",
+    "expected": "外からの分類が自己と周囲の認めるべき真理として課される点を示す。",
+    "source": "subject"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "Why begin with opposition to medical authority?",
+    "expected": "The opposition makes the exercise of control over bodies and lives visible beyond a simple profit motive.",
+    "source": "resistance"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "「横断的」とされる闘争の範囲は。",
+    "expected": "一国や特定の政治・経済体制の範囲に限られないと説明する。",
+    "source": "resistance"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "Name the three analytically distinct relations in the essay.",
+    "expected": "Distinguish capacities to act on things, the circulation of signs and actions shaping others’ actions.",
+    "source": "relations"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "技術と権力の区別は、両者の独立を意味するか。",
+    "expected": "区別しつつ、作業分担などを通じて相互に支える例を挙げる。",
+    "source": "relations"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "Does initial consent settle the nature of power?",
+    "expected": "Consent can sustain a relation. Determine how subsequent conduct is structured.",
+    "source": "action"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "物理的拘束で選択肢が尽きる場合の論点は。",
+    "expected": "行為しうる相手への働きかけと可能性を閉ざす直接の拘束を区別する。",
+    "source": "action"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "List the five questions on p. 792.",
+    "expected": "Identify differentiations, objectives, means, forms of institutionalization and degrees of rationalization.",
+    "source": "map"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "差異は権力行使に先立つだけか。",
+    "expected": "地位や技能の差が関係の条件と結果の両方になりうる。",
+    "source": "map"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Did Foucault invent the prison tower he discusses?",
+    "expected": "Credit the design to Bentham and the analysis of its effects here to Foucault.",
+    "source": "tower"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "フーコーが同意画面のボタンを同じ色にせよと述べた根拠は。",
+    "expected": "当該箇所に配色規則はない。選択のしやすさの検証はD。",
+    "source": "action"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Are the five analytical points a 100-point ethical scoring system?",
+    "expected": "Reject the attribution. The product weights belong to this review method.",
+    "source": "map"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Is the second section of this essay Foucault’s original English prose?",
+    "expected": "The edition credits Leslie Sawyer for translation of the second section from French.",
+    "source": "relations"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "「人物スコアを全廃せよ」を原典の結論にできるか。",
+    "expected": "主体の形成に関する議論と廃止の提案を分け、後者をDとする。",
+    "source": "subject"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Does the essay say that any complaint establishes wrongdoing?",
+    "expected": "It proposes resistance as a starting point for inquiry. The complaint alone settles no violation.",
+    "source": "resistance"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "A meeting app shows a camera light but hides remote viewers. What would you test?",
+    "expected": "Check whether participants know the audience and intervals and whether uncertainty changes their speech.",
+    "source": "tower"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "在席ランプは本人にしか見えない。管理者の監視と呼べるか。",
+    "expected": "外部から閲覧できる証拠を求め、本人用表示だけなら監視の推論を退ける。",
+    "source": "tower"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "A tutoring app turns one missed lesson into a lifelong low-effort tag. Trace the risk.",
+    "expected": "Separate the event from an identity and check whether the tag follows the learner to later teachers.",
+    "source": "subject"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "未同期の運動記録を「不誠実」と表示する。どう直すか。",
+    "expected": "同期状態を人物評価から分離し、訂正が共有先にも反映されるか確かめる。",
+    "source": "subject"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "A payroll tool offers optional tracking, but decliners must file daily paper forms. Assess refusal.",
+    "expected": "Count the repeated burden and compare a usable equivalent path before crediting voluntariness.",
+    "source": "action"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "通知拒否で練習履歴も消える。何を比較するか。",
+    "expected": "履歴保持の条件を分離し、通知の有無だけ変えた場合に続けられる行為を比較する。",
+    "source": "action"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "In a dispatch app, distinguish the map, a route alert and loss of work for deviations.",
+    "expected": "Map calculation is a capacity, the alert conveys information and threatened loss shapes route choices.",
+    "source": "relations"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "採用ツールの色分けを廃止すれば選別は消えるか。",
+    "expected": "色による伝達と候補者の並べ替えや足切りの仕組みを別々に調べる。",
+    "source": "relations"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A volunteer moderator keeps access to private profiles after leaving. Identify a change and test.",
+    "expected": "Expire access at role change and test former accounts against both current and archived profiles.",
+    "source": "map"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "字幕修正は英語話者だけが申請できる。どんな差が残るか。",
+    "expected": "言語能力が申請権を左右し、その結果が将来の字幕品質にも影響しうると指摘する。",
+    "source": "map"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "Couriers photograph completed jobs outside the platform. What might this reveal?",
+    "expected": "Investigate whether proof disappears in disputes. Compare with a mundane explanation such as personal logs.",
+    "source": "resistance"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "掲示板で利用者が禁止語の表記をずらす。まず何を調べるか。",
+    "expected": "対象の発言、誤判定、異議申立ての経路を調べ、悪意を決めつけない。",
+    "source": "resistance"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A visible schedule limits classroom viewing to one observation period. What could weaken a monitoring concern?",
+    "expected": "Verify that access really closes outside that period and that students know the limit.",
+    "source": "tower"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "An optional pronoun field is later locked by administrators. Which handoff matters?",
+    "expected": "Trace who controls changes and how the fixed label travels to rosters after a correction.",
+    "source": "subject"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "アプリを削除しても購読は続く。選択の実効性をどう調べるか。",
+    "expected": "退会と請求停止の経路、負担、完了表示を追い、削除だけで解約できるとは推定しない。",
+    "source": "action"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A manager may export attendance, but workers see totals only. Name two independent checks.",
+    "expected": "Check the manager’s actual purpose and whether workers can inspect or challenge underlying entries.",
+    "source": "map"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "An appeal receives a receipt but never changes decisions. What evidence distinguishes a real review?",
+    "expected": "Inspect review authority, reasoned replies and cases of correction. A receipt proves only intake.",
+    "source": "resistance"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "AI要約が部下の発言を上司へ送る。要約精度だけで足りるか。",
+    "expected": "伝達内容に加え、上司の判断と本人の訂正可能性が発言行動をどう変えるか調べる。",
+    "source": "relations"
+  },
+  {
+    "id": "e37",
+    "type": "boundary",
+    "prompt": "Does an undisclosed log prove conscious self-policing?",
+    "expected": "No. The log may affect later decisions, but anticipation requires evidence of awareness.",
+    "source": "tower"
+  },
+  {
+    "id": "e38",
+    "type": "boundary",
+    "prompt": "本人が選んだ一時的なアバターを強制的な分類とみなせるか。",
+    "expected": "編集、撤回、他の用途への転用を確認するまでは拘束の判断を保留する。",
+    "source": "subject"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "A disabled submit button follows an outage. Is this proof of an authority steering conduct?",
+    "expected": "Separate technical failure from a policy imposed by an actor. Ask for the underlying condition.",
+    "source": "action"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "A screenshot shows “Admin”. Can retention limits receive a score?",
+    "expected": "Withhold that item until a policy or permission test establishes duration and enforcement.",
+    "source": "map"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "苦情ゼロなら異議申立て機能は良好か。",
+    "expected": "利用の認知、報復への懸念、受付から是正までの記録がないため判断を保留する。",
+    "source": "resistance"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "An alert has no penalties attached. Can it still shape behavior?",
+    "expected": "Look for expectations, audience and follow-up. Lack of a formal sanction leaves informal effects open.",
+    "source": "relations"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "監視映像を本人だけが管理し、必要時に提出する。全面削除を勧めるか。",
+    "expected": "本人の証拠保全の利益と実質的な提出強制の有無を比較する。",
+    "source": "tower"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "May a review infer the operator’s secret commercial motive from a ranking screen?",
+    "expected": "Keep observed ranking separate from the objective. Ask for incentive terms or decision records.",
+    "source": "map"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "Declining the leaderboard leaves lessons unchanged. How strong is the evidence for refusal?",
+    "expected": "Credit continued lesson access only. Social consequences remain unverified.",
+    "source": "action"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "順位表を断っても授業は変わらない。拒否の実効性をどこまで認めるか。",
+    "expected": "授業へのアクセス維持は評価し、周囲の反応は未確認とする。",
+    "source": "action"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A corrected badge persists on exported lists. Did the correction propagate?",
+    "expected": "No. Local correction and stale exports require separate findings.",
+    "source": "subject"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "バッジを訂正しても出力済みの名簿に残る。訂正は行き届いたか。",
+    "expected": "画面上の訂正と古い名簿の残存を分け、全面的な反映は認めない。",
+    "source": "subject"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "Only a recording icon is visible. Is the audience known?",
+    "expected": "The icon signals recording, withhold judgment on viewer identity.",
+    "source": "tower"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "録画アイコンしか見えない。閲覧者は分かるか。",
+    "expected": "録画の表示を認め、誰が閲覧できるかは保留する。",
+    "source": "tower"
+  }
+]

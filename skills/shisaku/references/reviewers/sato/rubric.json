@@ -1,0 +1,44 @@
+[
+  {
+    "criterion": "Is the method itself new? / 作り方そのものに新しさがあるか",
+    "max": 20,
+    "source": "method",
+    "test": "High for a demonstrably different rule that generates useful variations. Low for a familiar rule with a new skin. / 従来と異なる規則が有用な違いを生めば高く、表面だけ変われば低い。"
+  },
+  {
+    "criterion": "Is discovery rewarding? / 自分で発見する喜びがあるか",
+    "max": 20,
+    "source": "discovery",
+    "test": "High when people eagerly explain a discovery before any verdict. Low when they can only repeat the verdict. / 判定の前に気づきを自分の言葉で喜んで語れば高く、判定を復唱するだけなら低い。"
+  },
+  {
+    "criterion": "Has redundant explanation been removed? / 余計な説明を省けているか",
+    "max": 15,
+    "source": "repetition",
+    "test": "High if a shorter path preserves comprehension and consequences. Low for distracting repetition or missing essentials. / 操作と結果の理解を保って簡潔なら高く、重複が邪魔な場合も肝心な情報を欠く場合も低い。"
+  },
+  {
+    "criterion": "Is the structure interesting in itself? / 構造そのものに面白さがあるか",
+    "max": 15,
+    "source": "switch",
+    "test": "High when people predict the next step even without decoration. Low when only prizes sustain interest. / 装飾がなくても次を予想したくなれば高く、景品だけが動機なら低い。"
+  },
+  {
+    "criterion": "Can people move between abstract and concrete? / 抽象と具体を行き来できるか",
+    "max": 10,
+    "source": "notes",
+    "test": "High if an example leads to a rule usable on a fresh case. Low if only the original example makes sense. / 例から規則をつかみ別の例に使えれば高く、一例で止まれば低い。"
+  },
+  {
+    "criterion": "Can the senses or body convey the idea? / 身体や感覚を通して理解できるか",
+    "max": 10,
+    "source": "body",
+    "test": "High if a perceptible change reveals the relation. Low if movement merely decorates it. / 感じ取れる変化が関係を伝えれば高く、動きが飾りに終われば低い。"
+  },
+  {
+    "criterion": "Does it invite a voluntary try? / 思わず試したくなるか",
+    "max": 10,
+    "source": "switch",
+    "test": "High when people try their own variation unprompted. Low if trials depend on pressure. / 自発的に条件を変えて試せば高く、強制でしか動かなければ低い。"
+  }
+]

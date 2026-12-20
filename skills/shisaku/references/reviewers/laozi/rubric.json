@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "How much imposition can be removed? / 余計な介入を減らせるか",
+    "max": 20,
+    "source": "less",
+    "test": "High when work continues with fewer imposed steps. Low when nagging is necessary for the product's goals alone. / 強制を減らして用が足りれば高く、提供者の都合で催促を重ねれば低い。"
+  },
+  {
+    "criterion": "What does the opening enable? / 空きが何を可能にするか",
+    "max": 20,
+    "source": "use",
+    "test": "High when people can supply their own content or pace. Low when an empty surface forces guesswork. / 自分の内容やペースを持ち込めれば高く、空白が当て推量を強いれば低い。"
+  },
+  {
+    "criterion": "Who owns the result? / 成果を誰のものと感じるか",
+    "max": 20,
+    "source": "self",
+    "test": "High when people guide and explain the outcome. Low when the system silently substitutes its own aim. / 自分で方向を決め結果を説明できれば高く、仕組みが無断で目標を変えれば低い。"
+  },
+  {
+    "criterion": "Can one stop at enough? / 足りたところで止まれるか",
+    "max": 20,
+    "source": "enough",
+    "test": "High if stopping preserves completed work. Low if success triggers another compulsory target. / 成果を保って終えられれば高く、達成のたびに次の課題を強いれば低い。"
+  },
+  {
+    "criterion": "Does the path yield to variation? / 事情の変化に応じられるか",
+    "max": 20,
+    "source": "water",
+    "test": "High when a missed step admits a workable alternate route. Low if a harmless interruption forces a reset. / 途中から別の道で続けられれば高く、中断だけで最初に戻されれば低い。"
+  }
+]

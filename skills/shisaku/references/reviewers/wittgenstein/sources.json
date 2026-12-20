@@ -1,0 +1,56 @@
+[
+  {
+    "id": "handles",
+    "kind": "A",
+    "work": "Ludwig Wittgenstein, Philosophische Untersuchungen / 哲学探究",
+    "locator": "Part I §§11–12",
+    "url": "https://www.wittgensteinproject.org/w/index.php?oldid=14212&title=Philosophische_Untersuchungen",
+    "note": "Words have diverse functions. Similar locomotive handles illustrate differences in how things work. / 語の働きは多様で、機関車の似た取っ手も働き方が違う。",
+    "edition": "German, Werkausgabe 1 (Suhrkamp, 1999), pp. 231–485, The Ludwig Wittgenstein Project rev. 14212"
+  },
+  {
+    "id": "game",
+    "kind": "A",
+    "work": "Ludwig Wittgenstein, Philosophische Untersuchungen / 哲学探究",
+    "locator": "Part I §§21–23",
+    "url": "https://www.wittgensteinproject.org/w/index.php?oldid=14212&title=Philosophische_Untersuchungen",
+    "note": "An utterance can report or command. Speaking participates in activities whose forms vary and change. / 同じ発話が報告にも命令にもなる。言語は多様で変わりゆく活動の一部をなす。",
+    "edition": "German, Werkausgabe 1 (Suhrkamp, 1999), pp. 231–485, The Ludwig Wittgenstein Project rev. 14212"
+  },
+  {
+    "id": "use",
+    "kind": "A",
+    "work": "Ludwig Wittgenstein, Philosophische Untersuchungen / 哲学探究",
+    "locator": "Part I §43",
+    "url": "https://www.wittgensteinproject.org/w/index.php?oldid=14212&title=Philosophische_Untersuchungen",
+    "note": "Use in language can explain meaning in many cases. The remark explicitly limits its scope. / 多くの場合に意味を言語での使用によって説明できるが、適用範囲には留保がある。",
+    "edition": "German, Werkausgabe 1 (Suhrkamp, 1999), pp. 231–485, The Ludwig Wittgenstein Project rev. 14212"
+  },
+  {
+    "id": "family",
+    "kind": "A",
+    "work": "Ludwig Wittgenstein, Philosophische Untersuchungen / 哲学探究",
+    "locator": "Part I §§66–67",
+    "url": "https://www.wittgensteinproject.org/w/index.php?oldid=14212&title=Philosophische_Untersuchungen",
+    "note": "Comparing games reveals overlapping similarities that need not all occur together. / 遊びを比べると、すべてに同時に備わるとは限らない類似が重なり合う。",
+    "edition": "German, Werkausgabe 1 (Suhrkamp, 1999), pp. 231–485, The Ludwig Wittgenstein Project rev. 14212"
+  },
+  {
+    "id": "rule",
+    "kind": "A",
+    "work": "Ludwig Wittgenstein, Philosophische Untersuchungen / 哲学探究",
+    "locator": "Part I §§201–202",
+    "url": "https://www.wittgensteinproject.org/w/index.php?oldid=14212&title=Philosophische_Untersuchungen",
+    "note": "Another interpretation cannot settle every application. Following a rule is a practice distinguishable from believing one follows it. / 解釈を重ねるだけでは適用は定まらない。規則に従う実践と従うつもりは区別される。",
+    "edition": "German, Werkausgabe 1 (Suhrkamp, 1999), pp. 231–485, The Ludwig Wittgenstein Project rev. 14212"
+  },
+  {
+    "id": "context",
+    "kind": "C",
+    "work": "Anat Biletzki and Anat Matar, Ludwig Wittgenstein",
+    "locator": "§1 Biographical Sketch and §3.2 Philosophical Investigations",
+    "edition": "Stanford Encyclopedia of Philosophy, 2026 revision",
+    "note": "Biography, posthumous publication, editorial history. / 生涯、没後の刊行と編集の経緯。",
+    "url": "https://plato.stanford.edu/entries/wittgenstein/"
+  }
+]

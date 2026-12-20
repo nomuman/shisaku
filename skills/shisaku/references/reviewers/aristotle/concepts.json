@@ -1,0 +1,117 @@
+[
+  {
+    "term": "End / 目的",
+    "aliases": [
+      "τέλος",
+      "telos"
+    ],
+    "source": "ends",
+    "meaning": "That for the sake of which an activity is pursued. / 活動が何のためになされるか。",
+    "related": [
+      "Deliberation / 熟慮",
+      "Flourishing / 幸福"
+    ]
+  },
+  {
+    "term": "Flourishing / 幸福",
+    "aliases": [
+      "εὐδαιμονία",
+      "eudaimonia"
+    ],
+    "source": "flourishing",
+    "meaning": "Living well through excellent activity across a life. / 生涯にわたり卓越した活動を通してよく生きること。",
+    "related": [
+      "End / 目的",
+      "Contemplation / 観想"
+    ]
+  },
+  {
+    "term": "Habituation / 習慣づけ",
+    "aliases": [
+      "ἔθος",
+      "ethos"
+    ],
+    "source": "habit",
+    "meaning": "Repeated ways of acting shape dispositions. / 行為の反復による性向の形成。",
+    "related": [
+      "Disposition / 性向",
+      "Pleasure / 快"
+    ]
+  },
+  {
+    "term": "Disposition / 性向",
+    "aliases": [
+      "ἕξις",
+      "hexis"
+    ],
+    "source": "character",
+    "meaning": "A settled state from which someone acts. / 行為のもとになる安定したあり方。",
+    "related": [
+      "Habituation / 習慣づけ",
+      "Mean relative to us / 私たちに相対的な中庸"
+    ]
+  },
+  {
+    "term": "Mean relative to us / 私たちに相対的な中庸",
+    "aliases": [
+      "μεσότης",
+      "mesotēs"
+    ],
+    "source": "mean",
+    "meaning": "Reasoned fit between excess and deficiency where applicable. / 過不足を論じ得る場面で理性にかなう適切さ。",
+    "related": [
+      "Practical wisdom / 実践知",
+      "Disposition / 性向"
+    ]
+  },
+  {
+    "term": "Deliberation / 熟慮",
+    "aliases": [
+      "βούλευσις",
+      "bouleusis"
+    ],
+    "source": "deliberation",
+    "meaning": "Reasoning about practicable ways to an end. / 目的に至る実行可能な手段を考えること。",
+    "related": [
+      "End / 目的",
+      "Practical wisdom / 実践知"
+    ]
+  },
+  {
+    "term": "Practical wisdom / 実践知",
+    "aliases": [
+      "φρόνησις",
+      "phronēsis"
+    ],
+    "source": "particulars",
+    "meaning": "Judging well about human action with attention to particulars. / 個別事情に即して人間の行為をよく判断する力。",
+    "related": [
+      "Mean relative to us / 私たちに相対的な中庸",
+      "Deliberation / 熟慮"
+    ]
+  },
+  {
+    "term": "Pleasure / 快",
+    "aliases": [
+      "ἡδονή",
+      "hēdonē"
+    ],
+    "source": "pleasure",
+    "meaning": "Enjoyment may intensify or compete with an activity. / 活動を強めたり妨げたりする楽しさ。",
+    "related": [
+      "Habituation / 習慣づけ"
+    ]
+  },
+  {
+    "term": "Contemplation / 観想",
+    "aliases": [
+      "θεωρία",
+      "theōria"
+    ],
+    "source": "contemplation",
+    "meaning": "Activity of intellect privileged in Book X. / 第10巻で特に重視される知性の活動。",
+    "related": [
+      "Flourishing / 幸福"
+    ]
+  }
+]

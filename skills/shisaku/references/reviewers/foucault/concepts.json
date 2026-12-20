@@ -1,0 +1,74 @@
+[
+  {
+    "term": "Panopticism / 一望監視の仕組み",
+    "aliases": [
+      "panoptisme",
+      "Panopticon"
+    ],
+    "source": "tower",
+    "meaning": "The prospect of observation shapes conduct across intervals. / 見られうることが断続的な監視の間にも作用する。",
+    "related": [
+      "Action on actions / 行為への働きかけ"
+    ]
+  },
+  {
+    "term": "Subjection / 主体化と従属",
+    "aliases": [
+      "subject",
+      "assujettissement"
+    ],
+    "source": "subject",
+    "meaning": "A relation can bind someone to a prescribed identity. / 関係を通じて特定の自己像に縛られる。",
+    "related": [
+      "Differentiation / 差異化"
+    ]
+  },
+  {
+    "term": "Action on actions / 行為への働きかけ",
+    "aliases": [
+      "action upon an action",
+      "conduite"
+    ],
+    "source": "action",
+    "meaning": "Some courses of action become easier or harder for another. / 他者にとっての行為のしやすさが変わる。",
+    "related": [
+      "Resistance / 抵抗"
+    ]
+  },
+  {
+    "term": "Resistance / 抵抗",
+    "aliases": [
+      "résistance",
+      "opposition"
+    ],
+    "source": "resistance",
+    "meaning": "Opposition can disclose effects of a relation. / 反発から関係の作用が見えてくる。",
+    "related": [
+      "Subjection / 主体化と従属"
+    ]
+  },
+  {
+    "term": "Differentiation / 差異化",
+    "aliases": [
+      "differentiations",
+      "différenciations"
+    ],
+    "source": "map",
+    "meaning": "Differences in status or skill may enable and result from power. / 地位や技能の差が権力関係の条件にも結果にもなる。",
+    "related": [
+      "Action on actions / 行為への働きかけ"
+    ]
+  },
+  {
+    "term": "Communication / 伝達",
+    "aliases": [
+      "communication",
+      "relationships of communication"
+    ],
+    "source": "relations",
+    "meaning": "Sign exchange may serve an exercise of power. / 記号のやりとりが権力行使の手段にもなる。",
+    "related": [
+      "Action on actions / 行為への働きかけ"
+    ]
+  }
+]

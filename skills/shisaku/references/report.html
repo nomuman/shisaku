@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-$digest'; base-uri 'none'; form-action 'none'">
+<title>$title · SHISAKU</title>
+<style>
+:root{--ink:#182e2b;--quiet:#566761;--line:#d6dad0;--green:#006855;--red:#a73317;--paper:#fbfaf5}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1440px;padding:0 clamp(16px,5vw,88px);font:16px/1.65 system-ui,"Hiragino Sans","Yu Gothic",sans-serif;font-variant-numeric:tabular-nums;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+button,a{font:inherit;color:inherit}
+a{color:var(--green);text-underline-offset:.24em;text-decoration-thickness:1px}
+button{appearance:none;border:none;padding:0;background:transparent;cursor:pointer}
+button:disabled{opacity:1;cursor:default}
+:focus-visible{outline:3px solid #aa6624;outline-offset:4px}
+a:hover,button:enabled:hover{color:var(--red)}
+h1,h2,h3,h4,p,dl,dd,figure,ol,ul{margin:0}
+h1,h2,h3,.finding,.overall{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN",serif;line-height:1.2;font-weight:500;letter-spacing:-.025em}
+:lang(ja) :is(h1,h2,h3,.finding){line-height:1.5;letter-spacing:0;font-weight:600}
+h1{font-size:clamp(2.25rem,4.25vw,4.6rem);text-wrap:balance}
+h2{font-size:clamp(1.5rem,2.2vw,2.15rem)}
+h3{font-size:1.55rem}
+h4,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
+h4,dt,.meta{font-weight:600;letter-spacing:.03em}
+h4{margin-bottom:.3rem;color:var(--green)}
+dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:center}
+.mast,footer,.axes li{justify-content:space-between}
+.mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
+.mast{padding:20px 0;border-bottom:2px solid}
+.brand{gap:.75rem;font-weight:800;letter-spacing:.22em}
+.meta{gap:1.2rem}
+#print{font-weight:600;color:var(--green)}
+#print:disabled{display:none}
+.hero{display:grid;grid-template-columns:2fr minmax(290px,1fr);gap:6%;align-items:center;padding:42px 0}
+.subject{font-size:.95rem;margin:.8rem 0 1.25rem;color:var(--quiet)}
+.summary{font-size:clamp(1.05rem,1.35vw,1.35rem);max-width:65ch}
+.notice{font-size:.9rem;color:var(--quiet);margin-top:.5rem}
+.score{border-left:1px solid var(--line);padding-left:clamp(20px,4vw,60px)}
+.overall{font-size:clamp(3rem,6vw,5.8rem);color:var(--green);line-height:1.15}
+dl{gap:1.25rem;flex-wrap:wrap}
+dd{font-weight:650;line-height:1.4}
+.score dl{margin-top:1rem}
+.critical{border-left:4px solid var(--red);padding:16px 20px;background:#f9ece3;color:#792813;margin-bottom:36px}
+.critical h2{font:700 .92rem/1.5 system-ui;letter-spacing:.03em;margin-bottom:4px}
+ul,ol{padding-left:1.25rem}
+li+li{margin-top:.6rem}
+.matrix{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4%;border-top:1px solid;padding:28px 0 40px}
+.guidance{margin:.9rem 0 1.55rem;font-size:.9rem;color:var(--quiet)}
+table{width:100%;border-collapse:collapse;font-size:.94rem;text-align:right}
+td,th{padding:.75rem .4rem;border-bottom:1px solid var(--line)}
+thead th{font-weight:600}
+thead button{white-space:nowrap;min-height:28px}
+thead button:enabled span:after{content:" ↕"}
+[aria-sort=descending] button:enabled span:after{content:" ↓";color:var(--green)}
+[aria-sort=ascending] button:enabled span:after{content:" ↑";color:var(--green)}
+td:first-child,th:first-child{color:var(--quiet);font-size:.75rem;text-align:center}
+th:nth-child(2){text-align:left}
+tbody a{display:block;padding:.25rem 0}
+.status{font:600 .77rem/1.45 system-ui;white-space:nowrap;color:var(--green)}
+.reference{color:#9a4d0b}
+.held{color:var(--quiet)}
+.panel{scroll-margin-top:20px}
+.panel+.panel{border-top:1px solid var(--line);margin-top:2rem;padding-top:2rem}
+.panel-head{border-bottom:1px solid var(--line);padding-bottom:16px}
+.panel-head dl{margin-left:auto;text-align:right;gap:.9rem}
+figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 5%;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.radar{display:block;width:100%;max-width:320px;margin:auto;overflow:visible}
+.radar .grid{stroke:#c5cdc3;stroke-width:1;fill:none}
+.radar text{font:600 13px system-ui;text-anchor:middle;fill:var(--quiet)}
+.shape,.segment{fill:#00886b24;stroke:var(--green);stroke-width:2;stroke-linejoin:round}
+.radar circle{fill:var(--green);stroke:var(--paper);stroke-width:1.25}
+.axes{list-style:none;counter-reset:axis;padding:0;font-size:.85rem}
+.axes li{margin:0;gap:.5rem;counter-increment:axis;padding:5px 0}
+.axes li:before{content:counter(axis);font-size:.77rem;font-weight:650;color:var(--quiet)}
+.axes li span:last-child{margin-left:auto;text-align:right;white-space:nowrap;color:var(--quiet)}
+.axes b{color:var(--green)}
+figcaption{grid-column:1/-1}
+.reading,aside{padding-top:22px}
+.finding{font-size:1.4rem;line-height:1.45}
+.reading div,aside div{margin-top:1rem}
+aside{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
+aside .muted{margin:.15rem 0 .5rem}
+.notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
+.actions{color:var(--green)}
+.actions li::marker{font-weight:700}
+.versions{padding:0;list-style:none}
+.versions li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.5rem}
+.versions li+li{border-top:1px solid var(--line);padding-top:1rem;margin-top:1rem}
+.versions p{grid-column:1/-1}
+.versions b{font-size:1.3rem;color:var(--green)}
+.impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
+footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
+@media screen {
+  .interactive .panel:not(.current){display:none}
+  .interactive .panel.current{margin:0;padding:0;border:none}
+  .interactive tbody tr:has([aria-current]){background:#e0eee7;box-shadow:inset 3px 0 var(--green)}
+  .interactive tbody tr{cursor:pointer}
+  .interactive tbody tr:hover{background:#ebefe6}
+}
+@media(max-width:1100px){
+  .matrix{grid-template-columns:minmax(0,1fr);gap:32px}
+  .panel-head{border-top:1px solid var(--line);padding-top:22px}
+}
+@media(max-width:760px){
+  .hero,.notes section{grid-template-columns:minmax(0,1fr);gap:18px}
+  .hero{padding:26px 0}
+  .score{padding:18px 0 0;border-top:1px solid var(--line);border-left:none;display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  .score dl{margin:0}
+  dl{gap:.85rem}
+  .meta{gap:.5rem}
+}
+@media(max-width:570px){
+  body{font-size:15px}
+  figure,.impact{grid-template-columns:minmax(0,1fr)}
+  .radar{max-width:250px}
+  .panel-head dl{width:100%;text-align:left;justify-content:space-between;gap:.5rem}
+  .panel-head dt{font-size:.75rem}
+  .mast{padding:16px 0}
+  .meta{justify-content:space-between;width:100%}
+  td,th{padding:.7rem .22rem}
+  table,thead,.status{font-size:.76rem}
+  td:first-child,thead th:first-child{display:none}
+  thead button{white-space:normal}
+  .interactive tbody tr:has([aria-current]){box-shadow:none}
+  .critical{margin-bottom:24px}
+}
+@media print{
+  @page{margin:15mm}
+  body{padding:0;font-size:10pt;background:white}
+  .matrix,.notes section{display:block}
+  .ranking,.panel-head,h2{margin-bottom:12pt}
+  .hero{padding:18pt 0}
+  .panel-head{border-top:none}
+  .panel,figure,li,aside,.reading div,.critical,.impact div,tr{break-inside:avoid}
+  .panel-head,h2,h3,h4{break-after:avoid}
+  .radar{max-width:190pt}
+  #print,thead button span,.guidance{display:none}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<header class="mast">
+ <div class="brand">
+  <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="#006855">
+   <path d="M1 16Q1 1 16 1V8Q8 8 8 16Z M16 1Q31 1 31 16H24Q24 8 16 8Z M31 16Q31 31 16 31V24Q24 24 24 16Z M16 31Q1 31 1 16H8Q8 24 16 24Z"/>
+   <path d="M16 9L23 16L16 23L9 16Z" fill="#a73317"/>
+  </svg>SHISAKU
+ </div>
+ <div class="meta">$group <button id="print" disabled>$print_label ↗</button></div>
+</header>
+<main>
+ <div class="hero">
+  <div><h1>$title</h1><p class="subject">$subject</p><p class="summary">$summary</p>$notices</div>
+  <div class="score"><div><h4>$overall_label</h4><div class="overall">$overall</div></div><dl>$counts</dl></div>
+ </div>
+ $critical
+ <div class="matrix">
+  <section class="ranking">
+   <h2 id="ranking">$reviews_label</h2><p class="guidance">$guidance</p>
+   <table aria-labelledby="ranking">
+    <thead><tr><th scope="col">#</th><th scope="col">$reviewer</th>$score_header$coverage_header<th scope="col">$status</th></tr></thead>
+    <tbody>$rows</tbody>
+   </table>
+  </section>
+  <div id="panels">$panels</div>
+ </div>
+ <div class="notes">$notes</div>
+</main>
+<footer><strong>SHISAKU</strong><span>$disclaimer</span></footer>
+<script>
+"use strict";
+const body = document.querySelector("tbody");
+const links = Array.from(body.querySelectorAll("a"));
+function select(link, jump) {
+  const panel = document.getElementById(link.hash.slice(1));
+  links.forEach(item => item.removeAttribute("aria-current"));
+  link.setAttribute("aria-current", "true");
+  document.querySelectorAll(".panel").forEach(item => item.classList.toggle("current", item === panel));
+  if (jump) {
+    panel.focus({preventScroll: true});
+    const top = panel.getBoundingClientRect().top;
+    if (top < -20 || top > window.innerHeight * .55) panel.scrollIntoView({block:"start"});
+  }
+}
+select(links.find(a => a.hash === location.hash) || links[0], false);
+document.documentElement.classList.add("interactive");
+body.addEventListener("click", event => {
+  const row = event.target.closest("tr");
+  if (!row || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  select(row.querySelector("a"), true);
+});
+const rankOrder = ["valid", "reference", "held"];
+document.querySelectorAll("[data-sort]").forEach(button => {
+  button.disabled = false;
+  button.addEventListener("click", () => {
+    const th = button.parentElement;
+    const key = button.dataset.sort;
+    const asc = th.getAttribute("aria-sort") === "descending";
+    document.querySelectorAll("[aria-sort]").forEach(item => item.removeAttribute("aria-sort"));
+    th.setAttribute("aria-sort", asc ? "ascending" : "descending");
+    const rows = Array.from(body.rows);
+    rows.sort((a, b) => {
+      const x = a.dataset, y = b.dataset;
+      return rankOrder.indexOf(x.status) - rankOrder.indexOf(y.status)
+        || (asc ? 1 : -1) * (Number(x[key]) - Number(y[key]));
+    });
+    body.append(...rows);
+  });
+});
+const printButton = document.getElementById("print");
+printButton.disabled = false;
+printButton.addEventListener("click", () => window.print());
+</script>
+</body>
+</html>

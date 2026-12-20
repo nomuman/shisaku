@@ -1,0 +1,56 @@
+[
+  {
+    "id": "values",
+    "kind": "A",
+    "work": "Friedrich Nietzsche, Zur Genealogie der Moral (1887) / 道徳の系譜",
+    "locator": "Preface (Prologue) §6",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogypreface.htm",
+    "note": "Criticism asks what accepted values are worth and how their conditions changed. / 価値そのものの価値と、その成立・変化の条件を問う。",
+    "edition": "On the Genealogy of Morals, trans. Ian Johnston, revised English text (2014), Vancouver Island University"
+  },
+  {
+    "id": "reversal",
+    "kind": "A",
+    "work": "Friedrich Nietzsche, Zur Genealogie der Moral (1887) / 道徳の系譜",
+    "locator": "First essay §10",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy1.htm",
+    "note": "In one mode of valuation opposition comes first. In another, an initial affirmation precedes contrast. / 他者の否定から始まる評価と、自己肯定に対比が続く評価を区別する。",
+    "edition": "On the Genealogy of Morals, trans. Ian Johnston, revised English text (2014), Vancouver Island University"
+  },
+  {
+    "id": "promise",
+    "kind": "A",
+    "work": "Friedrich Nietzsche, Zur Genealogie der Moral (1887) / 道徳の系譜",
+    "locator": "Second essay §1",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy2.htm",
+    "note": "Active forgetting makes room for action. A continuing will can suspend forgetting for a promise. / 能動的忘却が余地をつくり、約束では意志を持続させる記憶が働く。",
+    "edition": "On the Genealogy of Morals, trans. Ian Johnston, revised English text (2014), Vancouver Island University"
+  },
+  {
+    "id": "purpose",
+    "kind": "A",
+    "work": "Friedrich Nietzsche, Zur Genealogie der Moral (1887) / 道徳の系譜",
+    "locator": "Second essay §12",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy2.htm",
+    "note": "The emergence of a practice and its later purpose are separate questions. New powers may redirect it. / 慣行の発生と後の用途は別の問いで、力関係が用途を変えうる。",
+    "edition": "On the Genealogy of Morals, trans. Ian Johnston, revised English text (2014), Vancouver Island University"
+  },
+  {
+    "id": "eyes",
+    "kind": "A",
+    "work": "Friedrich Nietzsche, Zur Genealogie der Moral (1887) / 道徳の系譜",
+    "locator": "Third essay §12",
+    "url": "https://web.viu.ca/johnstoi/nietzsche/genealogy3.htm",
+    "note": "Bringing different affective perspectives to one object can enrich understanding. / 同じ対象に異なる情動的視点を向けることで理解を豊かにできる。",
+    "edition": "On the Genealogy of Morals, trans. Ian Johnston, revised English text (2014), Vancouver Island University"
+  },
+  {
+    "id": "context",
+    "kind": "C",
+    "work": "R. Lanier Anderson, Friedrich Nietzsche",
+    "locator": "§1 Life and Works",
+    "edition": "Stanford Encyclopedia of Philosophy, 2026 revision",
+    "note": "Biographical dates, training in philology and sequence of works. / 生没年、文献学の経歴、著作の順序を確認する。",
+    "url": "https://plato.stanford.edu/entries/nietzsche/"
+  }
+]

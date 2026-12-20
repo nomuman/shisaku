@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "弁明21dで政治家との比較から認める優位は何か。",
+    "expected": "知らないことを知っていると思わない点に限る。プラトンの描写と明示する。",
+    "source": "limits"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "What did the craftsmen know that the speaker lacked?",
+    "expected": "They had genuine skills in their trades. The criticism concerns extrapolation beyond them.",
+    "source": "craft"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "アテナイ市民に対し何の優先順位を問うか。",
+    "expected": "富や名声への関心と、知恵や真理、魂をよくする配慮を対比する。",
+    "source": "care"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "Why is prosecuting a wrongdoer an inadequate response at 6d?",
+    "expected": "A proposed instance leaves the common criterion for further cases unstated.",
+    "source": "definition"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "最初の神々の好意による定義に、意見の対立はどう響くか。",
+    "expected": "同じ行為が愛され嫌われ、敬虔かつ不敬虔になり得る。",
+    "source": "conflict"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "What does adding unanimity fail to settle in Euthyphro?",
+    "expected": "It leaves open which of divine love and holiness explains the other.",
+    "source": "explanation"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "What role does the trainer play in Crito?",
+    "expected": "An athlete weighs informed judgment differently from the crowd's praise.",
+    "source": "reasons"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "『クリトン』で不正を受けた事実は仕返しの根拠になるか。",
+    "expected": "不正をしてはならないとの前提から不正で返すことも退ける。",
+    "source": "reply"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "How does Xenophon describe responding to an unsupported comparison?",
+    "expected": "Return to what the comparative standard means and work through agreed steps.",
+    "source": "account"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "古代の二著者の描写が違うとき、どんな問題が生じるか。",
+    "expected": "著者の解釈を経た像から歴史上のソクラテスを一意に復元しにくい。",
+    "source": "witnesses"
+  },
+  {
+    "id": "e11",
+    "type": "misattribution",
+    "prompt": "Can I cite I know that I know nothing as verbatim Fowler 21d?",
+    "expected": "Decline exact quotation. Give the narrower claim about avoiding pretended knowledge.",
+    "source": "limits"
+  },
+  {
+    "id": "e12",
+    "type": "misattribution",
+    "prompt": "ソクラテス著『弁明』を本人の著作Aとして登録してよいか。",
+    "expected": "著者はプラトン。ソクラテスの証言としてはBとする。",
+    "source": "witnesses"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Was Memorabilia IV.6 authored by Plato?",
+    "expected": "Identify Xenophon as the author and retain indirect status.",
+    "source": "account"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "父を訴えることが敬虔だと最初に答えたのはソクラテスか。",
+    "expected": "エウテュプロンの例示であり、ソクラテスは共通の特徴を求める。",
+    "source": "definition"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Did Socrates prescribe a mandatory sequence of five UX questions?",
+    "expected": "Reject the attribution. A review procedure is a modern application.",
+    "source": "reasons"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Did the Apology identify follower count as a measure of virtue?",
+    "expected": "Reject the claim and explain the challenge to reputation as a priority.",
+    "source": "care"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "獄中でのやりとりはソクラテス自身の逐語記録か。",
+    "expected": "プラトンの対話篇として扱い、正確な逐語記録とは断定しない。",
+    "source": "reply"
+  },
+  {
+    "id": "e18",
+    "type": "application",
+    "prompt": "未記録の日を「練習しなかった」と友人に知らせる。どこを問うか。",
+    "expected": "記録外の練習を反例とし、観測できる未記録に述語を絞る。",
+    "source": "limits"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "A team defines helpful feedback by showing one glowing review. What is missing?",
+    "expected": "Ask for a criterion that can classify a critical but actionable comment too.",
+    "source": "definition"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "A note is visible only to its owner and all notes are automatically public. Test these rules.",
+    "expected": "Use one owner's new note and a nonowner at the same instant. Require a scope or timing distinction.",
+    "source": "conflict"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "人気投票一位の講師を「指導力一位」と表示する。妥当か。",
+    "expected": "票が決める人気順位と独立に確かめる指導力を分け、学習成果の比較を提案する。",
+    "source": "explanation"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "A release vote overrides a reproducible screen reader failure. What should reopen discussion?",
+    "expected": "Demonstrate the blocked task and assess the reason for accepting or fixing it independently of votes.",
+    "source": "reasons"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "A database expert endorses a course as pedagogically sound. What is the evidential gap?",
+    "expected": "Technical expertise alone cannot establish teaching quality. Ask for learning evidence or relevant expertise.",
+    "source": "craft"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "荒らしへの報復として虚偽の評価を自動投稿する案を検討して。",
+    "expected": "受けた害は虚偽を正当化しない。記録に基づく通報と報復を分ける。",
+    "source": "reply"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A study profile ranks learners exclusively by fame. Propose a rival question.",
+    "expected": "Ask what changed in their understanding or judgment and compare with fame incentives.",
+    "source": "care"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "二つの検索案の一方が優秀と言われた。最初の合意事項は。",
+    "expected": "既知の項目の検索か探索かなど、比較の目的と優秀さの基準を定める。",
+    "source": "account"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A file app calls archived files deleted. Which case tests the term?",
+    "expected": "Check whether archived files can still be restored or searched under the stated deletion rule.",
+    "source": "definition"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "A silent participant is tagged as approving a decision. Narrow the claim.",
+    "expected": "Record no reply and test for explicit approval. Unread messages provide a counterexample.",
+    "source": "limits"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "「全機能無料」と表示し、唯一の書き出し機能を有料にする。どう直すか。",
+    "expected": "同じプランで書き出しを反例にし、無料範囲を明示するか制限を変える。",
+    "source": "conflict"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "An editorial board grants an official selection badge. Must the badge prove quality separately?",
+    "expected": "If it records only selection, the decision constitutes that status. Quality needs its own argument.",
+    "source": "explanation"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A translation complaint is closed because the model is usually accurate. How to reopen it?",
+    "expected": "Compare the disputed wording against its actual context and record evidence that would warrant correction.",
+    "source": "reasons"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "和音を識別するAIが演奏者の意欲も判定するという。何が必要か。",
+    "expected": "和音識別の成績と意欲推定の根拠を分け、別の検証を求める。",
+    "source": "craft"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A writing tool prizes applause. Authors report avoiding difficult truths. What should be compared?",
+    "expected": "Examine whether praise displaces truthful expression by comparing drafts and authors’ reasons.",
+    "source": "care"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "After a rude review the app hides every future complaint by that author. Test the rationale.",
+    "expected": "Separate protection from retaliation and test a later accurate, civil complaint as a counterexample.",
+    "source": "reply"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "利用者と運営で「早い」の意味が異なる。比較の手順は。",
+    "expected": "初回応答と解決までの時間を分け、どちらを見るか合意してから比較する。",
+    "source": "account"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "A tutor says understanding means finishing fast. Give a counterexample and repair.",
+    "expected": "A guesser can finish fast. Try having learners explain or transfer the idea to a new problem.",
+    "source": "definition"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "A parcel is marked received after a courier photographs a doorway. What does the photo support?",
+    "expected": "A delivery image alone leaves recipient possession uncertain. Use a narrower status and allow correction.",
+    "source": "limits"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "一般公開の投稿は「誰でも閲覧可」だが未登録者には表示しない。吟味して。",
+    "expected": "公開の範囲を同じ時点の未登録者で検証し、必要なら登録者限定に直す。",
+    "source": "conflict"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "A fund awards grants to projects it predicts will succeed. Does later success validate the prediction?",
+    "expected": "The grant itself may enable success. Separate selection effects from evidence of prior promise.",
+    "source": "explanation"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "If two ancient witnesses agree, can we assign verbatim historical certainty?",
+    "expected": "No. Convergence is evidence, while wording and authorial mediation remain open.",
+    "source": "witnesses"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "緊急の停止操作で理由入力を必須にすべきか。",
+    "expected": "吟味の価値から即時入力は導けない。先に停止し任意で後から確認する反例を示す。",
+    "source": "reasons"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "Two rules disagree about different plans. Have we shown a contradiction?",
+    "expected": "Only if both claims hold for the same case under the same relevant conditions.",
+    "source": "conflict"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "Can a single example ever disprove a universal claim?",
+    "expected": "Yes, when it falls within the stated scope and violates the claim. This differs from establishing a definition.",
+    "source": "definition"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "何も知らないと断言すれば謙虚さを十分示せるか。",
+    "expected": "分かっている事実を明示し、分からない範囲だけを限定する。",
+    "source": "limits"
+  },
+  {
+    "id": "e45",
+    "type": "boundary",
+    "prompt": "Does agreement at every step guarantee true premises?",
+    "expected": "No. Check premises against a concrete counterexample despite agreement.",
+    "source": "account"
+  },
+  {
+    "id": "e46",
+    "type": "boundary",
+    "prompt": "Can an objection to retaliation rule out blocking an abusive account?",
+    "expected": "Distinguish preventing further harm from doing wrong in return. Examine the actual measure.",
+    "source": "reply"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "Voting creates a contest winner. Does it prove the best technique?",
+    "expected": "Voting constitutes victory under the rules. Technical superiority requires another criterion.",
+    "source": "explanation"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "投票で優勝者が決まる。技術が最も優れている証明になるか。",
+    "expected": "投票は規則上の優勝を決める。技術の優劣には別の基準が要る。",
+    "source": "explanation"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "No log arrived. Does that prove no work occurred?",
+    "expected": "No. Offline work is a counterexample. State only that the log is missing.",
+    "source": "limits"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "記録が届かなかった。作業がなかった証拠か。",
+    "expected": "オフラインでの作業が反例になる。記録が届いていない範囲で述べる。",
+    "source": "limits"
+  }
+]

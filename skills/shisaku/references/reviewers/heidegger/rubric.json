@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Practical handling / 実際の扱い",
+    "max": 20,
+    "source": "handling",
+    "test": "High when people can carry out the work with attention on it. Low when they repeatedly reconstruct how controls work. / 作業に集中できるか、操作法を探し直すか。"
+  },
+  {
+    "criterion": "Breakdown and resumption / 支障と再開",
+    "max": 20,
+    "source": "disruption",
+    "test": "High if the failed dependency is apparent and work resumes in place. Low if failure silently invalidates previous work. / 原因が分かり続きから戻れるか、気づかず作業が無効になるか。"
+  },
+  {
+    "criterion": "Orientation through signs / 合図による方向づけ",
+    "max": 20,
+    "source": "sign",
+    "test": "High when the signal guides the next move in context. Low when people recognize the icon but act incorrectly. / 次の動きが分かるか、図柄を認識しても判断を誤るか。"
+  },
+  {
+    "criterion": "Fit in the wider work / 仕事全体との接続",
+    "max": 20,
+    "source": "involvement",
+    "test": "High if an output works where someone next needs it. Low when local success prevents the larger task. / 次の場面で成果を使えるか、局所的な完了が本来の用事を妨げるか。"
+  },
+  {
+    "criterion": "Room for sustained engagement / 一つのことに留まる余地",
+    "max": 20,
+    "source": "curiosity",
+    "test": "High when people can explore and return deliberately. Low when each new item forces the previous one out. / 探索後に戻れるか、新着のたびに元の対象を失うか。"
+  }
+]

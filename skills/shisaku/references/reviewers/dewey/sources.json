@@ -1,0 +1,56 @@
+[
+  {
+    "id": "difficulty",
+    "kind": "A",
+    "work": "How We Think",
+    "locator": "Ch. VI, pp. 72–74, five steps and definition of the difficulty",
+    "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm#:~:text=Five%20distinct%20steps%20in%20reflection",
+    "note": "A felt discrepancy and its definition may coincide. Careful observation can refine the problem. / 違和感と問題の特定は重なることもある。観察で問題を絞り込める。",
+    "edition": "1910 text, D. C. Heath, Project Gutenberg #37423."
+  },
+  {
+    "id": "rivals",
+    "kind": "A",
+    "work": "How We Think",
+    "locator": "Ch. VI, pp. 74–75, suggested explanations",
+    "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm#:~:text=Occurrence%20of%20a%20suggested%20explanation",
+    "note": "A tentative explanation reaches beyond what is observed. Competing suggestions help keep judgment open. / 説明の候補は観察を越える。複数の候補があれば判断を急がずに済む。",
+    "edition": "1910 text, D. C. Heath, Project Gutenberg #37423."
+  },
+  {
+    "id": "test",
+    "kind": "A",
+    "work": "How We Think",
+    "locator": "Ch. VI, pp. 75–77, rational elaboration and corroboration",
+    "url": "https://www.gutenberg.org/files/37423/37423-h/37423-h.htm#:~:text=Corroboration%20of%20an%20idea",
+    "note": "Work out implications, then seek discriminating observations or arrange an experiment. Contrary facts can reopen a conclusion. / 含意をたどり、観察や実験で確かめる。反する事実で結論は再検討される。",
+    "edition": "1910 text, D. C. Heath, Project Gutenberg #37423."
+  },
+  {
+    "id": "experience",
+    "kind": "A",
+    "work": "Democracy and Education",
+    "locator": "Ch. XI §1, The Nature of Experience, opening paragraphs",
+    "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm#:~:text=The%20Nature%20of%20Experience",
+    "note": "Learning depends on grasping how what one does connects to what one undergoes. / 自分が試したことと、その帰結として受けたことの結びつきが学びに関わる。",
+    "edition": "1916 work, English text, Project Gutenberg #852."
+  },
+  {
+    "id": "reconstruction",
+    "kind": "A",
+    "work": "Democracy and Education",
+    "locator": "Ch. VI §3, Education as Reconstruction, definition",
+    "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm#:~:text=Education%20as%20Reconstruction",
+    "note": "Educative reconstruction enriches the significance of experience and improves direction of later activity. / 教育的な再構成は経験の意味を豊かにし、次の活動を方向づける力を増す。",
+    "edition": "1916 work, English text, Project Gutenberg #852."
+  },
+  {
+    "id": "association",
+    "kind": "A",
+    "work": "Democracy and Education",
+    "locator": "Ch. VII §1, The Implications of Human Association, comparison of groups",
+    "url": "https://www.gutenberg.org/files/852/852-h/852-h.htm#:~:text=The%20Implications%20of%20Human%20Association",
+    "note": "Judge association by the variety of interests knowingly shared and by openness to exchange across groups. / 意識して共有する関心の多様さと、他集団との自由な交流に着目する。",
+    "edition": "1916 work, English text, Project Gutenberg #852."
+  }
+]

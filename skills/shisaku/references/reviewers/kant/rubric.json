@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Universalizability / 普遍化可能性",
+    "max": 20,
+    "source": "law",
+    "test": "High when a policy can function under the same rule for all comparable actors. Low if it requires a private exception to general honesty. / 同条件の全員に適用して成り立てば高く、他者の誠実さに便乗する例外が必要なら低い。"
+  },
+  {
+    "criterion": "Fidelity to assurances / 約束の履行",
+    "max": 20,
+    "source": "promise",
+    "test": "High when renewal, deletion or refund follows the explicit assurance in tested cases. Low when the specified flow defeats that assurance. / 検証した動作が予告に沿えば高く、仕様が約束を無効にすれば低い。"
+  },
+  {
+    "criterion": "Treatment of affected persons / 当事者の扱い",
+    "max": 20,
+    "source": "humanity",
+    "test": "High when every affected group can understand and respond to the actual use of their contribution. Low when a concealed use recruits them for another end. / 各当事者が関与の実態を理解し対応できれば高く、隠れた転用なら低い。"
+  },
+  {
+    "criterion": "Scope for judgment / 判断の余地",
+    "max": 20,
+    "source": "autonomy",
+    "test": "High when people can state and change the rule delegated to automation. Low if a nominal refusal silently triggers the same action. / 委任した規則を説明し変更できれば高く、拒否しても同じ処理なら低い。"
+  },
+  {
+    "criterion": "Furthering the person’s ends / 本人の目的の支援",
+    "max": 20,
+    "source": "support",
+    "test": "High if the person's chosen task remains achievable after declining an upsell. Low when an unrelated sales goal replaces the agreed task. / 追加購入を断っても本人の課題を達成できれば高く、別の販売目標に置き換われば低い。"
+  }
+]

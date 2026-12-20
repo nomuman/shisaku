@@ -1,0 +1,92 @@
+[
+  {
+    "id": "limits",
+    "kind": "B",
+    "work": "Plato, Apology / プラトン『ソクラテスの弁明』",
+    "locator": "21b–d (politician)",
+    "url": "https://topostext.org/work/86",
+    "note": "Plato’s Socrates credits himself with a narrow advantage in recognizing what he lacks. / プラトンのソクラテスは、知らないことを知っていると思わない点にわずかな優位を認める。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "craft",
+    "kind": "B",
+    "work": "Plato, Apology / プラトン『ソクラテスの弁明』",
+    "locator": "22c–e (craftsmen)",
+    "url": "https://topostext.org/work/86",
+    "note": "Socrates recognizes artisans’ expertise while questioning its extension to other matters. / 職人の専門知を認めつつ、その知を別の重要事にまで広げる態度を問う。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "care",
+    "kind": "B",
+    "work": "Plato, Apology / プラトン『ソクラテスの弁明』",
+    "locator": "29d–30b (address to Athenians)",
+    "url": "https://topostext.org/work/86",
+    "note": "Socrates challenges giving wealth and reputation priority over wisdom, truth and the soul. / 富や評判を知恵や真理、魂への配慮より優先する態度を問う。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "definition",
+    "kind": "B",
+    "work": "Plato, Euthyphro / プラトン『エウテュプロン』",
+    "locator": "6d–e (Socrates asks for a model)",
+    "url": "https://topostext.org/work/88",
+    "note": "Socrates asks for the common feature of holy actions by which other cases can be judged. / 別の行為も判定できるよう、敬虔な行為に共通する特徴を求める。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "conflict",
+    "kind": "B",
+    "work": "Plato, Euthyphro / プラトン『エウテュプロン』",
+    "locator": "7e–8b (disagreement among gods)",
+    "url": "https://topostext.org/work/88",
+    "note": "Divine disagreement lets the proposed account classify the same action as both holy and unholy. / 神々の見解が割れると、提示した定義では同じ行為が敬虔かつ不敬虔になり得る。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "explanation",
+    "kind": "B",
+    "work": "Plato, Euthyphro / プラトン『エウテュプロン』",
+    "locator": "9e–10a (unanimity and explanatory direction)",
+    "url": "https://topostext.org/work/88",
+    "note": "The revised definition invites a question about which explains which, holiness or being loved by the gods. / 定義の修正を受け、敬虔さと神々に愛されることのどちらが他方を説明するかを問う。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "reasons",
+    "kind": "B",
+    "work": "Plato, Crito / プラトン『クリトン』",
+    "locator": "46b–47b (reasoning and athletic training)",
+    "url": "https://topostext.org/work/87",
+    "note": "Socrates tests whether earlier reasoning still holds and distinguishes informed advice from numbers. / 以前の議論が今も通るかを吟味し、事情に通じた助言と意見の多さを区別する。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "reply",
+    "kind": "B",
+    "work": "Plato, Crito / プラトン『クリトン』",
+    "locator": "48e–49c (joint inquiry and wrongdoing)",
+    "url": "https://topostext.org/work/87",
+    "note": "Socrates invites objections and examines why being wronged cannot justify doing wrong in return. / 異論を求め、不正を受けたことが不正で返す理由にならないことを吟味する。",
+    "edition": "H. N. Fowler, Loeb (1914), via ToposText. Locate by Stephanus page, then passage."
+  },
+  {
+    "id": "account",
+    "kind": "B",
+    "work": "Xenophon, Memorabilia / クセノポン『ソクラテスの思い出』",
+    "locator": "IV.6.1, 13–15 (discussion and definition)",
+    "url": "https://topostext.org/work/249",
+    "note": "Xenophon depicts Socrates requesting definitions, testing comparisons and building arguments from accepted steps. / クセノポンは、定義に戻り、比較を検討し、合意を一段ずつ得るソクラテスを描く。",
+    "edition": "ToposText English text via Perseus, book.chapter.section."
+  },
+  {
+    "id": "witnesses",
+    "kind": "C",
+    "work": "Debra Nails and S. Sara Monoson, “Socrates”, Stanford Encyclopedia of Philosophy",
+    "locator": "§2, The Socratic problem",
+    "url": "https://plato.stanford.edu/entries/socrates/",
+    "note": "Interpreting divergent portrayals makes historical reconstruction contested. / 描写の異なる複数の著者を通して歴史上の人物像を復元することには論争がある。",
+    "edition": "Stanford Encyclopedia of Philosophy, 2022 revision"
+  }
+]

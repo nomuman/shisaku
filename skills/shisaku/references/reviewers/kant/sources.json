@@ -1,0 +1,92 @@
+[
+  {
+    "id": "judgment",
+    "kind": "A",
+    "work": "Immanuel Kant, Beantwortung der Frage: Was ist Aufklärung? / 啓蒙とは何か",
+    "locator": "AA 8:35, lines 1–8",
+    "url": "https://korpora.org/Kant/aa08/035.html",
+    "note": "Enlightenment involves using one’s own understanding. The failure is self-incurred when resolve and courage are lacking despite capacity. / 啓蒙は自分の悟性を用いることに関わる。能力があっても決意と勇気を欠く場合に未成年状態の責任が本人にある。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "public",
+    "kind": "A",
+    "work": "Immanuel Kant, Beantwortung der Frage: Was ist Aufklärung? / 啓蒙とは何か",
+    "locator": "AA 8:37, lines 7–16",
+    "url": "https://korpora.org/Kant/aa08/037.html",
+    "note": "Kant distinguishes addressing readers as a scholar from exercising reason within an assigned office. / 学者として読者に語る理性の公的使用と、職務内の私的使用を区別する。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "merchant",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:397, lines 18–32",
+    "url": "https://www.korpora.org/Kant/aa04/397.html",
+    "note": "A prudent merchant’s uniform price illustrates why conduct in accord with duty does not establish a motive of duty. / 賢明な商人の一律価格の例から、義務にかなう行為だけでは義務からの行為と分からないことを示す。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "law",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:421, lines 6–8",
+    "url": "https://korpora.org/Kant/aa04/421.html",
+    "note": "A maxim must be one the agent can simultaneously will as universal law. / 行為の格率が同時に普遍的法則となることを意志できるかを問う。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "promise",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:422, lines 15–36",
+    "url": "https://korpora.org/Kant/aa04/422.html",
+    "note": "A borrower proposing a knowingly false promise depends on the credibility that universalizing the maxim would undermine. / 偽りと知って返済を約束する借り手は、その格率の普遍化で損なわれる信用に頼っている。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "contradiction",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:424, lines 1–12",
+    "url": "https://korpora.org/Kant/aa04/424.html",
+    "note": "Kant distinguishes a contradiction in conceiving a universalized maxim from one in willing it. / 格率を普遍化して考えるときの矛盾と、それを意志するときの矛盾を分ける。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "humanity",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:429, lines 9–12, 29–34",
+    "url": "https://korpora.org/Kant/aa04/429.html",
+    "note": "Respect humanity in oneself and others as an end. The false promise illustrates using another merely as a means. / 自他の人格にある人間性を目的として尊重する。虚偽の約束は他者を単に手段とする例になる。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "support",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:430, lines 18–27",
+    "url": "https://korpora.org/Kant/aa04/430.html",
+    "note": "Kant connects a positive duty to others with promoting their ends within one’s capacity. / 他者への積極的な義務を、自分に可能な範囲で相手の目的の実現を助けることに結びつける。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "dignity",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:434, lines 29–34",
+    "url": "https://korpora.org/Kant/aa04/434.html",
+    "note": "Kant distinguishes dignity from a price that permits substitution by an equivalent. / 等価なものと交換できる価格と、そうした等価物を持たない尊厳を区別する。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  },
+  {
+    "id": "autonomy",
+    "kind": "A",
+    "work": "Immanuel Kant, Grundlegung zur Metaphysik der Sitten / 道徳形而上学の基礎づけ",
+    "locator": "AA 4:440, lines 16–20",
+    "url": "https://korpora.org/Kant/aa04/440.html",
+    "note": "Autonomy concerns the will giving itself law through maxims fit for universal legislation. / 自律とは、普遍的な立法に適した格率を通じて意志が自らに法を与えることに関わる。",
+    "edition": "Akademie-Ausgabe, German text via Korpora.org"
+  }
+]

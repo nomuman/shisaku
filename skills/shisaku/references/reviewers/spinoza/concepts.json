@@ -1,0 +1,114 @@
+[
+  {
+    "term": "Striving / コナトゥス",
+    "aliases": [
+      "conatus",
+      "努力",
+      "perseverare"
+    ],
+    "source": "striving",
+    "meaning": "A thing’s endeavor to persist in its being. / 自らの存在を保とうとする努力。",
+    "related": [
+      "Desire / 欲望",
+      "Affect / 感情"
+    ]
+  },
+  {
+    "term": "Desire / 欲望",
+    "aliases": [
+      "cupiditas",
+      "appetitus",
+      "欲求"
+    ],
+    "source": "desire",
+    "meaning": "In IIIp9s, appetite as we are conscious of it. / 第3部定理9備考では、自覚された衝動。",
+    "related": [
+      "Striving / コナトゥス",
+      "Joy and sadness / 喜びと悲しみ"
+    ]
+  },
+  {
+    "term": "Affect / 感情",
+    "aliases": [
+      "affectus",
+      "情動"
+    ],
+    "source": "agency",
+    "meaning": "Bodily modifications affecting power of action together with their ideas. / 活動能力を変える身体の変状とその観念。",
+    "related": [
+      "Adequate cause / 十全な原因",
+      "Joy and sadness / 喜びと悲しみ"
+    ]
+  },
+  {
+    "term": "Adequate cause / 十全な原因",
+    "aliases": [
+      "causa adaequata",
+      "causa adæquata",
+      "能動",
+      "受動"
+    ],
+    "source": "agency",
+    "meaning": "A cause through which its effect can be clearly and distinctly understood. / それだけで結果を明晰判明に理解できる原因。",
+    "related": [
+      "Affect / 感情",
+      "Active joy / 能動的な喜び"
+    ]
+  },
+  {
+    "term": "Joy and sadness / 喜びと悲しみ",
+    "aliases": [
+      "laetitia",
+      "lætitia",
+      "tristitia",
+      "喜悦",
+      "悲哀"
+    ],
+    "source": "transition",
+    "meaning": "Passage to greater or lesser perfection. / より大きな、または小さな完全性への移行。",
+    "related": [
+      "Affect / 感情",
+      "Hope and fear / 希望と恐れ",
+      "Localized pleasure / 局所的な快"
+    ]
+  },
+  {
+    "term": "Hope and fear / 希望と恐れ",
+    "aliases": [
+      "spes",
+      "metus",
+      "恐怖"
+    ],
+    "source": "uncertainty",
+    "meaning": "Unsteady affects tied to an uncertain outcome. / 結果への疑いを伴う不安定な感情。",
+    "related": [
+      "Joy and sadness / 喜びと悲しみ"
+    ]
+  },
+  {
+    "term": "Localized pleasure / 局所的な快",
+    "aliases": [
+      "titillatio",
+      "快感"
+    ],
+    "source": "excess",
+    "meaning": "A part is preferentially affected, in contrast to cheerfulness involving all equally. / 一部に偏る快。全体に等しく及ぶ快活さと区別する。",
+    "related": [
+      "Joy and sadness / 喜びと悲しみ",
+      "Affect / 感情"
+    ]
+  },
+  {
+    "term": "Active joy / 能動的な喜び",
+    "aliases": [
+      "laetitia activa",
+      "能動的感情"
+    ],
+    "source": "active-joy",
+    "meaning": "Joy insofar as one acts, for instance through adequate understanding. / 十全な理解など、能動に関わる喜び。",
+    "related": [
+      "Adequate cause / 十全な原因",
+      "Joy and sadness / 喜びと悲しみ"
+    ]
+  }
+]

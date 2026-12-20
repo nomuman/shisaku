@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "How does §11 use a toolbox?",
+    "expected": "It compares different functions of words with the different jobs of tools.",
+    "source": "handles"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "第12節でスイッチとポンプの柄はどう違う？",
+    "expected": "スイッチは二つの位置をとり、ポンプは往復させている間だけ働く。",
+    "source": "handles"
+  },
+  {
+    "id": "e03",
+    "type": "misattribution",
+    "prompt": "Did §12 prescribe a unique icon for every function?",
+    "expected": "No. It compares operation despite visual resemblance.",
+    "source": "handles"
+  },
+  {
+    "id": "e04",
+    "type": "application",
+    "prompt": "Two mic buttons look alike. One toggles and one needs holding. Test the distinction.",
+    "expected": "Ask users when transmission ends and observe release after speaking.",
+    "source": "handles"
+  },
+  {
+    "id": "e05",
+    "type": "application",
+    "prompt": "A slider commits on release in one panel and live in another. What should be apparent?",
+    "expected": "When the change takes effect and how to preview or cancel.",
+    "source": "handles"
+  },
+  {
+    "id": "e06",
+    "type": "application",
+    "prompt": "同じ星印で一方は評価、一方は保存。何を確かめる？",
+    "expected": "押す前に公開評価か個人の保存かを予測できるか試す。",
+    "source": "handles"
+  },
+  {
+    "id": "e07",
+    "type": "application",
+    "prompt": "Two bin controls remove a row and delete a shared file. What comparison matters?",
+    "expected": "Check predictions about continued file access by collaborators.",
+    "source": "handles"
+  },
+  {
+    "id": "e08",
+    "type": "boundary",
+    "prompt": "Two different gestures both undo an edit. Does their difference prove inconsistency?",
+    "expected": "No. Different instruments may support the same action in different circumstances.",
+    "source": "handles"
+  },
+  {
+    "id": "e09",
+    "type": "application",
+    "prompt": "A circular arrow retries a charge or refreshes a receipt. What would distinguish them?",
+    "expected": "Name the effect before use and test whether people expect a new transaction.",
+    "source": "handles"
+  },
+  {
+    "id": "e10",
+    "type": "boundary",
+    "prompt": "A screenshot shows a handle. Can you infer continuous adjustment?",
+    "expected": "No. Check by operating it or consulting a behavior specification.",
+    "source": "handles"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "How can the same slab count function differently in §21?",
+    "expected": "It may report inventory or direct someone to bring slabs.",
+    "source": "game"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "第23節は言語ゲームの種類を固定しているか。",
+    "expected": "新しく生まれるものも使われなくなるものもあり、固定しない。",
+    "source": "game"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Does a language-game require points and winners?",
+    "expected": "No. The term emphasizes speaking within activities.",
+    "source": "game"
+  },
+  {
+    "id": "e14",
+    "type": "application",
+    "prompt": "A card reads “Two seats.” How can a booking go wrong?",
+    "expected": "It might report availability or request a reservation. Specify the next act and its actor.",
+    "source": "game"
+  },
+  {
+    "id": "e15",
+    "type": "application",
+    "prompt": "A manager comments “Approved” without changing state. What should workers know?",
+    "expected": "Distinguish an informal endorsement from the action authorizing work.",
+    "source": "game"
+  },
+  {
+    "id": "e16",
+    "type": "application",
+    "prompt": "「発送をお願いします」が購入者にも届く。どこが問題？",
+    "expected": "誰が発送し誰が待つかを役割ごとに区別する。",
+    "source": "game"
+  },
+  {
+    "id": "e17",
+    "type": "application",
+    "prompt": "A bot says “I can cancel this.” What response might a customer expect?",
+    "expected": "An offer still needs acceptance. Distinguish ability, request and completed cancellation.",
+    "source": "game"
+  },
+  {
+    "id": "e18",
+    "type": "boundary",
+    "prompt": "Does a question mark alone establish that a reply is required?",
+    "expected": "No. Look at the interaction and possible responses.",
+    "source": "game"
+  },
+  {
+    "id": "e19",
+    "type": "consistency",
+    "prompt": "Is “Order received” a promise to ship today?",
+    "expected": "It acknowledges receipt. A dispatch commitment needs further evidence.",
+    "source": "game"
+  },
+  {
+    "id": "e20",
+    "type": "consistency",
+    "prompt": "「注文を受け付けました」は本日発送の約束か。",
+    "expected": "受付の報告だけでは足りない。出荷の確約を別に確認する。",
+    "source": "game"
+  },
+  {
+    "id": "e21",
+    "type": "source",
+    "prompt": "What restriction accompanies the explanation of meaning by use?",
+    "expected": "It applies to a large class of uses of the word meaning, without claiming universality.",
+    "source": "use"
+  },
+  {
+    "id": "e22",
+    "type": "misattribution",
+    "prompt": "Is “meaning always equals click frequency” a paraphrase of §43?",
+    "expected": "Reject both the universal claim and the replacement of use with frequency.",
+    "source": "use"
+  },
+  {
+    "id": "e23",
+    "type": "misattribution",
+    "prompt": "『論理哲学論考』第43節を使用説の根拠にできる？",
+    "expected": "ここで扱う第43節は『哲学探究』第一部であり、全称の主張でもない。",
+    "source": "use"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "A cloud editor uses “Save” for a local copy. What is the practical test?",
+    "expected": "Ask where people expect to reopen the file, then try another device.",
+    "source": "use"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A subscription says “Pause” but cancels stored preferences. What comparison matters?",
+    "expected": "Check what returning customers expect to resume against what actually persists.",
+    "source": "use"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "「公開」が組織内だけの共有を指す。どう確認する？",
+    "expected": "別の組織の人が読めると思うかを尋ね、実際の閲覧範囲と比べる。",
+    "source": "use"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "Support calls a case resolved when staff respond. What does the customer's use reveal?",
+    "expected": "Check whether the customer can resume the task or still needs help.",
+    "source": "use"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "Can a dictionary entry settle what “Pin” does in this channel?",
+    "expected": "No. Observe whether it bookmarks privately or displays for the group.",
+    "source": "use"
+  },
+  {
+    "id": "e29",
+    "type": "consistency",
+    "prompt": "Should Japanese and English labels be compared by literal wording alone?",
+    "expected": "Compare predicted actions and outcomes in both languages.",
+    "source": "use"
+  },
+  {
+    "id": "e30",
+    "type": "consistency",
+    "prompt": "日英ラベルの一致は直訳だけで判断できる？",
+    "expected": "両言語で予想する行為と結果を比較する。",
+    "source": "use"
+  },
+  {
+    "id": "e31",
+    "type": "source",
+    "prompt": "Why compare board, card and ball games in §66?",
+    "expected": "Track similarities that appear and disappear across examples.",
+    "source": "family"
+  },
+  {
+    "id": "e32",
+    "type": "source",
+    "prompt": "第66節で勝敗が必須とは言えない例は？",
+    "expected": "子どもが壁に球を投げて受け取る遊び。",
+    "source": "family"
+  },
+  {
+    "id": "e33",
+    "type": "misattribution",
+    "prompt": "Did §§66–67 prove that no category can have a precise boundary?",
+    "expected": "No. The examples undermine a presumed universal essence in the case examined.",
+    "source": "family"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A games catalog requires player counts above one. Test the condition.",
+    "expected": "Try finding solitaire and solo puzzles, then review whether multiplayer belongs as a filter.",
+    "source": "family"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A folder called media holds clips, podcasts and transcripts. Must every item play?",
+    "expected": "Compare shared functions and formats. A transcript may belong by association with a recording.",
+    "source": "family"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "「イベント」の必須項目が会場住所。どの例で検証する？",
+    "expected": "オンラインと現地、両方で開く催しを比べ、住所の必要条件を見直す。",
+    "source": "family"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "A reading app excludes comics because it counts prose pages. What should be compared?",
+    "expected": "Look at navigation, progress and rereading across prose, comics and illustrated books.",
+    "source": "family"
+  },
+  {
+    "id": "e38",
+    "type": "boundary",
+    "prompt": "A tournament specifies exactly eight players. Is that illegitimate?",
+    "expected": "No. A local competition can stipulate entry conditions.",
+    "source": "family"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "One tag covers drafts, prototypes and proofs. How can a reviewer test its usefulness?",
+    "expected": "Compare which items can be revised, shared or approved and where retrieval fails.",
+    "source": "family"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "Does a shared blue color justify grouping unrelated billing and profile actions?",
+    "expected": "No. Establish which similarities matter in the task and test findability.",
+    "source": "family"
+  },
+  {
+    "id": "e41",
+    "type": "source",
+    "prompt": "What problem arises if any action can be brought into accord with a rule in §201?",
+    "expected": "Any action could equally be brought into conflict, undermining both distinctions.",
+    "source": "rule"
+  },
+  {
+    "id": "e42",
+    "type": "source",
+    "prompt": "第202節では規則に従っていると思えば十分か。",
+    "expected": "十分ではない。従う実践と従っているという思いを区別する。",
+    "source": "rule"
+  },
+  {
+    "id": "e43",
+    "type": "misattribution",
+    "prompt": "Does §201 endorse arbitrary interpretations as equally correct?",
+    "expected": "No. It addresses the paradox by pointing to applications beyond further interpretation.",
+    "source": "rule"
+  },
+  {
+    "id": "e44",
+    "type": "misattribution",
+    "prompt": "Does §202 require a majority vote to decide every correct action?",
+    "expected": "No. The distinction between practice and belief supplies no voting procedure.",
+    "source": "rule"
+  },
+  {
+    "id": "e45",
+    "type": "application",
+    "prompt": "A sample code passes validation. What checks whether the format was learned?",
+    "expected": "Try an unfamiliar valid code and a near miss, then ask for a correction.",
+    "source": "rule"
+  },
+  {
+    "id": "e46",
+    "type": "application",
+    "prompt": "A moderation rule bans duplicate posts. What hard case can test it?",
+    "expected": "Compare a repost with a corrected update and examine how moderators justify and reverse a decision.",
+    "source": "rule"
+  },
+  {
+    "id": "e47",
+    "type": "application",
+    "prompt": "「翌営業日」の説明を読んだ人に何を試す？",
+    "expected": "週末と祝日を含む別の日付で適用し、間違いを直せるか確認する。",
+    "source": "rule"
+  },
+  {
+    "id": "e48",
+    "type": "application",
+    "prompt": "A design system says use emphasis sparingly. How can authors learn the rule?",
+    "expected": "Compare accepted and rejected examples and ask authors to revise a new crowded screen.",
+    "source": "rule"
+  },
+  {
+    "id": "e49",
+    "type": "boundary",
+    "prompt": "If everyone memorizes help text, has correct operation been demonstrated?",
+    "expected": "No. Observe use and correction in a new task.",
+    "source": "rule"
+  },
+  {
+    "id": "e50",
+    "type": "boundary",
+    "prompt": "A person edits alone. Is their following a formatting rule impossible?",
+    "expected": "No. Working alone differs from treating personal conviction as the only criterion of correctness.",
+    "source": "rule"
+  }
+]

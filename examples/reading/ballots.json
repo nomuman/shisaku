@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "title": "What counts as a finished section?",
+  "subject": "A reading app turns public domain books into five-minute daily sessions. Every 5 minutes the screen automatically advances to the next section and marks the previous one complete. The reader can go back, but cannot change the completion state. The goal is to help new readers develop a sustainable reading habit while understanding the story.",
+  "lang": "en",
+  "mode": "custom",
+  "operation": "review",
+  "panel": [
+    "spinoza",
+    "descartes"
+  ],
+  "execution": "parallel",
+  "rounds": 0,
+  "summary": "Keep the five-minute milestone. Save the reader’s place and let them mark a section read or undo that decision. The open question is whether easier recovery improves story recall enough to justify an extra choice. This review of a fictional brief pairs Spinoza’s question about what the reader can do after an interruption with Descartes’s question about what the timer establishes.",
+  "agreements": [
+    "Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically."
+  ],
+  "minority": [],
+  "tensions": [
+    "Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.",
+    "The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience."
+  ],
+  "actions": [
+    "At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.",
+    "Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.",
+    "The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines."
+  ],
+  "critical": [
+    "At five minutes, a reader who still has two paragraphs left gets the same permanent completion mark as someone who finished. Back restores access to those paragraphs, but the reader cannot correct the record."
+  ],
+  "impact": [
+    "A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.",
+    "An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.",
+    "Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.",
+    "Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it."
+  ],
+  "reviews": [
+    {
+      "id": "spinoza",
+      "worker": "Agency reviewer",
+      "scores": [
+        10,
+        0,
+        7.5,
+        null,
+        7.5,
+        null,
+        5
+      ],
+      "initial": null,
+      "change": "",
+      "personal_scores": [
+        10,
+        null,
+        null,
+        null,
+        null
+      ],
+      "finding": "After an interruption, a reader may resume beyond an event needed to follow the story.",
+      "reason": "Ask what produced the result and what the reader can do next. A short session makes daily practice manageable. An unattended section can still receive full credit, which contradicts the section label. Back lets readers recover the text, but the record can remain wrong after every interruption. Readers who use the mark only as a time log might find the extra choice unnecessary. Test whether they can resume and explain the missed event. The only personal criterion scored was recovery of activity. The brief gives no evidence of pressure, originality, motivation or transfer to other situations.",
+      "evidence": "Five minutes triggers both a page change and a completion mark, even when the reader is away. Going back leaves the mark unchanged.",
+      "source_id": "agency",
+      "checked": true,
+      "verifier": "Source checker",
+      "verification": "An independent checker read the Latin text of Ethics III, Definitions 1–3, with the preface and Proposition 1 (Wikisource revision 248481). Definition 2 distinguishes acting as an adequate cause from undergoing something of which one is only a partial cause. This is a claim about causation. A button press alone cannot establish agency or understanding."
+    },
+    {
+      "id": "descartes",
+      "worker": "Evidence reviewer",
+      "scores": [
+        14,
+        4,
+        8,
+        7.5,
+        5,
+        null,
+        4
+      ],
+      "initial": null,
+      "change": "",
+      "personal_scores": [
+        5,
+        6,
+        2,
+        5,
+        0
+      ],
+      "finding": "The timer can be right about elapsed time while the section record is wrong.",
+      "reason": "A short interval can support a routine, though the automatic transition can interrupt reading. The status would be defensible if it referred only to the interval. Applying it to the section bundles two events and commits before the reader can confirm finishing. Navigation offers partial recovery, yet the same error can recur. These limits explain the low scores for evidence, sequence, exceptions and control. The brief offers no comparison for originality. Let readers confirm completion separately, then test next-day recall to assess understanding.",
+      "evidence": "A reader on the penultimate paragraph at five minutes receives a completed section. The reader can revisit it but cannot defer or reverse that judgment.",
+      "source_id": "suspend",
+      "checked": true,
+      "verifier": "Source checker",
+      "verification": "An independent checker read the French Fourth Meditation in V. Cousin’s 1824 edition, vol. I, pp. 293–308 (Wikisource revision 1837137). The paragraph beginning “Or, si je m’abstiens” advises withholding judgment when understanding is unclear. Even a true judgment reached by chance can misuse the will. Applying this to a progress record is an analogy."
+    }
+  ]
+}

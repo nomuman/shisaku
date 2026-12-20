@@ -1,0 +1,110 @@
+[
+  {
+    "id": "evidence",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Deuxième partie, rule 1 (AT VI, 18) / 第2部 四規則の第1規則（明証）",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie",
+    "note": "Avoid haste and prejudgment. Limit assent to what presents itself clearly and distinctly. / 早まった判断と先入見を避け、明晰判明に現れる範囲に判断を限る。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 4000766"
+  },
+  {
+    "id": "division",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Deuxième partie, rule 2 (AT VI, 18) / 第2部 四規則の第2規則（分析）",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie",
+    "note": "Divide a difficulty into as many parts as its solution requires. / 問題の解決に必要なだけ困難を分割する。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 4000766"
+  },
+  {
+    "id": "order",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Deuxième partie, rule 3 (AT VI, 18) / 第2部 四規則の第3規則（順序）",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie",
+    "note": "Proceed from what is easiest to know toward the composite, supplying an order where necessary. / 認識しやすい単純なものから複雑なものへ進み、必要なら順序を仮に設ける。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 4000766"
+  },
+  {
+    "id": "review",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Deuxième partie, rule 4 (AT VI, 18) / 第2部 四規則の第4規則（枚挙）",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie",
+    "note": "Use complete enumerations and broad reviews to guard against omission. / 見落としを防ぐために網羅的に枚挙し、全体を見直す。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 4000766"
+  },
+  {
+    "id": "resolve",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Troisième partie, opening and second maxim, travelers lost in a forest / 第3部 冒頭と第二格率、森で迷った旅人の例",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Troisi%C3%A8me_partie",
+    "note": "Practical commitments may require a steady course while judgment remains unsettled. / 判断が定まらない間も、実生活では方針を定めて実行する必要がある。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 16182410"
+  },
+  {
+    "id": "doubt",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Troisième partie, paragraph on the skeptics after the maxims / 第3部 格率の後の懐疑論者を論じる段落",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Troisi%C3%A8me_partie",
+    "note": "Doubting serves the search for secure ground. He rejects perpetual indecision. / 疑いは確かな根拠の探求に役立つ。いつまでも決断しない態度は退ける。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 16182410"
+  },
+  {
+    "id": "cogito",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Quatrième partie, first principle, after the dream argument / 第4部 夢の議論に続く第一原理（我思う、ゆえに我あり）",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Quatri%C3%A8me_partie",
+    "note": "Even the attempt to think everything false presupposes the existence of the thinker. / すべてを偽と考えようとしても、そのように考える自分の存在が前提になる。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 16168304"
+  },
+  {
+    "id": "experiment",
+    "kind": "A",
+    "work": "Discours de la méthode / Discourse on the Method / 方法序説",
+    "locator": "Sixième partie, discussion of several possible deductions of one effect / 第6部 同じ結果を複数の仕方で導ける場合の実験",
+    "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Sixi%C3%A8me_partie",
+    "note": "When an effect admits several explanations, seek an experiment for which they predict different outcomes. / 同じ結果に複数の説明が成り立つとき、説明ごとに予測の分かれる実験を求める。",
+    "edition": "V. Cousin, Œuvres I (1824), French Wikisource rev. 3732250"
+  },
+  {
+    "id": "error",
+    "kind": "A",
+    "work": "Méditations métaphysiques / Meditations on First Philosophy / 省察",
+    "locator": "Méditation IV, account of the two faculties and origin of error / 第四省察 二つの能力と誤謬の由来",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me",
+    "note": "Error arises when assent through the will exceeds what the understanding grasps. / 意志が知性の把握する範囲を越えて判断すると誤りが生じる。",
+    "edition": "French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137"
+  },
+  {
+    "id": "suspend",
+    "kind": "A",
+    "work": "Méditations métaphysiques / Meditations on First Philosophy / 省察",
+    "locator": "Méditation IV, withholding judgment and accidentally judging truly / 第四省察 判断の保留と偶然に正しい判断",
+    "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me",
+    "note": "A lucky true judgment can still misuse the will when the matter is unclear. Withhold assent in that case. / 不明な事柄を偶然正しく判断しても意志の誤用になり得る。その場合は判断を控える。",
+    "edition": "French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137"
+  },
+  {
+    "id": "elisabeth",
+    "kind": "A",
+    "work": "Letter to Elisabeth / エリザベト宛書簡",
+    "locator": "4 August 1645, first two conditions for contentment, AT IV, 263–268 / 1645年8月4日 満足のための条件の第一と第二",
+    "url": "https://fr.wikisource.org/wiki/Correspondance_avec_%C3%89lisabeth/Descartes_%C3%A0_%C3%89lisabeth_-_Egmond%2C_4_ao%C3%BBt_1645",
+    "note": "Exercise judgment as well as one can and resolve to follow what reason counsels. / 判断力をできる限り働かせ、理性が勧める行いを遂げる決意を保つ。",
+    "edition": "C. Adam and P. Tannery, Œuvres IV (1901), French Wikisource rev. 14601050"
+  },
+  {
+    "id": "practice",
+    "kind": "C",
+    "work": "Tarek R. Dika, Descartes’ Method",
+    "locator": "§4, The Method in Discourse II, concluding paragraphs / 第4節 終盤の段落",
+    "url": "https://plato.stanford.edu/entries/descartes-method/",
+    "note": "Dika reads the four rules as a condensation of the earlier Rules and emphasizes practice in particular problems. / ディカは四規則を先行する『規則論』の要約と読み、個別問題での実践を重視する。",
+    "edition": "Stanford Encyclopedia of Philosophy, 2020"
+  }
+]

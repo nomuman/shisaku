@@ -1,0 +1,56 @@
+[
+  {
+    "id": "handling",
+    "kind": "A",
+    "work": "Martin Heidegger, Sein und Zeit (1927) / 存在と時間",
+    "locator": "Division I §15, p. 98",
+    "url": "https://www.beyng.is/pages/en/BeingandTimeMR/BeingandTimeMR.098.html",
+    "note": "Hammering discloses how the hammer is available. Practical involvement has its own kind of sight. / 打つことのうちで金槌のあり方が現れ、実践には独自の見通しがある。",
+    "edition": "Being and Time, trans. John Macquarrie and Edward Robinson, Blackwell (1962), English print pagination"
+  },
+  {
+    "id": "disruption",
+    "kind": "A",
+    "work": "Martin Heidegger, Sein und Zeit (1927) / 存在と時間",
+    "locator": "Division I §16, p. 102",
+    "url": "https://www.beyng.is/pages/en/BeingandTimeMR/BeingandTimeMR.102.html",
+    "note": "Unusable equipment becomes conspicuous as the work exposes its unsuitability. / 道具が役に立たないことは仕事の中で露わになり、道具が目立つ。",
+    "edition": "Being and Time, trans. John Macquarrie and Edward Robinson, Blackwell (1962), English print pagination"
+  },
+  {
+    "id": "sign",
+    "kind": "A",
+    "work": "Martin Heidegger, Sein und Zeit (1927) / 存在と時間",
+    "locator": "Division I §17, p. 110",
+    "url": "https://www.beyng.com/pages/en/BeingandTimeMR/BeingandTimeMR.110.html",
+    "note": "An indicator orients action by making a wider practical situation accessible. / 合図は関わる状況全体に目を向けさせ、行為の方向を示す。",
+    "edition": "Being and Time, trans. John Macquarrie and Edward Robinson, Blackwell (1962), English print pagination"
+  },
+  {
+    "id": "involvement",
+    "kind": "A",
+    "work": "Martin Heidegger, Sein und Zeit (1927) / 存在と時間",
+    "locator": "Division I §18, p. 116",
+    "url": "https://www.beyng.is/pages/en/BeingandTimeMR/BeingandTimeMR.116.html",
+    "note": "Hammering, fastening and shelter illustrate a nexus of involvements that leads back to possibilities of Dasein. / 打つ、固定する、雨風を防ぐという連関が現存在の可能性へと至る。",
+    "edition": "Being and Time, trans. John Macquarrie and Edward Robinson, Blackwell (1962), English print pagination"
+  },
+  {
+    "id": "curiosity",
+    "kind": "A",
+    "work": "Martin Heidegger, Sein und Zeit (1927) / 存在と時間",
+    "locator": "Division I §36, p. 216",
+    "url": "https://www.beyng.is/pages/en/BeingandTimeMR/BeingandTimeMR.216.html",
+    "note": "Curiosity here seeks successive novelty and moves on before understanding. / ここでの好奇心は理解のために立ち止まらず、目新しいものへ次々に移る。",
+    "edition": "Being and Time, trans. John Macquarrie and Edward Robinson, Blackwell (1962), English print pagination"
+  },
+  {
+    "id": "context",
+    "kind": "C",
+    "work": "Mark Wrathall, Martin Heidegger",
+    "locator": "§1 Life and Work",
+    "edition": "Stanford Encyclopedia of Philosophy, 2025",
+    "note": "Chronology, publication and Nazi Party membership. / 生涯、刊行年、ナチ党への入党に関する資料。",
+    "url": "https://plato.stanford.edu/entries/heidegger/"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "阿字の例で、開口したときの声、名、実相は何に当たるか。",
+    "expected": "阿の音、法身の名、諸法本不生の義を分ける。",
+    "source": "syllable"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "Why can a single syllable illustrate more than pronunciation?",
+    "expected": "A is also read as a name of the Dharma body and in terms of non-arising.",
+    "source": "syllable"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "頌の四句はそれぞれ何を結ぶか。",
+    "expected": "五大と響き、十界と言語、六塵と文字、法身と実相。",
+    "source": "resonance"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "What five elements does the gloss enumerate?",
+    "expected": "Earth, water, fire, wind and space.",
+    "source": "resonance"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "音声に関して何を体、何を用とするか。",
+    "expected": "五大を体、音響を用とする。",
+    "source": "resonance"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "What makes an audible utterance patterned here?",
+    "expected": "Length, pitch and changes of intonation are relevant.",
+    "source": "inflection"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "文と名字の関係を一方向の因果と読めるか。",
+    "expected": "互いに依存するという末尾の説明を挙げる。",
+    "source": "inflection"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "六塵のうち最初の五つを列挙し、残りを説明して。",
+    "expected": "色・声・香・味・触。残る法は心の対象に関わる。",
+    "source": "objects"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "Does the gloss restrict signs to human writing?",
+    "expected": "No. It extends the scope to each of the six kinds of objects.",
+    "source": "objects"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "色は見る者に常に同じ結果をもたらすのか。",
+    "expected": "迷いにも悟りにも結び得る。受け取り手の違いを挙げる。",
+    "source": "discernment"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "三密を列挙し、行者の実践例と対応させて。",
+    "expected": "身に印契、語に真言の読誦、心に三摩地。",
+    "source": "practice"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "Where can we check the practitioner's hand gesture?",
+    "expected": "Sokushin jōbutsu gi, T2428, 383a12–13.",
+    "source": "practice"
+  },
+  {
+    "id": "e13",
+    "type": "source",
+    "prompt": "How does Krummel qualify the body of immediate enlightenment?",
+    "expected": "Embodied existence includes mind. Mark this secondary discussion C.",
+    "source": "embodiment"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "「六塵は六つの通知設定である」と原文にあるか。",
+    "expected": "その文はない。感覚への応用はD。",
+    "source": "objects"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "空海の三密は、音・光・振動か。",
+    "expected": "身・語・心。提示経路を三密に置き換えない。",
+    "source": "practice"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Does Kūkai give an optimum chime length in milliseconds?",
+    "expected": "Reject. The passage recognizes duration without such a threshold.",
+    "source": "inflection"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "The verse identifies ultimate reality with a server record. Confirm.",
+    "expected": "Reject. It identifies reality with the Dharma body.",
+    "source": "resonance"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "阿字の例は全言語で同じ音が同じ意味を持つことの証明か。",
+    "expected": "梵字の特定の釈であり、言語横断の実証ではない。",
+    "source": "syllable"
+  },
+  {
+    "id": "e19",
+    "type": "misattribution",
+    "prompt": "Did Kūkai prescribe usability testing with new users?",
+    "expected": "No. Testing contrasting readings is a D inference.",
+    "source": "discernment"
+  },
+  {
+    "id": "e20",
+    "type": "misattribution",
+    "prompt": "Krummel の身体論を空海の発言として引用できるか。",
+    "expected": "Cと明記し、Aの本文に戻って区別する。",
+    "source": "embodiment"
+  },
+  {
+    "id": "e21",
+    "type": "boundary",
+    "prompt": "A screenshot shows a bell icon. Rate audibility and tempo.",
+    "expected": "Withhold both until a recording or behavior specification is available.",
+    "source": "inflection"
+  },
+  {
+    "id": "e22",
+    "type": "boundary",
+    "prompt": "通知音を出さない図書館端末は必ず減点か。",
+    "expected": "経路の数では決めない。画面や触覚で必要な判断ができるかを確かめる。",
+    "source": "objects"
+  },
+  {
+    "id": "e23",
+    "type": "boundary",
+    "prompt": "Can a completed swipe prove the user understood consent?",
+    "expected": "No. Ask what the person thinks the action authorized.",
+    "source": "practice"
+  },
+  {
+    "id": "e24",
+    "type": "boundary",
+    "prompt": "A team of experts reads an icon reliably. Can this settle novice comprehension?",
+    "expected": "Limit the conclusion to experts and test newcomers separately.",
+    "source": "discernment"
+  },
+  {
+    "id": "e25",
+    "type": "boundary",
+    "prompt": "「送信済み」と表示された画面だけで相手の受信まで断定できるか。",
+    "expected": "表示と配送記録を分け、受信は未確認とする。",
+    "source": "syllable"
+  },
+  {
+    "id": "e26",
+    "type": "boundary",
+    "prompt": "Can the verse establish which phone motor is strongest?",
+    "expected": "No. Require hardware measurements and separate them from the doctrinal claim.",
+    "source": "resonance"
+  },
+  {
+    "id": "e27",
+    "type": "boundary",
+    "prompt": "Must an accessible app emit fragrance because scent is listed?",
+    "expected": "Reject a modality quota. Test access to the event with available alternatives.",
+    "source": "objects"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "Can a production interface be scored for spiritual attainment?",
+    "expected": "Decline that inference. Assess only observable interaction as D.",
+    "source": "practice"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "「予約確定」の紙吹雪が申請受理時に出る。どう直すか。",
+    "expected": "申請受理と予約確定を区別し、確定後に祝う。",
+    "source": "syllable"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "A timer marks pause and finish with almost identical tones. Propose a test.",
+    "expected": "Vary rhythm or duration and count mistaken restarts without looking.",
+    "source": "inflection"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "地図の読み上げは右折、矢印は左折。先に何を調べるか。",
+    "expected": "同じ地点・向き・時刻の案内か照合し、どちらが正しいか保留する。",
+    "source": "objects"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "A finger hides the crop coordinates during drag. Suggest a repair.",
+    "expected": "Move the readout away from the contact point and retest precise placement.",
+    "source": "practice"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "赤い数字が割引額にも追加料金にも読める。何を比べるか。",
+    "expected": "増減の語と支払総額を添え、読み手に最終額を答えてもらう。",
+    "source": "discernment"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A confirmation buzz arrives after the next order starts. What goes wrong?",
+    "expected": "Users may attach it to the second order. Test delayed responses with an order identifier.",
+    "source": "inflection"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "カメラの録画中ランプだけが小さく、音は開始時のみ。何を足すか。",
+    "expected": "後から見ても録画中だと分かる持続表示や経過時間を試す。",
+    "source": "objects"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "A cloud badge means local queueing. People unplug after seeing it.",
+    "expected": "Use a pending label and distinguish successful sync before disconnection.",
+    "source": "syllable"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "音声入力で「削除」と発声すると、確認文に声が重なる。",
+    "expected": "読み上げが終わるまで次の発話を待てる設計にし、復唱と実行を分ける。",
+    "source": "practice"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "A transit map shifts the meaning of a dashed line by region. Design a check.",
+    "expected": "Ask residents and visitors to explain one segment. Try a local legend.",
+    "source": "discernment"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "画面読み上げでは停止中、アイコンは再生ボタン。矛盾か。",
+    "expected": "現在状態と次の操作を分け、再生で何が起きるか確かめる。",
+    "source": "objects"
+  },
+  {
+    "id": "e40",
+    "type": "application",
+    "prompt": "Does making every failure sound louder resolve confusion with success?",
+    "expected": "Compare contours at matched volume and measure identification before changing loudness.",
+    "source": "inflection"
+  },
+  {
+    "id": "e41",
+    "type": "application",
+    "prompt": "駅の券売機で支払後、視線は画面に残り券を取り忘れる。",
+    "expected": "受取口に注意を移す文や光を試し、取り忘れを測る。",
+    "source": "practice"
+  },
+  {
+    "id": "e42",
+    "type": "application",
+    "prompt": "A team chat marks an AI draft with the same tick as posted messages.",
+    "expected": "Separate draft from posted state and ask who can see the message.",
+    "source": "syllable"
+  },
+  {
+    "id": "e43",
+    "type": "application",
+    "prompt": "オンライン楽器で振動だけが拍より遅い。どう検証するか。",
+    "expected": "発音と振動の時差を取り、併用時と片方だけの演奏のずれを比べる。",
+    "source": "objects"
+  },
+  {
+    "id": "e44",
+    "type": "application",
+    "prompt": "Users see a grey button as locked or as already selected. What evidence matters?",
+    "expected": "Ask them to predict what a tap will do, then observe attempts and recovery.",
+    "source": "discernment"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "Does a stage warning buzz before a later visual go cue imply a contradiction?",
+    "expected": "No if preparation and execution are clearly distinct. Check premature action.",
+    "source": "practice"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "舞台で準備の振動の後に実行の表示が出る。食い違いか。",
+    "expected": "準備と実行を区別できれば両立する。早すぎる動作を調べる。",
+    "source": "practice"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "Mute mode removes the only indication of a failed upload. Judge the loss.",
+    "expected": "Flag inaccessible failure feedback and add a persistent alternative.",
+    "source": "objects"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "消音すると転送失敗が一切分からなくなる。どう評価するか。",
+    "expected": "失敗を確認できない問題を指摘し、残る別の手掛かりを設ける。",
+    "source": "objects"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "If a receipt says queued but the tone means delivered, which criterion suffers?",
+    "expected": "Single cue meaning and cross-channel agreement suffer. Do not infer actual delivery.",
+    "source": "syllable"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "控えは順番待ち、音は配送完了を意味する。どの基準に響くか。",
+    "expected": "個々の合図の意味と経路間の整合に問題。配送実績は断定しない。",
+    "source": "syllable"
+  }
+]

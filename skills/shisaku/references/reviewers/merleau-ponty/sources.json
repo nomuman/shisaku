@@ -1,0 +1,47 @@
+[
+  {
+    "id": "field",
+    "kind": "A",
+    "work": "Phénoménologie de la perception",
+    "locator": "Introduction, ch. I, La « sensation », pp. 9–10, white patch",
+    "url": "https://classiques.uqam.ca/classiques/merleau_ponty_maurice/phonomenologie_de_la_perception/phonomenologie_de_la_perception.pdf#page=30",
+    "note": "A white patch already appears as a figure against a field. Its border belongs perceptually to the figure. / 白い斑点はすでに地に対する図として現れ、縁は図の側に属して見える。",
+    "edition": "Gallimard, 1945, French. Réjeanne Toussaint digital edition, 2015, Les Classiques des sciences sociales. Locator uses original pagination, URL uses PDF pages."
+  },
+  {
+    "id": "posture",
+    "kind": "A",
+    "work": "Phénoménologie de la perception",
+    "locator": "Part I, ch. III, pp. 116–117, body schema and leaning on a desk",
+    "url": "https://classiques.uqam.ca/classiques/merleau_ponty_maurice/phonomenologie_de_la_perception/phonomenologie_de_la_perception.pdf#page=134",
+    "note": "A task organizes bodily space. Leaning on a desk brings the supporting hands to prominence. / 課題が身体の空間を組織する。机にもたれると支える両手が際立つ。",
+    "edition": "Gallimard, 1945, French. Réjeanne Toussaint digital edition, 2015, Les Classiques des sciences sociales. Locator uses original pagination, URL uses PDF pages."
+  },
+  {
+    "id": "typing",
+    "kind": "A",
+    "work": "Phénoménologie de la perception",
+    "locator": "Part I, ch. III, pp. 168–169, typist and keyboard",
+    "url": "https://classiques.uqam.ca/classiques/merleau_ponty_maurice/phonomenologie_de_la_perception/phonomenologie_de_la_perception.pdf#page=186",
+    "note": "Typing manifests skilled bodily familiarity that can exceed the ability to specify key locations. / キーの位置を言い当てられなくても、身体になじんだ運動として打鍵できる。",
+    "edition": "Gallimard, 1945, French. Réjeanne Toussaint digital edition, 2015, Les Classiques des sciences sociales. Locator uses original pagination, URL uses PDF pages."
+  },
+  {
+    "id": "organ",
+    "kind": "A",
+    "work": "Phénoménologie de la perception",
+    "locator": "Part I, ch. III, pp. 169–170, organist and rehearsal, n. 255",
+    "url": "https://classiques.uqam.ca/classiques/merleau_ponty_maurice/phonomenologie_de_la_perception/phonomenologie_de_la_perception.pdf#page=187",
+    "note": "The organist explores a different arrangement through rehearsal, taking it up in terms of musical possibilities. / オルガン奏者は試奏し、配置の違う楽器を音楽的な可能性に即して身につける。",
+    "edition": "Gallimard, 1945, French. Réjeanne Toussaint digital edition, 2015, Les Classiques des sciences sociales. Locator uses original pagination, URL uses PDF pages."
+  },
+  {
+    "id": "cane",
+    "kind": "A",
+    "work": "Phénoménologie de la perception",
+    "locator": "Part I, ch. IV, pp. 177–178, familiar cane and perceptual habit",
+    "url": "https://classiques.uqam.ca/classiques/merleau_ponty_maurice/phonomenologie_de_la_perception/phonomenologie_de_la_perception.pdf#page=196",
+    "note": "As the cane becomes familiar, touch can reach through it to what is encountered at the tip. / 杖に慣れると、杖を通して先端で触れるものへと触覚が広がる。",
+    "edition": "Gallimard, 1945, French. Réjeanne Toussaint digital edition, 2015, Les Classiques des sciences sociales. Locator uses original pagination, URL uses PDF pages."
+  }
+]

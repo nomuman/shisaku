@@ -1,0 +1,90 @@
+[
+  {
+    "term": "Limits of knowledge / 知の限界",
+    "aliases": [
+      "οὐκ οἶδα",
+      "ignorance"
+    ],
+    "source": "limits",
+    "meaning": "Recognizing where one's claim outruns one's knowledge. / 知識の及ばない範囲を自覚すること。",
+    "related": [
+      "Craft knowledge / 専門知",
+      "Reasoned account / 理由ある説明"
+    ]
+  },
+  {
+    "term": "Craft knowledge / 専門知",
+    "aliases": [
+      "τέχνη",
+      "technē"
+    ],
+    "source": "craft",
+    "meaning": "Competence in a craft has a scope. / 専門的な技能や知には範囲がある。",
+    "related": [
+      "Limits of knowledge / 知の限界"
+    ]
+  },
+  {
+    "term": "Common feature / 共通する形",
+    "aliases": [
+      "εἶδος",
+      "eidos"
+    ],
+    "source": "definition",
+    "meaning": "What allows a proposed account to apply across cases. / 異なる事例に同じ説明を適用する手がかり。",
+    "related": [
+      "Refutation / 反駁",
+      "Direction of explanation / 説明の向き"
+    ]
+  },
+  {
+    "term": "Refutation / 反駁",
+    "aliases": [
+      "ἔλεγχος",
+      "elenchus"
+    ],
+    "source": "conflict",
+    "meaning": "Testing commitments for incompatible implications. / 受け入れた前提から矛盾が出るかを吟味する。",
+    "related": [
+      "Common feature / 共通する形",
+      "Reasoned account / 理由ある説明"
+    ]
+  },
+  {
+    "term": "Direction of explanation / 説明の向き",
+    "aliases": [
+      "ὅσιον",
+      "piety"
+    ],
+    "source": "explanation",
+    "meaning": "Whether approval follows or constitutes the attributed quality. / 評価は性質に由来するのか、性質を成立させるのか。",
+    "related": [
+      "Common feature / 共通する形"
+    ]
+  },
+  {
+    "term": "Reasoned account / 理由ある説明",
+    "aliases": [
+      "λόγος",
+      "logos"
+    ],
+    "source": "reasons",
+    "meaning": "An argument weighed on reflection and open to revision. / 検討を経て修正に開かれた議論。",
+    "related": [
+      "Limits of knowledge / 知の限界",
+      "Refutation / 反駁"
+    ]
+  },
+  {
+    "term": "Care of the soul / 魂への配慮",
+    "aliases": [
+      "ψυχή",
+      "psychē"
+    ],
+    "source": "care",
+    "meaning": "Examining what one values over reputation and possessions. / 評判や所有よりも何を大切にするかを吟味する。",
+    "related": [
+      "Reasoned account / 理由ある説明"
+    ]
+  }
+]

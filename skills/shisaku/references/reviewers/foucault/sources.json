@@ -1,0 +1,56 @@
+[
+  {
+    "id": "tower",
+    "kind": "A",
+    "work": "Discipline and Punish: The Birth of the Prison",
+    "locator": "Part III, ch. 3, Panopticism, p. 201, discussion of Bentham’s tower",
+    "url": "https://americanstudies.yale.edu/sites/default/files/files/Pages%20from%20Foucault_Michel_Discipline_and_Punish_The_Birth_of_the_Prison_1977_1995.pdf#page=7",
+    "note": "The possibility of being watched can sustain the effects of supervision across gaps in actual observation. / 実際の監視に間があっても、見られうるという意識が効果を持続させる。",
+    "edition": "French original 1975. Alan Sheridan translation, Vintage, 1995, Yale excerpt."
+  },
+  {
+    "id": "resistance",
+    "kind": "A",
+    "work": "The Subject and Power",
+    "locator": "pp. 780–781, Why Study Power?, turn to contemporary struggles",
+    "url": "https://www2.kobe-u.ac.jp/~alexroni/IPDreadings%202017/IPD%202017_8/Foucault%20Subject%20and%20Power.pdf#page=5",
+    "note": "Opposition can reveal which effects of power are at issue and who faces them. / 抵抗を手がかりに、誰がどの作用を問題にしたのかを探れる。",
+    "edition": "Critical Inquiry 8(4), 1982, pp. 777–795. Part I written in English by Foucault."
+  },
+  {
+    "id": "subject",
+    "kind": "A",
+    "work": "The Subject and Power",
+    "locator": "p. 781, Why Study Power?, two senses of subject",
+    "url": "https://www2.kobe-u.ac.jp/~alexroni/IPDreadings%202017/IPD%202017_8/Foucault%20Subject%20and%20Power.pdf#page=6",
+    "note": "Dependence on another and attachment to a truth about oneself both enter the account of subjection. / 他者への従属と、自己についての真理に縛られることの二面を論じる。",
+    "edition": "Critical Inquiry 8(4), 1982, pp. 777–795. Part I written in English by Foucault."
+  },
+  {
+    "id": "relations",
+    "kind": "A",
+    "work": "The Subject and Power",
+    "locator": "pp. 786–787, How Is Power Exercised?, distinction among three relations",
+    "url": "https://www2.kobe-u.ac.jp/~alexroni/IPDreadings%202017/IPD%202017_8/Foucault%20Subject%20and%20Power.pdf#page=11",
+    "note": "Practical capacities, communication and power have distinct roles that can reinforce each other. / 技術的な能力、伝達、権力を区別し、相互の働きを見る。",
+    "edition": "Critical Inquiry 8(4), 1982, pp. 777–795. Part II translated by Leslie Sawyer."
+  },
+  {
+    "id": "action",
+    "kind": "A",
+    "work": "The Subject and Power",
+    "locator": "pp. 788–790, How Is Power Exercised?, consent, violence and freedom",
+    "url": "https://www2.kobe-u.ac.jp/~alexroni/IPDreadings%202017/IPD%202017_8/Foucault%20Subject%20and%20Power.pdf#page=13",
+    "note": "Power bears on what another agent may do. Consent or violence can accompany this relation without defining it. / 権力は相手の行為の可能性に働く。同意や暴力が伴うこともあるが、それだけで関係は定義できない。",
+    "edition": "Critical Inquiry 8(4), 1982, pp. 777–795. Part II translated by Leslie Sawyer."
+  },
+  {
+    "id": "map",
+    "kind": "A",
+    "work": "The Subject and Power",
+    "locator": "p. 792, How Is Power Exercised?, five points of analysis",
+    "url": "https://www2.kobe-u.ac.jp/~alexroni/IPDreadings%202017/IPD%202017_8/Foucault%20Subject%20and%20Power.pdf#page=17",
+    "note": "Examine differences, objectives, means, institutional forms and how instruments are assessed against results or costs. / 差異、目的、手段、制度化、効果や費用に照らした合理化を調べる。",
+    "edition": "Critical Inquiry 8(4), 1982, pp. 777–795. Part II translated by Leslie Sawyer."
+  }
+]

@@ -1,0 +1,71 @@
+[
+  {
+    "term": "Sound / 声",
+    "aliases": [
+      "聲",
+      "声",
+      "shō"
+    ],
+    "source": "inflection",
+    "meaning": "Duration and pitch give an utterance form. / 長短や高低に声の文が現れる。",
+    "related": [
+      "Sign / 字"
+    ]
+  },
+  {
+    "term": "Sign / 字",
+    "aliases": [
+      "字",
+      "文字",
+      "ji",
+      "文"
+    ],
+    "source": "objects",
+    "meaning": "The scope of signs extends beyond script to objects of perception and mind. / 文字の範囲は書記を超え、知覚や心の対象に及ぶ。",
+    "related": [
+      "Sound / 声",
+      "Reality / 実相"
+    ]
+  },
+  {
+    "term": "Reality / 実相",
+    "aliases": [
+      "實相",
+      "法身",
+      "jissō"
+    ],
+    "source": "resonance",
+    "meaning": "The verse identifies reality with the Dharma body. / 頌では法身が実相に当たる。",
+    "related": [
+      "Syllable A / 阿字"
+    ]
+  },
+  {
+    "term": "Syllable A / 阿字",
+    "aliases": [
+      "阿",
+      "阿字",
+      "aji"
+    ],
+    "source": "syllable",
+    "meaning": "One syllable lets the text consider sound, naming and non-arising together. / 一字に発声・名・本不生の義が重なる。",
+    "related": [
+      "Sound / 声",
+      "Reality / 実相"
+    ]
+  },
+  {
+    "term": "Three mysteries / 三密",
+    "aliases": [
+      "身密",
+      "語密",
+      "心密",
+      "sanmitsu"
+    ],
+    "source": "practice",
+    "meaning": "Bodily, verbal and mental dimensions of esoteric practice. / 密教実践における身・語・心の三つの次元。",
+    "related": [
+      "Reality / 実相"
+    ]
+  }
+]

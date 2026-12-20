@@ -1,0 +1,72 @@
+[
+  {
+    "term": "Differences of function / 働きの違い",
+    "aliases": [
+      "Werkzeugkasten",
+      "Handgriffe",
+      "道具箱"
+    ],
+    "source": "handles",
+    "meaning": "Compare what similar-looking instruments do when used. / 似た道具が使われたときの働きを比較する。",
+    "related": [
+      "Language-game / 言語ゲーム",
+      "Meaning and use / 意味と使用"
+    ]
+  },
+  {
+    "term": "Language-game / 言語ゲーム",
+    "aliases": [
+      "Sprachspiel",
+      "Lebensform",
+      "生活形式"
+    ],
+    "source": "game",
+    "meaning": "The role of a move depends on a practice and occasion. / 何をする発話かは実践と場面に依存する。",
+    "related": [
+      "Differences of function / 働きの違い",
+      "Meaning and use / 意味と使用"
+    ]
+  },
+  {
+    "term": "Meaning and use / 意味と使用",
+    "aliases": [
+      "Bedeutung",
+      "Gebrauch",
+      "用法"
+    ],
+    "source": "use",
+    "meaning": "Ask how an expression is employed in actual dealings. / やり取りの中でその表現をどう用いるか問う。",
+    "related": [
+      "Language-game / 言語ゲーム",
+      "Rule-following / 規則に従うこと"
+    ]
+  },
+  {
+    "term": "Family resemblance / 家族的類似",
+    "aliases": [
+      "Familienähnlichkeit",
+      "Familienähnlichkeiten",
+      "家族的類似性"
+    ],
+    "source": "family",
+    "meaning": "A category can hold together through intersecting likenesses. / 異なる共通点の交差によって一群をなすことがある。",
+    "related": [
+      "Language-game / 言語ゲーム",
+      "Meaning and use / 意味と使用"
+    ]
+  },
+  {
+    "term": "Rule-following / 規則に従うこと",
+    "aliases": [
+      "einer Regel folgen",
+      "Praxis",
+      "規則遵守"
+    ],
+    "source": "rule",
+    "meaning": "Application and correction show how a rule is grasped. / 適用や修正に規則の理解が現れる。",
+    "related": [
+      "Language-game / 言語ゲーム",
+      "Meaning and use / 意味と使用"
+    ]
+  }
+]

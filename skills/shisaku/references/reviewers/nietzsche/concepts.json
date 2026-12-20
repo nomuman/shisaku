@@ -1,0 +1,70 @@
+[
+  {
+    "term": "Critique of values / 価値の批判",
+    "aliases": [
+      "Werth der Werthe",
+      "Wert der Werte",
+      "価値の価値"
+    ],
+    "source": "values",
+    "meaning": "Investigate the standard that confers praise. / 称賛を与える物差しを検討する。",
+    "related": [
+      "Ressentiment / ルサンチマン",
+      "Reinterpretation / 再解釈"
+    ]
+  },
+  {
+    "term": "Ressentiment / ルサンチマン",
+    "aliases": [
+      "Ressentiment",
+      "反感"
+    ],
+    "source": "reversal",
+    "meaning": "Blocked action can become creative in an imagined reversal of worth. / 行為を阻まれた反感が、想像上の逆転を通じて価値を生む。",
+    "related": [
+      "Critique of values / 価値の批判",
+      "Perspectival knowing / 遠近法的な認識"
+    ]
+  },
+  {
+    "term": "Forgetting and promising / 忘却と約束",
+    "aliases": [
+      "Vergesslichkeit",
+      "Gedächtnis des Willens",
+      "意志の記憶"
+    ],
+    "source": "promise",
+    "meaning": "Selective persistence of a commitment amid a capacity to let impressions recede. / 印象を退かせつつ、引き受けた意志を保つ。",
+    "related": [
+      "Critique of values / 価値の批判",
+      "Reinterpretation / 再解釈"
+    ]
+  },
+  {
+    "term": "Reinterpretation / 再解釈",
+    "aliases": [
+      "Neu-Interpretieren",
+      "Zweck",
+      "目的"
+    ],
+    "source": "purpose",
+    "meaning": "A practice can acquire different functions as its control changes. / 主導権の移動で同じ手続きに別の機能が生じうる。",
+    "related": [
+      "Critique of values / 価値の批判",
+      "Ressentiment / ルサンチマン"
+    ]
+  },
+  {
+    "term": "Perspectival knowing / 遠近法的な認識",
+    "aliases": [
+      "perspektivisches Erkennen",
+      "パースペクティヴィズム"
+    ],
+    "source": "eyes",
+    "meaning": "Compare what situated interests reveal about the same thing. / 一つの対象に対し立場ごとに見える事柄を比べる。",
+    "related": [
+      "Critique of values / 価値の批判",
+      "Ressentiment / ルサンチマン"
+    ]
+  }
+]

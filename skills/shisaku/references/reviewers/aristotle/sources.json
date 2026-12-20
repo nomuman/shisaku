@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ends",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "I.1 (opening, arts and their ends)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "note": "Some activities serve wider ends. Ends include activities themselves as well as separate products. / 活動は上位の目的に仕えることがある。活動そのものも別の制作物も目的になり得る。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "flourishing",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "I.7 (function argument and complete life)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.1.i.html",
+    "note": "Human good involves excellent activity of the soul in a life considered as a whole. / 人間の善は生涯にわたる、卓越性に即した魂の活動に関わる。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "habit",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "II.1 (builders and lyre players)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "note": "Habituation forms ethical dispositions. How one acts can cultivate good or bad ones. / 習慣づけが倫理的性向を形づくる。行為の仕方次第で良くも悪くもなる。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "character",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "II.4 (conditions on the agent)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "note": "Acting virtuously requires knowledge, choosing the actions for themselves and a stable disposition. / 徳に即して行うには、知り、行為をそれ自体のために選び、確かな性向から行う必要がある。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "mean",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "II.6 (Milo, definition of virtue and exceptions)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+    "note": "The appropriate mean depends on the agent and circumstances, guided by reason. Some acts admit no mean. / 中庸は理性に導かれ、当人と状況によって異なる。中庸を認めない行為もある。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "deliberation",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "III.3 (doctor and achievable means)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html",
+    "note": "With an end assumed, deliberation works back through ways of achieving it that lie within our power. / 目的を前提に、実現に至る手立てを自分の力が及ぶところまでさかのぼって熟慮する。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "particulars",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "VI.7 (practical wisdom and examples of food)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.6.vi.html",
+    "note": "Practical wisdom includes grasping relevant particulars because action concerns particular situations. / 行為は個別の状況に関わるため、実践知には関係する個々の事実の理解も要る。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "pleasure",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "X.5 (geometry, music and competing pleasures)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html",
+    "note": "Pleasures proper to an activity can strengthen it. Enjoyment from another source can disrupt it. / 活動に固有の快はその活動を強め、別の快が活動を妨げることもある。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  },
+  {
+    "id": "contemplation",
+    "kind": "A",
+    "work": "Aristotle, Nicomachean Ethics / アリストテレス『ニコマコス倫理学』",
+    "locator": "X.7 (activity of intellect)",
+    "url": "https://classics.mit.edu/Aristotle/nicomachaen.10.x.html",
+    "note": "The argument gives contemplation a privileged place in the most complete happiness. / 最も十全な幸福を論じる中で、観想に特別な位置を与える。",
+    "edition": "W. D. Ross, English translation, Internet Classics Archive. Book and chapter numbering."
+  }
+]

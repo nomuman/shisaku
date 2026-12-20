@@ -1,0 +1,71 @@
+[
+  {
+    "term": "Readiness-to-hand / 手許存在",
+    "aliases": [
+      "Zuhandenheit",
+      "Umsicht",
+      "手もと性",
+      "配視"
+    ],
+    "source": "handling",
+    "meaning": "Equipment shows itself through skilled dealings guided by the situation. / 状況を見渡して扱う中で道具のあり方が現れる。",
+    "related": [
+      "Conspicuousness / 目立ち",
+      "Involvement / 適所性"
+    ]
+  },
+  {
+    "term": "Conspicuousness / 目立ち",
+    "aliases": [
+      "Auffälligkeit",
+      "使用不能"
+    ],
+    "source": "disruption",
+    "meaning": "A tool can stand out through a disruption in its use. / 使用の支障を通して道具自体が意識に上る。",
+    "related": [
+      "Readiness-to-hand / 手許存在",
+      "Sign / 記号"
+    ]
+  },
+  {
+    "term": "Sign / 記号",
+    "aliases": [
+      "Zeichen",
+      "Zeigen",
+      "合図"
+    ],
+    "source": "sign",
+    "meaning": "A sign is equipment for indicating in a situation. / 状況の中で何かを指し示す道具。",
+    "related": [
+      "Readiness-to-hand / 手許存在",
+      "Involvement / 適所性"
+    ]
+  },
+  {
+    "term": "Involvement / 適所性",
+    "aliases": [
+      "Bewandtnis",
+      "Bewandtnisganzheit",
+      "Worumwillen"
+    ],
+    "source": "involvement",
+    "meaning": "The part a thing plays depends on a wider whole and what is at stake for someone. / 道具の役割は全体の連関と人にとっての意味に依存する。",
+    "related": [
+      "Readiness-to-hand / 手許存在",
+      "Sign / 記号"
+    ]
+  },
+  {
+    "term": "Curiosity / 好奇心",
+    "aliases": [
+      "Neugier",
+      "目新しさ"
+    ],
+    "source": "curiosity",
+    "meaning": "A restless kind of seeing oriented toward whatever comes next. / 常に次を求め、落ち着かずに見るあり方。",
+    "related": [
+      "Readiness-to-hand / 手許存在",
+      "Involvement / 適所性"
+    ]
+  }
+]

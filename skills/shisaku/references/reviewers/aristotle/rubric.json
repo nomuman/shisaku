@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Ordering of ends / 目的の優先順位",
+    "max": 20,
+    "source": "ends",
+    "test": "High if users achieve the underlying task after a metric is removed. Low if metric gains routinely displace it. / 指標を外しても目的が達成されれば高く、数値の向上が目的を妨げれば低い。"
+  },
+  {
+    "criterion": "Practice formed / 身につく行為",
+    "max": 20,
+    "source": "habit",
+    "test": "High when repeated sessions build the target action on fresh tasks. Low when users learn to bypass it for credit. / 新しい課題にも行為が定着すれば高く、達成扱いにする抜け道ばかり覚えれば低い。"
+  },
+  {
+    "criterion": "Fit to circumstances / 状況に応じた適切さ",
+    "max": 20,
+    "source": "mean",
+    "test": "High if contrasting cases receive appropriate levels of support. Low if a fixed dose leaves one overwhelmed and the other underserved. / 場面ごとに支援の量が合えば高く、一律で過不足が出れば低い。"
+  },
+  {
+    "criterion": "Feasible deliberation / 手段の熟慮",
+    "max": 20,
+    "source": "deliberation",
+    "test": "High if a person can compare feasible routes and explain the choice. Low if the only prescribed step is unavailable to them. / 実行可能な手段を比べ選んだ理由を言えれば高く、実行不能な道しかなければ低い。"
+  },
+  {
+    "criterion": "Enjoyment of the activity / 活動固有の楽しさ",
+    "max": 20,
+    "source": "pleasure",
+    "test": "High if feedback deepens attention to the work itself. Low when the reward predictably interrupts or replaces it. / 反応が活動への集中を深めれば高く、報酬が繰り返し活動を遮ったり代替したりすれば低い。"
+  }
+]

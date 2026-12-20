@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "List the five logical moments distinguished in the 1910 text.",
+    "expected": "Difficulty, definition, possible solution, implications and a check by further observation or experiment.",
+    "source": "difficulty"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "通勤経路を考える例で手段と目的が衝突するのはなぜか。",
+    "expected": "現在地と時刻の制約のもとで約束に間に合う手段が必要になるため。",
+    "source": "difficulty"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Why does the physician example matter for problem definition?",
+    "expected": "A first suspected diagnosis can prematurely end observation of what is actually wrong.",
+    "source": "difficulty"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "必ずしも目の前にないものへ推論が進むとはどういうことか。",
+    "expected": "今ある観察を越えて、説明や解決の候補を思い浮かべると述べる。",
+    "source": "rivals"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "How do multiple conjectures help delay assent?",
+    "expected": "Rivals leave a first explanation provisional while evidence is sought.",
+    "source": "rivals"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "What does reasoning add before verification in the boat example?",
+    "expected": "It derives predictions such as the position expected of a flagpole so observations can distinguish explanations.",
+    "source": "test"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "船の棒と泡の例で、確かめ方はどう異なるか。",
+    "expected": "棒は観察で、泡は条件を意図的に整える実験で確かめる。",
+    "source": "test"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "When can a corroborated conclusion be reopened?",
+    "expected": "Later facts that conflict with it warrant reconsideration.",
+    "source": "test"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "炎に触れる例で、出来事が意味を持つ条件は。",
+    "expected": "行為とその結果としての痛みとの関係を本人が捉えること。",
+    "source": "experience"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "Which two changes count in the definition of education in chapter VI?",
+    "expected": "Richer perceived connections and greater capacity to direct subsequent experience.",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "連帯の強い集団だけを高く評価できない理由は。",
+    "expected": "共有する関心の幅と他集団との交流を別々に検討する必要がある。",
+    "source": "association"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "Why compare a criminal band with a family?",
+    "expected": "Both can share interests. Their range and exchange beyond the group can differ.",
+    "source": "association"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Must every interface contain exactly five sequential screens according to Dewey?",
+    "expected": "Reject the prescription. The logical distinctions can overlap, including the first two.",
+    "source": "difficulty"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "1910年にデューイがオンラインA/Bテストの統計基準を定めたか。",
+    "expected": "検証の考えと現代の統計基準を分け、後者の帰属を退ける。",
+    "source": "test"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Does the flame example instruct teachers to expose pupils to injury?",
+    "expected": "It illustrates a perceived connection. Reject this as a teaching prescription.",
+    "source": "experience"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "「継続日数こそ成長」と本人が述べたと書けるか。",
+    "expected": "日数を本人の定義とせず、経験の意味と次の行為の方向づけを挙げる。",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "Does chapter VII equate the most votes with the most educative group?",
+    "expected": "No. Shared interests and intergroup exchange are the relevant considerations.",
+    "source": "association"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Does Dewey identify every initial suggestion with a proven idea?",
+    "expected": "Distinguish tentative inference from acceptance after evidence.",
+    "source": "rivals"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "A ticket kiosk reports “failed” for every rejected payment. What would you reveal?",
+    "expected": "Distinguish an unread card from an unavailable network so the next action addresses the obstacle.",
+    "source": "difficulty"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "練習の途中離脱が多い。やる気がないと決める前に何を見るか。",
+    "expected": "離脱直前の課題、目標、待ち時間、入力の失敗を観察して問題を定義する。",
+    "source": "difficulty"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "A class stops watching at minute three. Offer two explanations and a discriminating check.",
+    "expected": "Test a confusing concept versus buffering by comparing replay behavior and playback stalls.",
+    "source": "rivals"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "地図アプリで利用者が何度も拡大する。文字が小さいのか。",
+    "expected": "文字の大きさと経路の入り組み方を別々に変えて拡大の場面を比べる。",
+    "source": "rivals"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "The app changes tempo and fingering together. Can we credit tempo for fewer stops?",
+    "expected": "No. Hold one factor stable and compare similar passages or alternate conditions.",
+    "source": "test"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "翻訳補助が誤訳を減らしたという主張をどう試すか。",
+    "expected": "同程度の文章で補助の有無を変え、独立した判定者が意味の誤りを比べる。",
+    "source": "test"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A photo editor awards stars after edits. What evidence would make the edits intelligible?",
+    "expected": "Show aligned before and after crops tied to one adjustment and test whether the effect can be identified.",
+    "source": "experience"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "料理の記録に完成写真しか残らない。次の試行につなぐには。",
+    "expected": "変えた加熱時間と仕上がりを対応させ、前回と比較できるようにする。",
+    "source": "experience"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A coding tutor solves every bug instantly. What task tests learning?",
+    "expected": "Give a new bug with different symptoms and see whether the learner selects an appropriate check without the supplied fix.",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "単語カードで同じ順序なら全問正解。次の課題は。",
+    "expected": "順序と文脈を変えた文で語を選び、暗記した並びへの依存を調べる。",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "A city portal accepts suggestions from residents but shows decisions only to planners. Propose a test.",
+    "expected": "Let residents inspect a decision and respond. Track whether planners revise it and give reasons.",
+    "source": "association"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "翻訳者同士の評価が高くても読み手の意見が届かない。何を変えるか。",
+    "expected": "読み手の事例を翻訳者に返し、両者が表現を直せる場を設ける。",
+    "source": "association"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A spreadsheet silently overwrites a formula. How can a user see consequences?",
+    "expected": "Preview changed cells alongside the formula edit and allow comparison with the prior result.",
+    "source": "experience"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "An AI labels every missed deadline as procrastination. What competing account matters?",
+    "expected": "Compare overload or dependency delays using task history before recommending behavioral prompts.",
+    "source": "rivals"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "タイピング補助で入力が速くなったが修正が増えた。何を測るか。",
+    "expected": "修正時間を含めた完了時間と最終的な誤りを同じ難度の課題で比較する。",
+    "source": "test"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A help page opens after a piano take, interrupting listening. Locate the conflict.",
+    "expected": "The immediate aim is hearing the result. Check whether forced reading prevents playback at that moment.",
+    "source": "difficulty"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "Two guilds share a workspace but only senior users can propose changes. What is missing?",
+    "expected": "Test whether junior members’ observations can reshape common procedures, beyond sharing a room.",
+    "source": "association"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "ダンスの見本を消すと動けない。どう支援を弱めるか。",
+    "expected": "一部の手がかりから順に減らし、別の曲で動きを選べるかを見る。",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e37",
+    "type": "boundary",
+    "prompt": "A confetti animation is delightful. Does delight establish understanding?",
+    "expected": "Pleasure alone does not establish whether a person can connect the action with its result.",
+    "source": "experience"
+  },
+  {
+    "id": "e38",
+    "type": "boundary",
+    "prompt": "完全に個人用の録音帳で集団間交流に何点をつけるか。",
+    "expected": "共同利用が対象外なら適用できないと記し、交流機能の欠如だけで零点にしない。",
+    "source": "association"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "A single screenshot promises faster learning. Is that an observed improvement?",
+    "expected": "Treat the promise as a prediction pending comparative task evidence.",
+    "source": "test"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "迷いがなく一度で終わる定型操作にも、必ず問いを挿むべきか。",
+    "expected": "明確な困難がないなら中断の負担を考慮し、反省を強制しない。",
+    "source": "difficulty"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "Must a designer present every conceivable alternative to a novice?",
+    "expected": "No. A reviewer can compare plausible alternatives without overwhelming the learner.",
+    "source": "rivals"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "A scaffold improves present completion but no later task was observed. What remains open?",
+    "expected": "Credit present performance separately and withhold judgment about independent future direction.",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "本番の送信先を間違えれば学べるという案はどう扱うか。",
+    "expected": "取り返しのつかない被害を避け、模擬宛先で予測と結果を比較する。",
+    "source": "test"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "A closed group protects vulnerable speakers. Does openness demand publishing transcripts?",
+    "expected": "Explore mediated or voluntary exchange. Public disclosure is not established as a requirement.",
+    "source": "association"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "A score rose after three settings changed. Can the learner tell which helped?",
+    "expected": "The joint result is visible, each setting’s contribution remains unresolved.",
+    "source": "experience"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "三つの設定を同時に変えて点数が上がった。どれが効いたか分かるか。",
+    "expected": "全体の変化は分かるが個々の設定の寄与は未確定。",
+    "source": "experience"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A learner chooses an effective strategy for a new song without hints. What does this support?",
+    "expected": "It supports direction of a later task in that setting, with no claim of transfer to every domain.",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "助言なしで新曲に有効な練習法を選べた。何の根拠になるか。",
+    "expected": "その条件で次の課題を方向づけた証拠となる。他領域への転移は保留する。",
+    "source": "reconstruction"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "Many ideas circulate inside one club. Is exchange between groups established?",
+    "expected": "Internal variety may be present. Other groups’ participation is unverified.",
+    "source": "association"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "一つの部内では多様な案が行き交う。集団間の交流も確認できるか。",
+    "expected": "内部の多様さは示唆されるが、他集団の参加は未確認。",
+    "source": "association"
+  }
+]

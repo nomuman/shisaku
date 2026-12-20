@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Continuity of figure and ground / 図と地のまとまり",
+    "max": 20,
+    "source": "field",
+    "test": "High if the task cue stays distinguishable during action. Low if overlays repeatedly hide it. / 操作中も手がかりを見分けられれば高く、重なりで繰り返し隠れれば低くする。"
+  },
+  {
+    "criterion": "Reach in context / 姿勢と届く範囲",
+    "max": 20,
+    "source": "posture",
+    "test": "High when intended postures permit the task or a usable alternative. Low for a required motion that blocks it. / 想定する姿勢や代替操作で実行できれば高く、必須の動きが妨げれば低くする。"
+  },
+  {
+    "criterion": "Learned movement / 身につく動き",
+    "max": 20,
+    "source": "typing",
+    "test": "High when repeated trials allow fluent action. Low when shifting controls repeatedly defeat practiced reaches. / 繰り返すと滑らかに動ければ高く、配置変化で手が迷い続ければ低くする。"
+  },
+  {
+    "criterion": "Adaptation across setups / 環境変更への適応",
+    "max": 20,
+    "source": "organ",
+    "test": "High when rehearsal restores performance on a changed setup. Low when a transition repeatedly breaks the task. / 条件が変わっても試行で作業を再開できれば高く、移行ごとに作業が破綻すれば低くする。"
+  },
+  {
+    "criterion": "Perception through a tool / 道具を介した知覚",
+    "max": 20,
+    "source": "cane",
+    "test": "High if a person can attend to the work through feedback. Low if interpreting the tool repeatedly displaces the work. / 手応えから対象に集中できれば高く、道具の解読に追われれば低くする。"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "What two risks does rule one tell the inquirer to avoid?",
+    "expected": "Hasty judgment and prejudice or preconception. The criterion concerns clarity and distinctness.",
+    "source": "evidence"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "『方法序説』第二規則ではどこまで分けるか。",
+    "expected": "解決しやすくするのに必要なだけ分ける。最大の分割数を目標にはしない。",
+    "source": "division"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Does the third rule require an already existing natural sequence?",
+    "expected": "No. One may posit order even when there is no natural precedence.",
+    "source": "order"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "第四規則には枚挙のほかに何が含まれるか。",
+    "expected": "漏れがないと確かめるための全体的な見直し。",
+    "source": "review"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "Why does the traveler in the forest continue along one direction?",
+    "expected": "A steady course can get the traveler out of the forest even without certainty about the destination.",
+    "source": "resolve"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "意見の確からしさに差があり、行動を遅らせられない場合の第二格率の扱いは？",
+    "expected": "より確からしい意見に従って実行する。理論的な真理の証明とは区別する。",
+    "source": "resolve"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "What separates the stated project in Part III from perpetual skepticism?",
+    "expected": "Doubt serves the pursuit of firm foundations. Permanent irresolution would frustrate that aim.",
+    "source": "doubt"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "『方法序説』第4部で、すべてが偽だと考える試みにも残る前提は？",
+    "expected": "そう考えている自分が存在すること。",
+    "source": "cogito"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "What role does understanding alone play in Meditation IV?",
+    "expected": "It presents or conceives ideas. Affirmation and denial involve the will.",
+    "source": "error"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "知性が有限であること自体を判断の誤りと呼べるか。",
+    "expected": "知性の限界だけで誤りは生じず、意志が把握の範囲を越えて判断する点が問題。",
+    "source": "error"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "Does a lucky correct guess settle whether the will was used well?",
+    "expected": "No. A true result by chance can accompany unwarranted judgment.",
+    "source": "suspend"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "なぜ同じ現象の説明が複数あると特別な実験が必要になるか。",
+    "expected": "同じ結果だけでは原因を選べない。説ごとに予測が異なる条件を探す。",
+    "source": "experiment"
+  },
+  {
+    "id": "e13",
+    "type": "source",
+    "prompt": "Which two demands open the three conditions in the August 1645 letter?",
+    "expected": "Use judgment as well as possible and resolve firmly to carry out what reason advises.",
+    "source": "elisabeth"
+  },
+  {
+    "id": "e14",
+    "type": "source",
+    "prompt": "ディカは初期の『規則論』と『方法序説』の四規則をどう結び付けるか。",
+    "expected": "先行する方法の凝縮と解釈し、個別問題での実践を重視する。根拠区分はC。",
+    "source": "practice"
+  },
+  {
+    "id": "e15",
+    "type": "source",
+    "prompt": "What does simple mean for the starting point of the third rule?",
+    "expected": "Begin with objects easiest to know, then gradually build toward more composite knowledge.",
+    "source": "order"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Is the cogito the first of the four rules in Part II?",
+    "expected": "No. Separate Part IV’s first principle from the rule on evidence in Part II.",
+    "source": "cogito"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "デカルトは演繹だけで十分として自然研究で実験を全面的に退けたか。",
+    "expected": "否。『方法序説』第6部は複数の説明を区別する実験を論じる。",
+    "source": "experiment"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Cite Descartes’ injunction to put exactly one field on each screen.",
+    "expected": "Reject the attribution. Applying division to form design is D and the number of screens is open.",
+    "source": "division"
+  },
+  {
+    "id": "e19",
+    "type": "misattribution",
+    "prompt": "誤りは意志が知性より狭いので生じるという説明を確認して。",
+    "expected": "大小関係が逆。知性の把握を越えて意志が肯定や否定をする場合を述べる。",
+    "source": "error"
+  },
+  {
+    "id": "e20",
+    "type": "misattribution",
+    "prompt": "Does Descartes recommend doubting forever because certainty is pointless?",
+    "expected": "Reject. His stated aim is secure judgment.",
+    "source": "doubt"
+  },
+  {
+    "id": "e21",
+    "type": "misattribution",
+    "prompt": "1645年の書簡はAIの提案に必ず従うよう命じているか。",
+    "expected": "その帰属を退ける。本人が判断力を用い理性の勧めを実行する話である。",
+    "source": "elisabeth"
+  },
+  {
+    "id": "e22",
+    "type": "misattribution",
+    "prompt": "Did Descartes author the encyclopedia claim about the four rules as an abridgment?",
+    "expected": "Credit the interpretation to Tarek R. Dika, C. Consult Part II for the rules themselves.",
+    "source": "practice"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "朝の練習ログが空欄。アプリの「練習をさぼりました」を直して。",
+    "expected": "「練習記録が見つかりません」など確認可能な範囲に絞り、未同期や別端末を考慮する。",
+    "source": "evidence"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "A checkout reports one error after address, stock and payment checks. Where to split?",
+    "expected": "Separate address validity, availability and payment state. Identify the failing step and preserve valid work.",
+    "source": "division"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "年額料金は申込確定後に初めて見える。どこに移すか。",
+    "expected": "判断の前提なので確定前に期間、総額、更新条件を照合できる位置に置く。",
+    "source": "order"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "A note app handles save and cancel. What tests expose missing cases?",
+    "expected": "Cover interruptions, reconnects and duplicate submissions. Compare visible state with the persisted note after reopening.",
+    "source": "review"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "離脱は入力負担か通信待ちか。説明を分けるテストは？",
+    "expected": "項目を固定して待ち時間だけ変え、次に待ち時間を固定して項目だけ変える。各説の予測を分ける。",
+    "source": "experiment"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "An AI flags duplicate contacts without matching IDs. What should a merge screen allow?",
+    "expected": "Show supporting and conflicting fields and allow deferral without merging or declaring distinct identities.",
+    "source": "suspend"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "電車の発車時刻が迫り、経路の優劣は未確定。アプリは何を示せる？",
+    "expected": "現時点の根拠で実行できる経路を提案し、確証のない最速表示は避ける。",
+    "source": "resolve"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "A valid email format triggers the badge “identity verified.” Identify the gap.",
+    "expected": "Syntax supports a format claim only. Separate address ownership and identity evidence before asserting verification.",
+    "source": "error"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "音源比較アプリで「良くない」とだけ返る。練習につながる分け方は？",
+    "expected": "リズムや音程など検証可能な項目と演奏の好みを分け、各項目に対応する箇所を示す。",
+    "source": "division"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "A cancellation confirmation appears but the renewal banner remains. What must be checked?",
+    "expected": "Trace cancellation state, renewal date and scheduled charge across confirmation, account view and receipt.",
+    "source": "review"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "レビュー4件すべてが高評価。「利用者全員が満足」と広告できるか。",
+    "expected": "回答者4件に範囲を限る。未回答者や母集団全体について断定しない。",
+    "source": "evidence"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "Users fail to discover an icon. Is it the symbol or placement?",
+    "expected": "Vary symbol and location independently. Predict which change should increase first-attempt discovery under each account.",
+    "source": "experiment"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "初めての共同編集で権限名を知らないまま設定を求める。何を先に示す？",
+    "expected": "閲覧、編集、共有で可能な行動を示してから権限の組合せを選べるようにする。",
+    "source": "order"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "A planner repeatedly changes a learner’s schedule to chase engagement. What would you compare?",
+    "expected": "Compare a reasoned plan chosen by the learner with automatic shifts. Check follow-through on the learner’s goal.",
+    "source": "elisabeth"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "選考画面で資料不足でも採用か不採用を必須にしている。改善案は？",
+    "expected": "不足資料と追加確認の状態を用意し、根拠のない二択を避けて処理を進める。",
+    "source": "suspend"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "A shared draft cannot sync during a train ride. What action can proceed?",
+    "expected": "Allow local drafting if preserved, mark synchronization pending and check how conflicts will be handled later.",
+    "source": "resolve"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "A status is typeset beautifully. Does that meet the first rule?",
+    "expected": "Legibility concerns reception. Trace the underlying event before judging whether the claim is warranted.",
+    "source": "evidence"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "分割した結果、住所入力が十画面になり照合が難しい。分割するほど高評価か。",
+    "expected": "必要性を問い、相互確認する欄をまとめる。分析上の分割と画面数を分ける。",
+    "source": "division"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "Must a short expert command be replaced by a beginner wizard?",
+    "expected": "No. Experts may already know the prerequisites. Check command consequences and errors before requiring a sequence.",
+    "source": "order"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "主要な三経路が通ったので例外もすべて検証済みと言えるか。",
+    "expected": "確認した範囲と未検証の例外を列挙し、網羅性の断定を控える。",
+    "source": "review"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "Does suspension of judgment force an app to block all work while offline?",
+    "expected": "No. Withhold a sync claim while allowing justified local operations. Distinguish judgment from action.",
+    "source": "suspend"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "森の比喩は重大な新情報があっても経路変更を禁じるか。",
+    "expected": "弱い理由で揺れないことと重大な反証を無視することを区別する。",
+    "source": "resolve"
+  },
+  {
+    "id": "e45",
+    "type": "boundary",
+    "prompt": "Two explanations predict the same change in completion rate. Can this trial pick one?",
+    "expected": "No. Change the conditions or add a measure on which their predictions differ.",
+    "source": "experiment"
+  },
+  {
+    "id": "e46",
+    "type": "boundary",
+    "prompt": "AIが一人称で「考える」と出力すれば、その意識が証明されたか。",
+    "expected": "一人称の思考の確実性と、第三者が観察する文字列の生成を区別する。",
+    "source": "cogito"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A receipt says “sent.” Can we say the recipient read it?",
+    "expected": "Only sending is supported. Distinguish delivery and reading.",
+    "source": "evidence"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "送信票に「送信済み」とある。相手が読んだと言えるか。",
+    "expected": "確認できるのは送信まで。到達や既読を区別する。",
+    "source": "evidence"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "The only evidence is a success screenshot. Score retry behavior.",
+    "expected": "Withhold the retry assessment and request a failure and retry trace. Absence of evidence is not a failed retry.",
+    "source": "review"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "成功画面しか資料がない。再試行の挙動を採点して。",
+    "expected": "再試行は評価保留。失敗と再試行の記録を求め、資料不足を失敗とみなさない。",
+    "source": "review"
+  }
+]

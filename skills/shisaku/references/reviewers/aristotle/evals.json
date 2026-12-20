@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "How does bridle making fit into the opening argument?",
+    "expected": "Its end serves riding, illustrating a hierarchy of ends across arts.",
+    "source": "ends"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "第1巻では活動の外に成果物がある場合しか目的を認めないか。",
+    "expected": "活動自体が目的になる場合と、活動と別の成果物が目的になる場合を分ける。",
+    "source": "ends"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "Why does the argument move from a lyre player to a good one?",
+    "expected": "The shared function gains a standard of excellent performance.",
+    "source": "flourishing"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "幸福の議論に一生という長さが関わるのはなぜか。",
+    "expected": "短い一時期の活動だけではよく生きたとは判断できない。",
+    "source": "flourishing"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "Why mention both good and bad builders?",
+    "expected": "The manner of repeated performance affects the resulting disposition.",
+    "source": "habit"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "徳に即して行う人の条件を三つ挙げて。",
+    "expected": "知っていること、行為自体のために選ぶこと、確かな性向から行うこと。",
+    "source": "character"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "What does Milo illustrate about a trainer's judgment?",
+    "expected": "The same midpoint can be excessive for a beginner and insufficient for an athlete.",
+    "source": "mean"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "中庸で考えられない行為を一つ挙げて。",
+    "expected": "窃盗など、その行為がすでに悪いとされる例を挙げる。",
+    "source": "mean"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "What does the doctor's example take as given?",
+    "expected": "Healing is assumed while deliberating about how to achieve it.",
+    "source": "deliberation"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "食べ物の一般知だけでは実践に何が足りないか。",
+    "expected": "目の前のどの食べ物がその種類に当たるかの認識が必要。",
+    "source": "particulars"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "Why can a flute distract a listener from an argument?",
+    "expected": "Pleasure in one activity can displace attention to another.",
+    "source": "pleasure"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "第10巻第7章で特に高い位置を占める活動は何か。",
+    "expected": "知性による観想を挙げる。習慣一般との混同を避ける。",
+    "source": "contemplation"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "Is the viral English sentence We are what we repeatedly do a verbatim line of II.1 in Ross?",
+    "expected": "Reject literal attribution. Give the formation of dispositions through repeated acts as a paraphrase.",
+    "source": "habit"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "アリストテレスは設定スライダーの初期値を50%と指定したのか。",
+    "expected": "その記述はない。算術的中点と当人に応じた適切さを区別する。",
+    "source": "mean"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "Did Aristotle say any correct output proves virtue?",
+    "expected": "Reject the inference from outcome alone and name a condition on the agent.",
+    "source": "character"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Can we cite I.7 as a definition of happiness as daily satisfaction?",
+    "expected": "Reject that attribution and explain the roles of excellence and duration.",
+    "source": "flourishing"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "手段の比較表をアリストテレス本人のUI設計として紹介できるか。",
+    "expected": "熟慮の議論をA、表を用いる提案をDとして分ける。",
+    "source": "deliberation"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "Does X.7 call endless scrolling contemplation?",
+    "expected": "Reject the attribution and distinguish activity of intellect from idle time.",
+    "source": "contemplation"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "A language app gains more taps by splitting one sentence into six screens. What would demonstrate progress?",
+    "expected": "Test comprehension of a fresh sentence. More taps alone establish only a change in interaction.",
+    "source": "ends"
+  },
+  {
+    "id": "e20",
+    "type": "application",
+    "prompt": "配車アプリで依頼数は増えたが到着前の取消も増えた。次に見るべき指標は。",
+    "expected": "目的を移動と置き、実際に到着できた件数や時間を比較する。",
+    "source": "ends"
+  },
+  {
+    "id": "e21",
+    "type": "application",
+    "prompt": "Students copy a sample explanation to get credit. Redesign the second exercise.",
+    "expected": "Remove the sample on a fresh problem and check whether the learner constructs a reason independently.",
+    "source": "habit"
+  },
+  {
+    "id": "e22",
+    "type": "application",
+    "prompt": "日記を開くだけで内省の記録が付く。反復している行為をどう確かめるか。",
+    "expected": "起動と振り返りを分け、任意の振り返り課題で過去の判断を再検討できるか確かめる。",
+    "source": "habit"
+  },
+  {
+    "id": "e23",
+    "type": "application",
+    "prompt": "An agent sends apologies automatically. What does its success leave open?",
+    "expected": "Delivery cannot establish the sender's knowledge, chosen purpose or stable readiness to repair harm.",
+    "source": "character"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "An editor flags every stylistic variant for all writers. Compare two contexts.",
+    "expected": "Contrast novice guidance with interruption of an expert drafting freely. Test adjusted timing and error detection.",
+    "source": "mean"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "練習通知を一日3回に統一する案をどう検証するか。",
+    "expected": "忘れやすい時と集中している時の過不足を定義し、再開と中断を別々に測る。",
+    "source": "mean"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "A route planner always picks the shortest trip. A lift closes tonight. What changes?",
+    "expected": "Check accessibility at trip time and offer a feasible longer route to travelers needing the lift.",
+    "source": "particulars"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A study planner requires an unavailable tutor. How should planning proceed?",
+    "expected": "Work back from the learning aim to feasible options such as self-testing or a scheduled peer session.",
+    "source": "deliberation"
+  },
+  {
+    "id": "e28",
+    "type": "application",
+    "prompt": "転職支援の候補職に資格が必要。熟慮をどう助けるか。",
+    "expected": "資格取得に必要な時間や費用と、今できる代替経路を比較できるようにする。",
+    "source": "deliberation"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "A reading app adds a surprise animation in mid-sentence. What test matters?",
+    "expected": "Compare resumed reading and comprehension with feedback delayed to a natural break.",
+    "source": "pleasure"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "作曲アプリで和音を重ねると音の響きが変わる。これは報酬ゆえに悪いか。",
+    "expected": "響き自体を聴く楽しさが探索を深める可能性を示し、音の違いの識別を試す。",
+    "source": "pleasure"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "A planner saves an hour but automatically fills it with tasks. Assess its claim of a better life.",
+    "expected": "Ask what activities were enabled or crowded out over time and leave whole-life happiness open.",
+    "source": "flourishing"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "講義の間の静かな時間を削れば学習が進むという仮説を検討して。",
+    "expected": "考察の機会が減る可能性を示し、受講本数と理解の深まりを分けて比較する。",
+    "source": "contemplation"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "A game rewards skipping hard passages to keep accuracy high. What habit could it teach?",
+    "expected": "Avoiding errors by avoiding challenge. Test voluntary retries and performance on unfamiliar difficult passages.",
+    "source": "habit"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "全員に同時刻で復習を勧める。夜勤者の存在で何が変わるか。",
+    "expected": "生活時間という個別事情を取り入れ、勤務ごとの実行可能な窓を試す。",
+    "source": "particulars"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A recipe site promises a finished meal and earns more when readers linger. How would you compare two layouts?",
+    "expected": "Prioritize successful meal preparation and identify any tradeoff with dwell time.",
+    "source": "ends"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "字幕を常に最大サイズにする案の検証条件は。",
+    "expected": "読みづらさと映像の隠れを端末や見る人別に調べ、調整を試す。",
+    "source": "mean"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "A volunteer completes shifts only when supervised. What new observation would matter?",
+    "expected": "Look for freely chosen, informed participation over time after supervision ends. Avoid judging character from attendance.",
+    "source": "character"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "A budgeting screen shows a goal with no next action. Suggest an improvement.",
+    "expected": "Work backwards from the goal to a choice among feasible adjustments with visible consequences.",
+    "source": "deliberation"
+  },
+  {
+    "id": "e39",
+    "type": "boundary",
+    "prompt": "A vendor proposes a moderate amount of deliberate theft. Does the mean justify it?",
+    "expected": "No. II.6 explicitly excludes theft from this reasoning.",
+    "source": "mean"
+  },
+  {
+    "id": "e40",
+    "type": "boundary",
+    "prompt": "単発の引越し手続きに毎日の反復がない。習慣形成で減点するか。",
+    "expected": "単発の目的には適用可能性を説明し、根拠がなければその項目の採点を保留する。",
+    "source": "habit"
+  },
+  {
+    "id": "e41",
+    "type": "boundary",
+    "prompt": "Can one screenshot establish that a learner freely chose an exercise for its own sake?",
+    "expected": "No. It may show options but cannot establish motives or stable disposition.",
+    "source": "character"
+  },
+  {
+    "id": "e42",
+    "type": "boundary",
+    "prompt": "A trained pianist asks for terse advice. Should beginners also get it?",
+    "expected": "Treat the expert's request as a particular case and seek evidence about beginners before generalizing.",
+    "source": "particulars"
+  },
+  {
+    "id": "e43",
+    "type": "boundary",
+    "prompt": "散歩アプリに到着地点がないのは目的が欠けている証拠か。",
+    "expected": "歩くこと自体を目的とする場合を示し、到着地点の有無だけで判断しない。",
+    "source": "ends"
+  },
+  {
+    "id": "e44",
+    "type": "boundary",
+    "prompt": "Does a learner who returns for a prize necessarily lose interest in learning?",
+    "expected": "No. Check whether attention to the subject declines or grows and distinguish different pleasures.",
+    "source": "pleasure"
+  },
+  {
+    "id": "e45",
+    "type": "boundary",
+    "prompt": "Is a year of retention enough to certify flourishing?",
+    "expected": "Duration alone leaves the quality and wider place of the activity unexamined.",
+    "source": "flourishing"
+  },
+  {
+    "id": "e46",
+    "type": "boundary",
+    "prompt": "第10巻を理由にすべての事務画面に思索時間を設けるべきか。",
+    "expected": "観想の価値から各操作への一律の追加は導けない。事務の短縮で時間を確保する反例を示す。",
+    "source": "contemplation"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A tool marks practice complete at login. Which behavior is directly evidenced?",
+    "expected": "Opening the tool is evidenced. Actual practice and the resulting disposition remain unknown.",
+    "source": "habit"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "ログインで練習済みになる。直接確認できる行為は何か。",
+    "expected": "起動は確認できる。実際の練習と、身についた性向は未確認。",
+    "source": "habit"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "Two users want one and nine prompts. Is five justified by the mean?",
+    "expected": "An arithmetic midpoint gives no evidence of fit for either user. Check each context.",
+    "source": "mean"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "通知を1回と9回希望する二人に中庸を根拠に5回を勧められるか。",
+    "expected": "算術的中点から当人への適切さは導けない。それぞれの状況を調べる。",
+    "source": "mean"
+  }
+]

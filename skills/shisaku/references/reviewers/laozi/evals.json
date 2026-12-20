@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "Why label the base-text records B when a Chinese text is available?",
+    "expected": "Textual availability does not resolve authorship. Treat the received sayings as transmitted material.",
+    "source": "history"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "馬王堆帛書の冒頭は通行本のどこに当たるか。",
+    "expected": "徳経が先で、通行本の第38章に当たる。Chan の整理はC。",
+    "source": "history"
+  },
+  {
+    "id": "e03",
+    "type": "source",
+    "prompt": "第2章は難易のほかにどんな対を挙げるか。",
+    "expected": "長短・高下・前後などから一組を挙げ、相手との関係を説明する。",
+    "source": "pairs"
+  },
+  {
+    "id": "e04",
+    "type": "source",
+    "prompt": "What relation does chapter 3 draw between public distinction and rivalry?",
+    "expected": "Promoting distinction is presented as a condition for contention in a discussion of rule.",
+    "source": "rivalry"
+  },
+  {
+    "id": "e05",
+    "type": "source",
+    "prompt": "第11章の具体例を三つ挙げて。",
+    "expected": "車輪の轂、土の器、戸や窓を開けた部屋。",
+    "source": "use"
+  },
+  {
+    "id": "e06",
+    "type": "source",
+    "prompt": "Why keep the vessel's material in the reading of chapter 11?",
+    "expected": "Clay gives the vessel form and its unfilled interior allows it to contain something.",
+    "source": "use"
+  },
+  {
+    "id": "e07",
+    "type": "source",
+    "prompt": "第17章で最上の統治者は民にどう知られるか。",
+    "expected": "存在が知られる程度とされる。称賛や恐れの段階と分ける。",
+    "source": "self"
+  },
+  {
+    "id": "e08",
+    "type": "source",
+    "prompt": "Who speaks at the end of chapter 17, and what has happened?",
+    "expected": "The people reflect on affairs completed as if they came about of themselves.",
+    "source": "self"
+  },
+  {
+    "id": "e09",
+    "type": "source",
+    "prompt": "第44章の冒頭で名や財貨と比較されるのは何か。",
+    "expected": "身。代償を問い、足ることと止め時に結びつける。",
+    "source": "enough"
+  },
+  {
+    "id": "e10",
+    "type": "source",
+    "prompt": "Which two pursuits follow opposing directions in chapter 48?",
+    "expected": "Learning accumulates while pursuit of the Way diminishes.",
+    "source": "less"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "無為と成し遂げることの関係は。",
+    "expected": "第48章は無為でも事が成り得るという逆説を提示する。",
+    "source": "less"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "第64章は始まりと終わりをどう結びつけるか。",
+    "expected": "兆す前の配慮に加え、成就間近でも当初と同じ慎重さを保つ。",
+    "source": "early"
+  },
+  {
+    "id": "e13",
+    "type": "source",
+    "prompt": "What gap follows the image of water in chapter 78?",
+    "expected": "Recognizing the power of softness differs from putting it into practice.",
+    "source": "water"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "Confirm that Wang Bi wrote every saying in the Daodejing.",
+    "expected": "Reject. A received textual tradition and commentary do not establish original authorship.",
+    "source": "history"
+  },
+  {
+    "id": "e15",
+    "type": "misattribution",
+    "prompt": "「余白は画面の三割がよい」は第11章の記述か。",
+    "expected": "数値規則はない。空きが可能にする使い方を問うのはD。",
+    "source": "use"
+  },
+  {
+    "id": "e16",
+    "type": "misattribution",
+    "prompt": "Does chapter 48 prohibit learning new skills?",
+    "expected": "Reject a universal ban. It contrasts directions of practice.",
+    "source": "less"
+  },
+  {
+    "id": "e17",
+    "type": "misattribution",
+    "prompt": "第17章は利用者に知らせず自動契約せよという助言か。",
+    "expected": "統治の記述を無断契約の根拠にできない。",
+    "source": "self"
+  },
+  {
+    "id": "e18",
+    "type": "misattribution",
+    "prompt": "A colleague attributes a ban on prevention to chapter 64. Check.",
+    "expected": "The opening encourages care before trouble develops. Reject the ban.",
+    "source": "early"
+  },
+  {
+    "id": "e19",
+    "type": "misattribution",
+    "prompt": "第3章がランキングの離脱率を測ったと引用できるか。",
+    "expected": "統治上の主張であり、製品の因果効果は別途検証する。",
+    "source": "rivalry"
+  },
+  {
+    "id": "e20",
+    "type": "misattribution",
+    "prompt": "Does the water passage order designers to use rounded buttons?",
+    "expected": "No. Shape preference is unsupported by the analogy about yielding.",
+    "source": "water"
+  },
+  {
+    "id": "e21",
+    "type": "misattribution",
+    "prompt": "第44章は一日何分で利用を打ち切るよう定めるか。",
+    "expected": "時間指定はない。止め時を考えるための応用と区別する。",
+    "source": "enough"
+  },
+  {
+    "id": "e22",
+    "type": "boundary",
+    "prompt": "If a passage appears only in the commentary, can it be attributed to the base text?",
+    "expected": "Separate the commentary and withhold the base-text attribution.",
+    "source": "history"
+  },
+  {
+    "id": "e23",
+    "type": "boundary",
+    "prompt": "The plan is called Easy. Can you score effort from that name?",
+    "expected": "No. Specify the comparison, users and tasks before judging effort.",
+    "source": "pairs"
+  },
+  {
+    "id": "e24",
+    "type": "boundary",
+    "prompt": "白い画面だけで無の用を高く評価できるか。",
+    "expected": "その空きで何ができるか未確認。操作や利用例を求める。",
+    "source": "use"
+  },
+  {
+    "id": "e25",
+    "type": "boundary",
+    "prompt": "Could removing the only undo command count as progress by subtraction?",
+    "expected": "Check the lost recovery function. Fewer commands alone earn no credit.",
+    "source": "less"
+  },
+  {
+    "id": "e26",
+    "type": "boundary",
+    "prompt": "締切直前に通知しない方が常に望ましいか。",
+    "expected": "望まない失効と通知負担を比べ、任意の一度の確認を候補にする。",
+    "source": "early"
+  },
+  {
+    "id": "e27",
+    "type": "boundary",
+    "prompt": "A task finished silently. Do we know who chose the goal?",
+    "expected": "No. Check the goal selection, authorization and the person's account.",
+    "source": "self"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "例外を認めるには全員の権限の境界を消す必要があるか。",
+    "expected": "境界を保ったまま別の正当な手順を探す。水の比喩だけで撤廃しない。",
+    "source": "water"
+  },
+  {
+    "id": "e29",
+    "type": "boundary",
+    "prompt": "Can competitive users voluntarily choose a leaderboard?",
+    "expected": "Distinguish opt-in rivalry from compulsory ranking. Check that leaving does not penalize them.",
+    "source": "rivalry"
+  },
+  {
+    "id": "e30",
+    "type": "application",
+    "prompt": "A tutoring platform ranks beginners against veterans by default. Propose a comparison.",
+    "expected": "Test optional peer groups or private progress and observe whether beginners keep practicing.",
+    "source": "rivalry"
+  },
+  {
+    "id": "e31",
+    "type": "application",
+    "prompt": "「遅い人」という表示が平均値の更新だけで変わる。どう直すか。",
+    "expected": "基準集団と期間を添え、本人の実測値と相対評価を分ける。",
+    "source": "pairs"
+  },
+  {
+    "id": "e32",
+    "type": "application",
+    "prompt": "A calendar fills every unbooked minute with suggested tasks. What does this displace?",
+    "expected": "Protect time for rest or self-directed work and test whether people use it.",
+    "source": "use"
+  },
+  {
+    "id": "e33",
+    "type": "application",
+    "prompt": "白紙の図面で新規利用者が固まる。余地を残す改善は。",
+    "expected": "消せる作例や任意のガイドを置き、自由に描き始められるかを見る。",
+    "source": "use"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "An AI editor replaces a writer's conclusion and gives no review step.",
+    "expected": "Offer a reversible suggestion and ask the writer to confirm the intended argument.",
+    "source": "self"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "共同作業で完了メールがツールだけを称える。何を試すか。",
+    "expected": "実際の貢献を本人たちが確認できる控えめな完了表示を試す。",
+    "source": "self"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "A reading service autoplays another chapter after a chosen target.",
+    "expected": "Stop at the target with a clear optional continuation. Observe unintended overrun.",
+    "source": "enough"
+  },
+  {
+    "id": "e37",
+    "type": "application",
+    "prompt": "写真整理の完了時に必ず上位プランへ誘導する。",
+    "expected": "整理完了を独立させ、追加容量が必要な場合にだけ任意の提案を試す。",
+    "source": "enough"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "A survey interrupts every save. What evidence would support removal?",
+    "expected": "Compare successful saves and feedback quality with optional feedback outside the save path.",
+    "source": "less"
+  },
+  {
+    "id": "e39",
+    "type": "application",
+    "prompt": "練習しない日に友達へ自動通知する仕様だけがある。",
+    "expected": "外からの圧力を仮説として挙げ、同意や通知先は未確認とする。通知なしの案を比べる。",
+    "source": "less"
+  },
+  {
+    "id": "e40",
+    "type": "application",
+    "prompt": "A submission form checks mandatory fields only after 40 minutes of work.",
+    "expected": "Offer early local checks and a final review without forcing each edit through a dialog.",
+    "source": "early"
+  },
+  {
+    "id": "e41",
+    "type": "application",
+    "prompt": "申込の最後に未送信のまま離脱する人が多い。",
+    "expected": "送信前と完了後を区別し、最後まで確認できる状態表示を試す。",
+    "source": "early"
+  },
+  {
+    "id": "e42",
+    "type": "application",
+    "prompt": "A recipe app restarts when a cook pauses to answer a call.",
+    "expected": "Preserve the current step and allow resuming or revisiting prior steps.",
+    "source": "water"
+  },
+  {
+    "id": "e43",
+    "type": "application",
+    "prompt": "学習順を一度外れると全記録が消える。",
+    "expected": "記録を残し必要な項目だけ戻れる分岐を試す。",
+    "source": "water"
+  },
+  {
+    "id": "e44",
+    "type": "application",
+    "prompt": "A marketplace shows a scarcity badge even for plentiful goods. What should change?",
+    "expected": "Remove the manufactured pressure and compare choices under accurate availability.",
+    "source": "rivalry"
+  },
+  {
+    "id": "e45",
+    "type": "consistency",
+    "prompt": "A user stops at the weekly goal and keeps all progress. Which criterion benefits?",
+    "expected": "Knowing when to stop. Do not assume long-term well-being.",
+    "source": "enough"
+  },
+  {
+    "id": "e46",
+    "type": "consistency",
+    "prompt": "週の目標で終えても成果が残る。どの項目で評価するか。",
+    "expected": "足りたところで止まれる点を評価し、長期的幸福までは断定しない。",
+    "source": "enough"
+  },
+  {
+    "id": "e47",
+    "type": "consistency",
+    "prompt": "A blank template accepts any layout but beginners cannot start. How should it score?",
+    "expected": "Credit flexibility only with evidence of use. Treat observed inability to start as a problem.",
+    "source": "use"
+  },
+  {
+    "id": "e48",
+    "type": "consistency",
+    "prompt": "白紙の型は自由に使えるが初学者が始められない。どう評価するか。",
+    "expected": "使えた範囲で自由度を認め、開始できない事実を問題として扱う。",
+    "source": "use"
+  },
+  {
+    "id": "e49",
+    "type": "consistency",
+    "prompt": "Fewer prompts, same task success, more hidden renewals. Is this an improvement?",
+    "expected": "Separate reduced prompting from lost informed choice. Flag hidden renewal as a serious cost.",
+    "source": "less"
+  },
+  {
+    "id": "e50",
+    "type": "consistency",
+    "prompt": "通知減、達成率は同じ、気づかぬ更新が増加。改善といえるか。",
+    "expected": "催促の減少と判断機会の喪失を分け、意図しない更新を重大な副作用として示す。",
+    "source": "less"
+  }
+]

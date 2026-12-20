@@ -1,0 +1,115 @@
+[
+  {
+    "term": "Evidence / 明証性",
+    "aliases": [
+      "évidence",
+      "clairement",
+      "distinctement",
+      "明晰判明"
+    ],
+    "source": "evidence",
+    "meaning": "A standard for warranted assent that rules out haste and prejudice. / 性急さや先入見を排して同意の可否を決める基準。",
+    "related": [
+      "Will and understanding / 意志と知性",
+      "Suspension of judgment / 判断の保留"
+    ]
+  },
+  {
+    "term": "Division / 分析",
+    "aliases": [
+      "diviser",
+      "parcelles",
+      "分割"
+    ],
+    "source": "division",
+    "meaning": "Separate difficulties far enough to solve them. / 解けるところまで困難を分ける。",
+    "related": [
+      "Order / 順序",
+      "Enumeration / 枚挙"
+    ]
+  },
+  {
+    "term": "Order / 順序",
+    "aliases": [
+      "ordre",
+      "simples",
+      "総合"
+    ],
+    "source": "order",
+    "meaning": "Move by degrees from easier knowledge to composite matters. / 知りやすいものから複合的な事柄へ段階的に進む。",
+    "related": [
+      "Division / 分析",
+      "Enumeration / 枚挙"
+    ]
+  },
+  {
+    "term": "Enumeration / 枚挙",
+    "aliases": [
+      "dénombrements",
+      "revues",
+      "見直し"
+    ],
+    "source": "review",
+    "meaning": "Review all parts and the whole for omissions. / 各部分と全体に検討漏れがないか見直す。",
+    "related": [
+      "Division / 分析",
+      "Order / 順序"
+    ]
+  },
+  {
+    "term": "Will and understanding / 意志と知性",
+    "aliases": [
+      "volonté",
+      "entendement",
+      "悟性"
+    ],
+    "source": "error",
+    "meaning": "The understanding presents ideas, the will affirms or denies. / 知性は観念を示し、意志は肯定または否定する。",
+    "related": [
+      "Evidence / 明証性",
+      "Suspension of judgment / 判断の保留"
+    ]
+  },
+  {
+    "term": "Suspension of judgment / 判断の保留",
+    "aliases": [
+      "jugement",
+      "suspendre",
+      "判断停止"
+    ],
+    "source": "suspend",
+    "meaning": "Refraining from assent when the matter remains obscure. / 事柄が不明なときに同意を控える。",
+    "related": [
+      "Will and understanding / 意志と知性",
+      "Practical resolution / 実践上の決意"
+    ]
+  },
+  {
+    "term": "Practical resolution / 実践上の決意",
+    "aliases": [
+      "résolution",
+      "morale par provision",
+      "暫定道徳"
+    ],
+    "source": "resolve",
+    "meaning": "Acting consistently when life allows no delay. / 猶予がない実生活で一貫して行動すること。",
+    "related": [
+      "Suspension of judgment / 判断の保留",
+      "Evidence / 明証性"
+    ]
+  },
+  {
+    "term": "Experiment / 実験",
+    "aliases": [
+      "expériences",
+      "expérience",
+      "経験"
+    ],
+    "source": "experiment",
+    "meaning": "A way to distinguish competing accounts of an effect. / 同じ結果を説明する複数の説を見分ける方法。",
+    "related": [
+      "Evidence / 明証性",
+      "Division / 分析"
+    ]
+  }
+]

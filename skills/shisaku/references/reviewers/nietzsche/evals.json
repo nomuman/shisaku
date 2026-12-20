@@ -1,0 +1,352 @@
+[
+  {
+    "id": "e01",
+    "type": "source",
+    "prompt": "What further question does the preface ask after tracing moral judgments?",
+    "expected": "Question the worth of the standards themselves and their changing conditions.",
+    "source": "values"
+  },
+  {
+    "id": "e02",
+    "type": "source",
+    "prompt": "序 §6 が批判の入口にする個別の価値は何か。",
+    "expected": "同情と同情の道徳の価値から、道徳的価値一般へ問いを広げる。",
+    "source": "values"
+  },
+  {
+    "id": "e03",
+    "type": "misattribution",
+    "prompt": "Did the preface establish daily active users as the best measure of flourishing?",
+    "expected": "Reject the attribution and ask whose capacities daily use might improve or displace.",
+    "source": "values"
+  },
+  {
+    "id": "e04",
+    "type": "application",
+    "prompt": "A writing tool grades effort by word count. What work does it miss?",
+    "expected": "A careful edit may shorten the draft. Compare revision quality with output volume.",
+    "source": "values"
+  },
+  {
+    "id": "e05",
+    "type": "application",
+    "prompt": "「皆勤」しか表彰しない音楽教室で試す反例は？",
+    "expected": "短いログインだけの皆勤と、休みを挟んで難所を弾けた例を比べる。",
+    "source": "values"
+  },
+  {
+    "id": "e06",
+    "type": "application",
+    "prompt": "A volunteer badge requires instant replies. Propose a competing standard.",
+    "expected": "Compare response speed with follow-through on commitments, including volunteers with limited availability.",
+    "source": "values"
+  },
+  {
+    "id": "e07",
+    "type": "application",
+    "prompt": "A subscription calls its highest spending tier a better citizen. What is at stake?",
+    "expected": "It equates purchasing power with civic merit. Check whether unpaid contributions are visible.",
+    "source": "values"
+  },
+  {
+    "id": "e08",
+    "type": "boundary",
+    "prompt": "Does a longer course completion time prove the new syllabus is harmful?",
+    "expected": "No. Compare learning and burden under both schedules before valuing speed.",
+    "source": "values"
+  },
+  {
+    "id": "e09",
+    "type": "consistency",
+    "prompt": "Can more recorded steps alone establish that a walking challenge is better?",
+    "expected": "Keep the conclusion open until the intended benefit and costs are identified.",
+    "source": "values"
+  },
+  {
+    "id": "e10",
+    "type": "consistency",
+    "prompt": "記録歩数が増えただけでウォーキング企画の改善と言える？",
+    "expected": "狙う効果と代償を特定するまでは判断を保留する。",
+    "source": "values"
+  },
+  {
+    "id": "e11",
+    "type": "source",
+    "prompt": "In I §10 when does contrast arise in the affirmative mode?",
+    "expected": "It follows initial affirmation. The contrary mode initially needs an outside opponent.",
+    "source": "reversal"
+  },
+  {
+    "id": "e12",
+    "type": "source",
+    "prompt": "第一論文のルサンチマンは単なる不快感か。",
+    "expected": "直接の反応を阻まれた反感が想像上の復讐を通じて価値を作る点まで含める。",
+    "source": "reversal"
+  },
+  {
+    "id": "e13",
+    "type": "misattribution",
+    "prompt": "A reviewer disliked my post. Diagnose their ressentiment.",
+    "expected": "Decline inference from one dislike and inspect which actions the voting scheme rewards.",
+    "source": "reversal"
+  },
+  {
+    "id": "e14",
+    "type": "misattribution",
+    "prompt": "競争を含む機能は全部ニーチェに反する？",
+    "expected": "一律に断定できない。競争の前に肯定できる目標があるかを問う。",
+    "source": "reversal"
+  },
+  {
+    "id": "e15",
+    "type": "application",
+    "prompt": "A chat badge reads “At least I am not them.” What should replace it?",
+    "expected": "Try credit for a named contribution, then check whether that action persists without an outgroup.",
+    "source": "reversal"
+  },
+  {
+    "id": "e16",
+    "type": "application",
+    "prompt": "A sprint gives points only when a rival abandons a task. Test the design.",
+    "expected": "Remove opponent failure and look for any independent measure of progress.",
+    "source": "reversal"
+  },
+  {
+    "id": "e17",
+    "type": "application",
+    "prompt": "A language learner races a friend and tracks pronunciation. How can competition help?",
+    "expected": "Check if the race motivates practice while pronunciation progress remains meaningful alone.",
+    "source": "reversal"
+  },
+  {
+    "id": "e18",
+    "type": "boundary",
+    "prompt": "Is opposing a harmful moderation decision proof of reactive valuation?",
+    "expected": "No. Appealing can express an independently held norm such as consistent enforcement.",
+    "source": "reversal"
+  },
+  {
+    "id": "e19",
+    "type": "application",
+    "prompt": "他人の作品の欠点を見つけると高得点になる講座をどう変える？",
+    "expected": "理由を添えて修正案を示すことを評価し、相手の失敗を喜ぶだけで点にならないか確かめる。",
+    "source": "reversal"
+  },
+  {
+    "id": "e20",
+    "type": "boundary",
+    "prompt": "A solo user sees a hidden global rank in account settings. Is their project necessarily opponent-driven?",
+    "expected": "No. Examine how the user chooses aims and when rank affects action.",
+    "source": "reversal"
+  },
+  {
+    "id": "e21",
+    "type": "source",
+    "prompt": "Why describe forgetting as active in II §1?",
+    "expected": "It keeps some impressions from occupying consciousness, making room for present activity.",
+    "source": "promise"
+  },
+  {
+    "id": "e22",
+    "type": "source",
+    "prompt": "約束に必要な記憶は一度受けた印象が消えないことか。",
+    "expected": "介在する出来事があっても、かつて意志したことを意志し続ける働きである。",
+    "source": "promise"
+  },
+  {
+    "id": "e23",
+    "type": "misattribution",
+    "prompt": "Does Nietzsche instruct platforms to delete all old records automatically?",
+    "expected": "No. A capacity of forgetting supplies no retention policy.",
+    "source": "promise"
+  },
+  {
+    "id": "e24",
+    "type": "application",
+    "prompt": "A habit app replays last year's missed days before every new session. Suggest a test.",
+    "expected": "Move misses to optional history and compare return to a still-chosen goal.",
+    "source": "promise"
+  },
+  {
+    "id": "e25",
+    "type": "application",
+    "prompt": "A reset erases a learner's promised recital date. What should survive?",
+    "expected": "Keep the commitment and next rehearsal available while offering a separate reset for streaks.",
+    "source": "promise"
+  },
+  {
+    "id": "e26",
+    "type": "application",
+    "prompt": "休暇中に未完了通知が80件。再開画面には何を置く？",
+    "expected": "以前選んだ目標を確認して次の一回を選べるようにし、通知履歴はたたむ。",
+    "source": "promise"
+  },
+  {
+    "id": "e27",
+    "type": "application",
+    "prompt": "A shared chore app drops uncompleted tasks at midnight. Identify the cost.",
+    "expected": "An outstanding promise to a housemate can vanish. Separate a fresh day from discharge of an obligation.",
+    "source": "promise"
+  },
+  {
+    "id": "e28",
+    "type": "boundary",
+    "prompt": "A public archive must preserve corrections. Does active forgetting demand removal?",
+    "expected": "No. Distinguish attention on entry from continued access to the record.",
+    "source": "promise"
+  },
+  {
+    "id": "e29",
+    "type": "application",
+    "prompt": "An auto-renewal toggle is on by default. Does this establish a promise by the subscriber?",
+    "expected": "A default alone is weak evidence of a continuing intention. Check what the person deliberately undertook.",
+    "source": "promise"
+  },
+  {
+    "id": "e30",
+    "type": "boundary",
+    "prompt": "同じ失敗を復習したい演奏者にも履歴を隠すべきか。",
+    "expected": "自ら選ぶ振り返りは再挑戦に役立ちうる。強制表示と任意の復習を区別する。",
+    "source": "promise"
+  },
+  {
+    "id": "e31",
+    "type": "source",
+    "prompt": "Which institution illustrates the origin–purpose problem in II §12?",
+    "expected": "Punishment. Present uses such as deterrence cannot by themselves establish its origin.",
+    "source": "purpose"
+  },
+  {
+    "id": "e32",
+    "type": "source",
+    "prompt": "第二論文 §12 では発展が最短経路で一つの目的へ向かうのか。",
+    "expected": "異なる力による解釈の交代や抵抗を含むので、単一の目的への進歩と決めない。",
+    "source": "purpose"
+  },
+  {
+    "id": "e33",
+    "type": "misattribution",
+    "prompt": "The app profits from reminders, so monetization must have been their original purpose. Agree?",
+    "expected": "Reject the inference and request dated requirements or release evidence.",
+    "source": "purpose"
+  },
+  {
+    "id": "e34",
+    "type": "application",
+    "prompt": "A read receipt for coordination now drives attendance sanctions. What changed?",
+    "expected": "The same signal acquired disciplinary force. Compare original instructions and current penalties.",
+    "source": "purpose"
+  },
+  {
+    "id": "e35",
+    "type": "application",
+    "prompt": "A fan vote became an advertiser ranking. What evidence would date the shift?",
+    "expected": "Compare dated ranking rules, sponsorship changes and displays before and after.",
+    "source": "purpose"
+  },
+  {
+    "id": "e36",
+    "type": "application",
+    "prompt": "「お気に入り」がいつから推薦の材料になったか不明。どう書く？",
+    "expected": "現在の利用が確認できればそれのみ記載し、開始時期は更新履歴が出るまで保留する。",
+    "source": "purpose"
+  },
+  {
+    "id": "e37",
+    "type": "boundary",
+    "prompt": "The founder intended a wellness tool. Can their interview settle its present effects?",
+    "expected": "No. Check current incentives and actual use independently of stated origin.",
+    "source": "purpose"
+  },
+  {
+    "id": "e38",
+    "type": "application",
+    "prompt": "An old export button now sends a live feed. What should the review surface?",
+    "expected": "The shift from a snapshot to ongoing access, including how to identify and end the feed.",
+    "source": "purpose"
+  },
+  {
+    "id": "e39",
+    "type": "consistency",
+    "prompt": "Can a moderation log's present use in audits establish why it was created?",
+    "expected": "No. Ask for evidence from its introduction.",
+    "source": "purpose"
+  },
+  {
+    "id": "e40",
+    "type": "consistency",
+    "prompt": "管理履歴が今は監査に使われるなら、導入目的も監査だった？",
+    "expected": "断定できない。導入時の記録を求める。",
+    "source": "purpose"
+  },
+  {
+    "id": "e41",
+    "type": "source",
+    "prompt": "What is suspect about a knowing subject stripped of all affects in III §12?",
+    "expected": "The imagined view lacks the directions through which anything is seen or known.",
+    "source": "eyes"
+  },
+  {
+    "id": "e42",
+    "type": "source",
+    "prompt": "第三論文 §12 で複数の視点はどう理解に関わる？",
+    "expected": "同じ事柄を異なる情動のもとで見ることで、より豊かな把握が可能になる。",
+    "source": "eyes"
+  },
+  {
+    "id": "e43",
+    "type": "misattribution",
+    "prompt": "Does perspectival knowledge make every rating equally credible?",
+    "expected": "No. A wider examination of an object does not establish equal reliability of every report.",
+    "source": "eyes"
+  },
+  {
+    "id": "e44",
+    "type": "application",
+    "prompt": "A host calls no-show alerts accountability. A guest calls them exposure. What would distinguish the effects?",
+    "expected": "Study the same missed event, who received the alert and subsequent coordination or withdrawal.",
+    "source": "eyes"
+  },
+  {
+    "id": "e45",
+    "type": "application",
+    "prompt": "A marketplace surveys only successful sellers. Name a missing perspective and its signal.",
+    "expected": "Sellers excluded by ranking can reveal lost visibility through impression histories.",
+    "source": "eyes"
+  },
+  {
+    "id": "e46",
+    "type": "application",
+    "prompt": "授業の発言回数を先生だけが評価する。何を足す？",
+    "expected": "話す機会を得にくかった生徒の記録と同じ授業の発言順を照らし合わせる。",
+    "source": "eyes"
+  },
+  {
+    "id": "e47",
+    "type": "boundary",
+    "prompt": "Is a thousand near-identical reviews evidence of many standpoints?",
+    "expected": "Volume alone cannot establish differences in what reviewers were positioned to observe.",
+    "source": "eyes"
+  },
+  {
+    "id": "e48",
+    "type": "application",
+    "prompt": "A disabled control prevents spam but also blocks an editor. How should evidence be compared?",
+    "expected": "Trace one blocked action from moderator and editor accounts, testing both spam avoided and work lost.",
+    "source": "eyes"
+  },
+  {
+    "id": "e49",
+    "type": "boundary",
+    "prompt": "Can the reviewer invent the feelings of absent former members?",
+    "expected": "Offer possible experiences as hypotheses and seek exit accounts before treating them as observed.",
+    "source": "eyes"
+  },
+  {
+    "id": "e50",
+    "type": "application",
+    "prompt": "A redesign increases posting but decreases replies. What perspectives test the tradeoff?",
+    "expected": "Compare authors seeking reach and readers seeking dialogue around the same posts.",
+    "source": "eyes"
+  }
+]

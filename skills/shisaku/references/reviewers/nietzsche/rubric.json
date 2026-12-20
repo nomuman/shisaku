@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "What the product rewards / 報いる価値",
+    "max": 20,
+    "source": "values",
+    "test": "High when rewards track a demonstrated capacity even under a counterexample. Low when empty repetitions outrank skill. / 実力が報われるか、空の反復が上に来るかを試す。"
+  },
+  {
+    "criterion": "An aim beyond opposition / 対立を超えて残る目的",
+    "max": 20,
+    "source": "reversal",
+    "test": "High if a meaningful aim survives hiding the rival. Low if victory requires humiliating someone. / 相手を隠しても目標が残るか、屈辱を与えることだけが成功か。"
+  },
+  {
+    "criterion": "Continuity after lapses / 中断後の継続",
+    "max": 20,
+    "source": "promise",
+    "test": "High when the chosen commitment survives while stale failures recede. Low when the old lapse blocks resumption. / 約束を保って再開できるか、過去の失敗が再開を妨げるか。"
+  },
+  {
+    "criterion": "Changes of purpose / 用途の変化",
+    "max": 20,
+    "source": "purpose",
+    "test": "High when repurposing is legible and people can adjust. Low when an old promise conceals a new sanction. / 用途変更を知り対応できるか、元の説明に新しい罰が隠れるか。"
+  },
+  {
+    "criterion": "Consequences across positions / 立場による影響の差",
+    "max": 20,
+    "source": "eyes",
+    "test": "High if different affected parties can expose and correct a blind spot. Low if only winners can report effects. / 異なる当事者の指摘で改善できるか、勝者しか語れないか。"
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "term": "Felt difficulty / 感じられた困難",
+    "aliases": [
+      "perplexity",
+      "felt difficulty"
+    ],
+    "source": "difficulty",
+    "meaning": "An interruption can become a definite inquiry. / つまずきが明確な問いに育つ。",
+    "related": [
+      "Suggestion / 示唆"
+    ]
+  },
+  {
+    "term": "Suggestion / 示唆",
+    "aliases": [
+      "suggestion",
+      "conjecture",
+      "hypothesis"
+    ],
+    "source": "rivals",
+    "meaning": "A possible account held open to challenge. / 検討の余地を残した説明の候補。",
+    "related": [
+      "Corroboration / 検証"
+    ]
+  },
+  {
+    "term": "Corroboration / 検証",
+    "aliases": [
+      "corroboration",
+      "verification"
+    ],
+    "source": "test",
+    "meaning": "Check the distinctive consequences of an idea. / その考えに特有の帰結を確かめる。",
+    "related": [
+      "Trying and undergoing / 試みと被ること"
+    ]
+  },
+  {
+    "term": "Trying and undergoing / 試みと被ること",
+    "aliases": [
+      "trying",
+      "undergoing"
+    ],
+    "source": "experience",
+    "meaning": "The outcome matters through its connection to action. / 帰結は自分の行為とつながって意味を持つ。",
+    "related": [
+      "Reconstruction / 経験の再構成"
+    ]
+  },
+  {
+    "term": "Reconstruction / 経験の再構成",
+    "aliases": [
+      "reconstruction",
+      "reorganization"
+    ],
+    "source": "reconstruction",
+    "meaning": "New connections inform future direction. / 気づいた関係が次の活動の指針となる。",
+    "related": [
+      "Felt difficulty / 感じられた困難"
+    ]
+  },
+  {
+    "term": "Association / 共同生活",
+    "aliases": [
+      "association",
+      "shared interests"
+    ],
+    "source": "association",
+    "meaning": "Shared concerns and exchange across groups shape learning. / 関心の共有と集団間の交流が学びを左右する。",
+    "related": [
+      "Reconstruction / 経験の再構成"
+    ]
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "pairs",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 2 / 二章, opening sequence of pairs / 篇頭の対句",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E4%BA%8C%E7%AB%A0",
+    "note": "Evaluative opposites arise together. The passage juxtaposes difficult and easy, long and short, among other pairs. / 美醜の区別に続き、難易や長短などが互いに関わって成立する様子を示す。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "rivalry",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 3 / 三章, opening three clauses / 冒頭三句",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E4%B8%89%E7%AB%A0",
+    "note": "This account of rule links public valuation of distinction or rarities with rivalry and theft. / 統治の議論で、人を高く掲げることや希少品の尊重を争いや盗みと関連づける。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "use",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 11 / 十一章, hub through final contrast / 轂から結びまで",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%8D%81%E4%B8%80%E7%AB%A0",
+    "note": "A hub, vessel and room illustrate how material structures and unoccupied spaces work together. / 轂・器・室によって、形あるものと空いた部分がともに働くことを示す。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "self",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 17 / 十七章, ranking of rulers and closing voice of the people / 統治者の序列と末尾の民の声",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%8D%81%E4%B8%83%E7%AB%A0",
+    "note": "The least obtrusive rule is placed first. On completion people describe what occurred as of themselves. / 存在だけが知られる統治者を最上とし、事が成ると民が自ずからそうなったと捉える。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "enough",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 44 / 四十四章, opening questions and closing couplet / 冒頭の問いと結び",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%9B%9B%E5%8D%81%E5%9B%9B%E7%AB%A0",
+    "note": "The costs of fame and accumulation frame a case for knowing sufficiency and when to stop. / 名声や蓄積の代償を問い、足ることと止まる時を知る意義を説く。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "less",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 48 / 四十八章, learning and pursuit of the Way / 学と道の対比から無為まで",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%9B%9B%E5%8D%81%E5%85%AB%E7%AB%A0",
+    "note": "Accumulating in study is set beside progressive diminishing in pursuing the Way. Nonaction is compatible with accomplishment. / 学における増加と道における減少を対置し、無為と成就が両立する形を示す。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "early",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 64 / 六十四章, first lines, small beginnings and closing counsel / 冒頭・微小な始まり・結び",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E5%85%AD%E5%8D%81%E5%9B%9B%E7%AB%A0",
+    "note": "Early care and attention through completion coexist with a warning against grasping and an injunction to aid spontaneous development. / 兆す前の配慮と終わりまでの慎重さを説き、執着を戒め、万物の自然を助ける。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "water",
+    "kind": "B",
+    "work": "老子 / Daodejing (traditional attribution, authorship uncertain)",
+    "locator": "Ch. 78 / 七十八章, water image and paradox / 水の比喩と逆説",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=14096719&title=%E9%81%93%E5%BE%B7%E7%B6%93_%28%E7%8E%8B%E5%BC%BC%E6%9C%AC%29#%E4%B8%83%E5%8D%81%E5%85%AB%E7%AB%A0",
+    "note": "Water exemplifies the power of yielding against the hard. The passage contrasts knowing this with practicing it. / 柔弱な水が堅強なものに働く逆説を示し、知ることと実行することを分ける。",
+    "edition": "王弼本正文 / received Wang Bi text, excluding commentary. Chinese Wikisource revision 14096719."
+  },
+  {
+    "id": "history",
+    "kind": "C",
+    "work": "Alan Chan, Laozi",
+    "locator": "§§2–3, Date and Authorship, Textual Traditions",
+    "url": "https://plato.stanford.edu/entries/laozi/",
+    "note": "Chan weighs competing dates, collection histories and differences in manuscript order. / 異なる年代説や編纂過程、写本の順序の違いを検討する。",
+    "edition": "Stanford Encyclopedia of Philosophy, 2025 revision"
+  }
+]

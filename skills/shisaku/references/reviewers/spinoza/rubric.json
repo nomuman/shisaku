@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Change in power to act / 活動能力の変化",
+    "max": 20,
+    "source": "transition",
+    "test": "High when a previously blocked task becomes possible after a setback. Low when the flow adds a demonstrated barrier to resuming. / つまずいた後に再開できれば高く、再開を妨げることが確認できれば低く評価。"
+  },
+  {
+    "criterion": "Understanding causes / 原因の理解",
+    "max": 20,
+    "source": "understanding",
+    "test": "High when people can explain and repair a recurring obstacle. Low when feedback blames them despite a known external cause. / 繰り返す障害の原因を理解して対処できれば高く、外因が判明しても個人を責めれば低く評価。"
+  },
+  {
+    "criterion": "Action after the cue / 合図を離れた後の能動性",
+    "max": 20,
+    "source": "agency",
+    "test": "High when people can adapt a method to a new task. Low when removing the reward demonstrably ends even desired practice. / 方法を別の課題に応用できれば高く、報酬を外すと望む練習まで止まる場合は低く評価。"
+  },
+  {
+    "criterion": "Response to competing affects / 相反する感情への対応",
+    "max": 20,
+    "source": "counterforce",
+    "test": "High when a valued alternative demonstrably helps someone move past discouragement. Low when repeated warnings intensify observed avoidance. / 魅力ある別の手段で落胆を乗り越えられれば高く、警告の反復で回避が増えれば低く評価。"
+  },
+  {
+    "criterion": "Range of activity / 活動の幅",
+    "max": 20,
+    "source": "range",
+    "test": "High when a skill transfers across conditions or modes. Low when one rewarded action demonstrably displaces other valued abilities. / 条件や手段が変わっても技能が生かせれば高く、報酬対象の行為が他の大切な技能を損なえば低く評価。"
+  }
+]

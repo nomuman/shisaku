@@ -1,0 +1,32 @@
+[
+  {
+    "criterion": "Usable definition / 判定できる定義",
+    "max": 20,
+    "source": "definition",
+    "test": "High if a stated rule resolves a fresh example and a near miss. Low if the only definition repeats the label. / 新しい例と紛らわしい反例を区別できれば高く、同語反復なら低い。"
+  },
+  {
+    "criterion": "Warrant for claims / 言明の根拠",
+    "max": 20,
+    "source": "limits",
+    "test": "High when missing inputs produce an explicit unknown. Low when silence is reported as a verified negative. / 情報欠落を不明と示せば高く、未確認を事実として否定すれば低い。"
+  },
+  {
+    "criterion": "Consistency of commitments / 前提の整合性",
+    "max": 20,
+    "source": "conflict",
+    "test": "High when two rules yield compatible outcomes in an overlap case. Low when the same action is required and prohibited there. / 規則の重なる場面で両立すれば高く、同一行為が必須かつ禁止なら低い。"
+  },
+  {
+    "criterion": "Explanatory direction / 説明の方向",
+    "max": 20,
+    "source": "explanation",
+    "test": "High when status conferred by a vote is distinguished from demonstrated competence. Low when votes alone certify skill. / 投票による地位と実証された技能を分ければ高く、票だけで技能を保証すれば低い。"
+  },
+  {
+    "criterion": "Response to challenge / 異論への応答",
+    "max": 20,
+    "source": "reasons",
+    "test": "High if a concrete objection can trigger reasoned correction. Low if repetition or rank alone ends the discussion. / 具体的な反論で理由のある訂正ができれば高く、反復や肩書だけで決着すれば低い。"
+  }
+]

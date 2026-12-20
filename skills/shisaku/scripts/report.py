@@ -1,0 +1,237 @@
+"""Build a self-contained, printable SHISAKU report from a scored review."""
+from __future__ import annotations
+
+from base64 import b64encode
+from hashlib import sha256
+from html import escape
+from math import cos, pi, sin
+from pathlib import Path
+from string import Template
+from urllib.parse import urlsplit
+
+
+def _text(value) -> str:
+    return escape(str(value), quote=True)
+
+
+def _number(value) -> str:
+    return "—" if value is None else _text(f"{value:.1f}".removesuffix(".0"))
+
+
+def _citation(source: dict) -> str:
+    """Untrusted links become plain text unless they are absolute web URLs."""
+    title = _text(source["work"])
+    url = source["url"] or ""
+    try:
+        parts = urlsplit(url)
+        if (parts.scheme in {"https", "http"} and parts.hostname
+                and parts.username is None and parts.port != 0 and "\\" not in url
+                and url.isprintable() and not any(c.isspace() for c in url)):
+            title = f'<a href="{_text(url)}" target="_blank" rel="noopener noreferrer">{title} ↗</a>'
+    except ValueError:
+        pass  # Malformed netloc or port.
+    locator = " · ".join(_text(source[k]) for k in ("edition", "locator") if source.get(k))
+    return f'<strong>{title}</strong><p class="muted">{locator}</p><p>{_text(source["note"])}</p>'
+
+
+def _radar(scores: list, weights: list) -> str:
+    # The accompanying numbered list gives the exact values in reading order.
+    def xy(i, ratio):
+        angle = i * 2 * pi / len(weights)
+        return (f"{130 + 99 * ratio * sin(angle):.2f}", f"{130 - 99 * ratio * cos(angle):.2f}")
+
+    def ring(ratio):
+        return " ".join(",".join(xy(i, ratio)) for i in range(len(weights)))
+
+    svg = ['<svg class="radar" viewBox="0 0 260 260" aria-hidden="true">']
+    for level in (1, .75, .5, .25):
+        svg.append(f'<polygon class="grid" points="{ring(level)}"/>')
+    for i in range(len(weights)):
+        x, y = xy(i, 1)
+        tx, ty = xy(i, 1.19)
+        svg.append(f'<path class="grid" d="M130 130 L{x} {y}"/>'
+                   f'<text x="{tx}" y="{ty}" dy=".35em">{i + 1}</text>')
+
+    points = [xy(i, n / weights[i]) if n is not None else None for i, n in enumerate(scores)]
+    if all(points):
+        shape = " ".join(",".join(pt) for pt in points)
+        svg.append(f'<polygon class="shape" points="{shape}"/>')
+    else:
+        # Leave gaps at unassessed axes. Closing the shape implies a score.
+        for i, pt in enumerate(points):
+            previous = points[i - 1]
+            if previous and pt:
+                svg.append(f'<path class="segment" d="M{" ".join(previous)} L{" ".join(pt)}"/>')
+    for pt in points:
+        if pt:
+            svg.append(f'<circle cx="{pt[0]}" cy="{pt[1]}" r="4"/>')
+    return "".join(svg) + "</svg>"
+
+
+def render_html(data: dict) -> str:
+    """Return standalone HTML. All calculations and verdicts come from the review."""
+    ja = data["lang"] == "ja"
+
+    def tr(en, jp):
+        return jp if ja else en
+
+    labels = {
+        "review": "レビュー", "invent": "発明", "improve": "改善", "compare": "比較",
+        "custom": "カスタム", "standard": "標準", "quick": "クイック", "deep": "詳細",
+        "parallel": "並列実行", "batched": "分割実行", "sequential": "逐次実行",
+        "simulation": "シミュレーション", "valid": "有効", "reference": "参考点", "held": "採点保留",
+    }
+
+    def label(key):
+        return _text(labels.get(key, key) if ja else key.capitalize())
+
+    def status(review):
+        return f'<span class="status {_text(review["status"])}">{label(review["status"])}</span>'
+
+    def metric(title, value):
+        return f'<div><dt>{title}</dt><dd>{value}</dd></div>'
+
+    def section(title, body, kind=""):
+        return f'<section class="{kind}"><h2>{title}</h2>{body}</section>' if body else ""
+
+    def listing(key, title, kind="", ordered=False):
+        items = "".join(f"<li>{_text(s)}</li>" for s in data[key])
+        tag = "ol" if ordered else "ul"
+        return section(title, f"<{tag}>{items}</{tag}>", kind) if items else ""
+
+    def note(title, value):
+        return f'<div><h4>{title}</h4><p>{_text(value)}</p></div>' if value else ""
+
+    def heading(title, sort_key, desc=False):
+        sort = ' aria-sort="descending"' if desc else ""
+        return (f'<th scope="col"{sort}><button data-sort="{sort_key}" disabled>'
+                f'{title}<span aria-hidden="true"></span></button></th>')
+
+    reviews = sorted(data["reviews"], key=lambda r: (
+        ("valid", "reference", "held").index(r["status"]), -(r["score"] or 0)))
+    valid = data["valid"]
+    reference = sum(r["status"] == "reference" for r in reviews)
+    held = sum(r["status"] == "held" for r in reviews)
+    missing = data["pool"] - len(reviews)
+    counts = (metric(tr("Valid", "有効"), f'{_number(valid)} / {_number(data["pool"])}')
+              + metric(tr("Reference", "参考点"), reference)
+              + metric(tr("Held", "採点保留"), held))
+    if missing:
+        counts += metric(tr("Missing", "未提出"), missing)
+    if data.get("rounds"):
+        counts += metric(tr("Initial median", "初回の中央値"), _number(data.get("initial_score")))
+    if data.get("spread") is not None:
+        counts += metric(tr("Range", "最高点と最低点の差"), _number(data["spread"]))
+    overall = _number(data["score"]) if data["score"] is not None else label("held")
+    group = " · ".join(label(data[key]) for key in ("operation", "mode", "execution"))
+    if "rounds" in data:
+        group += " · " + _number(data["rounds"]) + tr(" discussion rounds", "回議論")
+    notices = []
+    if data["score"] is None:
+        notices.append(tr("A majority of the panel must have valid scores for an overall score.",
+                          "有効な共通点数が選出した評者の過半数に届かないため、総合点は保留です。"))
+    if data["execution"] == "simulation":
+        notices.append(tr("Simulated reviews yield reference scores only.",
+                          "シミュレーションの点数は参考点として扱います。"))
+    if data.get("missing"):
+        notices.append(tr("Missing reviews · ", "未提出 · ") + ", ".join(map(_text, data["missing"])))
+    title = _text(data["title"])
+    common = tr("Common score", "共通点数")
+    personal = tr("Personal score", "評者別点数")
+    coverage = tr("Coverage", "評価範囲")
+    unavailable = tr("Unassessed", "評価不能")
+    rows, panels = [], []
+    rank = 0
+    for i, review in enumerate(reviews):
+        score = review["score"]
+        if i == 0 or score != reviews[i-1]["score"]:
+            rank = i + 1
+        place = f"{rank:02}" if review["status"] == "valid" else "—"
+        name = _text(review["name"])
+        active = ' aria-current="true"' if i == 0 else ""
+        rows.append(f'''<tr data-score="{_number(score)}" data-coverage="{_number(review["coverage"])}"
+                data-status="{_text(review["status"])}">
+            <td>{place}</td><th scope="row"><a href="#review-{i}"{active}>{name}</a></th>
+            <td><strong>{_number(score)}</strong></td>
+            <td>{_number(review["coverage"])}%</td><td>{status(review)}</td></tr>''')
+
+        axes = []
+        # The JSON may retain unverified raw points for audit. A held
+        # review must not display those points as an assessed result.
+        scores = review["scores"] if review["status"] != "held" else [None] * len(data["axes"])
+        for axis, weight, points in zip(data["axes"], data["weights"], scores):
+            value = (f'<b>{_number(points)}</b> / {_number(weight)}'
+                     if points is not None else f'<small>{unavailable}</small>')
+            axes.append(f'<li><span>{_text(axis)}</span><span>{value}</span></li>')
+        radar = _radar(scores, data["weights"])
+        personal_value = _number(review["personal"])
+        if review["personal"] is not None and review["personal_coverage"] < 70:
+            personal_value += ' · ' + label("reference")
+        details = (metric(tr("Initial", "初回"), _number(review["initial_score"]))
+                   + metric(common, _number(score)) + metric(personal, personal_value))
+        if review.get("personal_coverage") is not None and review["personal"] is not None:
+            details += metric(tr("Personal coverage", "評者別の評価範囲"),
+                              _number(review["personal_coverage"]) + "%")
+        personal_list = ''
+        if review['status'] != 'held' and review.get('personal_rubric'):
+            body = ''.join(f'<li>{_text(c["criterion"])} · <b>{_number(x)} / {c["max"]}</b></li>'
+                           for c,x in zip(review['personal_rubric'],review['personal_scores']))
+            personal_list = f'<details><summary>{personal} · {coverage} {review["personal_coverage"]}%</summary><ol>{body}</ol></details>'
+        evidence = note(tr("Observation", "対象の観察"), review["evidence"])
+        reason = note(tr("Reasoning", "判断の理由"), review["reason"])
+        change = note(tr("Reassessment", "再採点の理由"), review["change"])
+        check = note(tr("Source check", "原典検証"), review["verification"])
+        source = review["source"]
+        kind = _text(source["kind"])
+        panels.append(f'''<article id="review-{i}" class="panel" tabindex="-1" aria-labelledby="name-{i}">
+            <div class="panel-head">
+              <h3 id="name-{i}">{name}</h3>{status(review)}<dl>{details}</dl>
+            </div>
+            <figure>{radar}<ol class="axes">{"".join(axes)}</ol>
+              <figcaption>{tr("Each axis shows the share of available points earned. Gaps mark unassessed criteria.",
+                              "各軸は配点に対する得点の割合です。評価不能の項目は線をつなぎません。")}</figcaption>
+            </figure>
+            <div class="reading">
+              <h4>D · {tr("Application", "現代への応用")}</h4>
+              <p class="finding">{_text(review["finding"])}</p>
+              {evidence}{reason}{change}{personal_list}
+            </div>
+            <aside><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</aside>
+        </article>''')
+
+    comparisons = "".join(
+        f'<li><h3>{_text(c["title"])}</h3><b>{_number(c["score"]) if c["score"] is not None else label("held")}</b>'
+        f'<p>{_text(c["notes"])}</p></li>' for c in data["comparison"])
+    comparison = section(tr("Paired comparison", "変更前後・案の比較"),
+                         f'<ol class="versions">{comparisons}</ol>' if comparisons else "")
+    impact_titles = tr(("Ease for people", "Ease for AI", "Capacity", "Agency"),
+                       ("人間の使いやすさ", "AIの処理しやすさ", "能力の拡張", "本人の判断機会"))
+    impact = "".join(note(k, v or tr("Unknown", "未確認")) for k, v in zip(impact_titles, data["impact"]))
+    notes = "".join((
+        listing("agreements", tr("Agreement", "合意点")),
+        listing("tensions", tr("Points of tension", "対立点")),
+        listing("minority", tr("Minority views", "少数意見")),
+        listing("actions", tr("Recommended actions", "優先する改善案"), "actions", ordered=True),
+        comparison,
+        section(tr("Human and AI impact", "人間とAIへの影響"),
+                f'<div class="impact">{impact}</div>' if impact else ""),
+    ))
+    template = (Path(__file__).resolve().parents[1] / "references" / "report.html").read_text(encoding="utf-8")
+    script = template.split("<script>", 1)[1].split("</script>", 1)[0]
+    digest = b64encode(sha256(script.encode("utf-8")).digest()).decode("ascii")
+    return Template(template).substitute(
+        lang=tr("en", "ja"), digest=digest, title=title, group=group,
+        subject=_text(data["subject"]), summary=_text(data["summary"]),
+        notices="".join(f'<p class="notice">{msg}</p>' for msg in notices),
+        print_label=tr("Print", "印刷"), overall=overall, counts=counts,
+        overall_label=tr("Median common score", "総合点 · 共通点数の中央値"),
+        critical=listing("critical", tr("Critical issues", "重大な問題"), "critical"),
+        reviews_label=tr("Reviewer comparison", "評者別レビュー"),
+        guidance=tr("Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.",
+                    "評者名を選ぶと根拠を確認できます。順位は対象の共通点数順です。参考点と採点保留は順位に含めません。"),
+        reviewer=tr("Reviewer", "評者"), score_header=heading(common, "score", True),
+        coverage_header=heading(coverage, "coverage"), status=tr("Status", "判定"),
+        rows="".join(rows), panels="".join(panels), notes=notes,
+        disclaimer=tr("AI applied these perspectives to the product. The named people did not evaluate it.",
+                      "評者名は視点の出所を示します。対象の評価はAIによる現代への応用です。"),
+    )
