@@ -44,6 +44,25 @@ class Data(unittest.TestCase):
                     self.assertEqual((sample / 'out' / name).read_text(encoding='utf-8'),
                                      (output / name).read_text(encoding='utf-8'))
 
+    def test_occupied_output_leaves_all_files_untouched(self):
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory)
+            reserved = output / "report.md"
+            try:
+                reserved.symlink_to("missing.md")
+            except (NotImplementedError, OSError):
+                self.skipTest("symlinks unavailable")
+            sample = ROOT / "examples" / "reading" / "ballots.json"
+            run = subprocess.run(
+                [sys.executable, "-B", str(SKILL / "scripts/shisaku.py"),
+                 "report", str(sample), "--out", str(output)],
+                text=True, capture_output=True,
+            )
+            self.assertNotEqual(run.returncode, 0)
+            self.assertEqual(list(output.iterdir()), [reserved])
+            self.assertTrue(reserved.is_symlink())
+            self.assertIn("--out", run.stderr)
+
     def test_commands(self):
         for args in (['list'],['draft','--pick','all','--mode','deep'],['exam','kukai'],
                      ['search','conatus','--who','spinoza']):

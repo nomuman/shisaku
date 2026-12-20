@@ -74,7 +74,9 @@ def write_reports(data, out):
     pages={'report.json':dump(data)+'\n','report.md':markdown(data),'report.html':render_html(data)}
     out=Path(out)
     out.mkdir(mode=0o700,parents=True,exist_ok=True)
-    require(all(not (out/name).exists() for name in pages),'Choose a fresh output folder')
+    for name in pages:
+        if os.path.lexists(out / name):
+            raise ValueError(f"{name} already exists. Choose a fresh directory with --out.")
     for name,body in pages.items():
         with open(out/name,'x',encoding='utf-8',opener=lambda path,flags:os.open(path,flags,0o600)) as f:
             f.write(body)
@@ -99,7 +101,7 @@ def main():
     r=h.add_parser('report')
     r.add_argument('ballots')
     r.add_argument('--before',help='Earlier raw ballots from the same panel')
-    r.add_argument('--out',required=True)
+    r.add_argument('--out',required=True,help='directory with no existing report files')
     e=h.add_parser('exam')
     e.add_argument('reviewer',choices=roster())
     e.add_argument('--key',action='store_true',help='Show grading guidance separately')

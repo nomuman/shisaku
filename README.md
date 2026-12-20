@@ -1,12 +1,12 @@
 # SHISAKU
 
-**Human wisdom for AI judgment.**  ·  [日本語](README.ja.md)  ·  [Read a complete review](examples/reading/out/report.md)
+[日本語](README.ja.md) · [Read the review](examples/reading/out/report.md) · [See the ballots](examples/reading/ballots.json)
 
-A reader looks away for ten seconds. The timer expires. The app records a section they haven't read as finished.
+**Should five minutes on a page count as finishing it?**
 
-What did the timer measure? What can the reader still do about it? Descartes and Spinoza motivate different questions about the same screen. SHISAKU asks independent reviewers to connect questions to documented sources, challenge conclusions and propose a test.
+A reading app marks the section complete when the timer expires. A reader with two paragraphs left can go back, but the app still says they finished. In the [sample review](examples/reading/out/report.md), two reviewers keep the five-minute reminder and give readers a choice to continue, mark the section read or undo that decision.
 
-[Saved ballots](examples/reading/ballots.json) · [Interactive HTML](examples/reading/out/report.html) · [JSON](examples/reading/out/report.json)
+SHISAKU uses ideas from philosophers and artists to examine product decisions. Reviewers cite specific sources, question each other's conclusions and suggest an experiment. The offline tools turn their ballots into [HTML](examples/reading/out/report.html), [Markdown](examples/reading/out/report.md) and [JSON](examples/reading/out/report.json).
 
 ## Try it
 
@@ -27,10 +27,13 @@ For manual installation, copy **all** of [skills/shisaku](skills/shisaku) into y
 For an offline replay of the saved example, run from the repository root.
 
 ```sh
-python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out out/reading
+mkdir -p out
+folder=$(mktemp -d out/reading.XXXXXX) &&
+  python3 -B skills/shisaku/scripts/shisaku.py report examples/reading/ballots.json --out "$folder" &&
+  printf '%s\n' "$folder/report.html"
 ```
 
-Open `out/reading/report.html`. Choose a new folder for another run. This replays saved decisions and recomputes scores. Live reviews require the host agent. A verification record reports what a checker did. It cannot by itself prove that separate agents ran.
+Open the HTML path printed on the last line. Each run creates a new directory under `out/` so the previous files stay intact. The command recomputes scores from saved ballots. A new review requires a host agent.
 
 ## Four operations
 
