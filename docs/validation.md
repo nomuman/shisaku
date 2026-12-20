@@ -14,11 +14,21 @@ The development preview passed the structural validator and 29 automated tests i
 
 Two agent-assisted demonstrations exercised the review workflow. A three-seat Japanese quick review used isolated waves, and a two-seat English custom review ran in parallel. Each had a separate source checker. The [English demonstration](../examples/reading/out/report.md) is reproducible from saved ballots. Re-running models may yield different scores. These are fictional briefs. An observed workflow is not evidence that a proposed change benefits people.
 
+## Public installation check
+
+On 2026-12-20, a clean clone of [0260062](https://github.com/nomuman/shisaku/commit/0260062e54058c6d60f43996be8edec96c2c8b27) passed the 29 tests with Python 3.12.16. In a separate empty project with an isolated home directory, we ran the following command with Node.js 24.24.0 and Git 2.56.1.
+
+```sh
+npx --yes skills@1.11.0 add nomuman/shisaku --skill shisaku -a codex claude-code opencode -y
+```
+
+The installer found one skill. All 110 installed files in `.agents/skills/shisaku` matched the source for Codex and OpenCode. The Claude Code link in `.claude/skills/shisaku` resolved to the same files. The installed validator counted 50 prompts for each of 14 reviewers. Replaying the saved ballots through the link produced identical HTML, Markdown and JSON. This exercise covers file placement and the local scripts. It does not test automatic discovery, model invocation or delegation inside each host.
+
 ## Open validation work
 
 - Evaluate the 700 prompts blind, separately from structural checks. Publish error counts, unknowns, translations and the rubric version. Keep test answers out of the answering context.
 - Run application and interaction tests for debate, invention, improvement and comparison with new contexts. Include a missing source, a single-context host, changes that score highly but prevent reversal, and interrupted workers.
-- Test fresh installation and explicit invocation in Codex CLI, Claude Code and OpenCode. Record versions, permissions, execution method and failures. Confirm no remote calls from local helpers. Inspect both mobile and print layouts.
+- Test discovery and explicit invocation in Codex CLI, Claude Code and OpenCode. Record versions, permissions, execution method and failures. Confirm no remote calls from local helpers. Inspect both mobile and print layouts.
 - Before accepting a change, run the offline suite, have a reviewer outside the implementation context inspect it, and check for private data. Use local tests to avoid requiring paid CI.
 
 ## Benchmark protocol
