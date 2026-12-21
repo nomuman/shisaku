@@ -253,6 +253,29 @@ class Rendering(unittest.TestCase):
             self.assertIn('id="ranking" tabindex="-1"', page)
             self.assertIn('id="review-list"', page)
 
+    def test_report_opens_with_the_decision_and_links_only_to_available_tests(self):
+        ballot = example()
+        ballot.update(summary="Keep the reminder", actions=["Track recovery"])
+        out = aggregate(ballot)
+        page = render_html(out)
+        self.assertLess(page.index("Keep the reminder"), page.index('id="ranking"'))
+        self.assertLess(page.index("Track recovery"), page.index('id="ranking"'))
+        self.assertIn('href="#actions"', page)
+        self.assertIn('id="actions"', page)
+        self.assertIn('href="#brief"', page)
+        self.assertLess(page.index('class="finding"'), page.index('<figure>'))
+        self.assertLess(markdown(out).index("Keep the reminder"), markdown(out).index("App"))
+        ballot["actions"] = []
+        self.assertNotIn('href="#actions"', render_html(aggregate(ballot)))
+
+    def test_simulated_review_labels_withheld_and_reference_scores(self):
+        ballot = example()
+        ballot["execution"] = "simulation"
+        out = aggregate(ballot)
+        self.assertNotIn("— / 100", markdown(out))
+        self.assertIn("参考点", markdown(out))
+        self.assertIn("採点保留", render_html(out))
+
     def test_files(self):
         with tempfile.TemporaryDirectory() as d:
             out=aggregate(example())

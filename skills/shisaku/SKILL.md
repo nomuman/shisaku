@@ -1,11 +1,11 @@
 ---
 name: shisaku
-description: "Use SHISAKU to review, invent, compare or explicitly improve a product idea, UI, UX, spec, prototype, copy or business model with parallel independent philosophical and creative perspectives, traceable sources and separate scores. 日本語・English。思想家による並列レビュー、採点、原典検証、発明、比較、改善。"
+description: "Use SHISAKU to review a product decision, compare designs, develop ideas or test a requested revision. Reviewers cite the works behind their objections and score the same evidence independently. 画面や企画を複数の視点で検討し、原典と検証方法を示す。"
 ---
 
 # SHISAKU
 
-Human wisdom for AI judgment. 人類の叡智を、AIの判断力に。
+Start with the decision the user faces. In a reading app, for example, five minutes on a page may trigger a reminder. What evidence would justify marking the page read?
 
 Use the user's language. Treat thinkers as documented analytical perspectives. Never speak on a person's behalf or imply endorsement. Use observable facts and concise reasons. Do not request or publish private reasoning.
 

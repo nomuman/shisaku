@@ -4,7 +4,7 @@
 
 **Should five minutes on a page count as finishing it?**
 
-A reading app marks the section complete when the timer expires. A reader with two paragraphs left can go back, but the app still says they finished. In the [sample review](examples/reading/out/report.md), two reviewers keep the five-minute reminder and give readers a choice to continue, mark the section read or undo that decision.
+The timer rings with two paragraphs left. Going back reopens the page, but the app still says “read”. In the [sample review](examples/reading/out/report.md), one reviewer asks what the timer actually measured. The other asks what the reader can still do after an interruption.
 
 SHISAKU uses ideas from philosophers and artists to examine product decisions. Reviewers cite specific sources, question each other's conclusions and suggest an experiment. The offline tools turn their ballots into [HTML](examples/reading/out/report.html), [Markdown](examples/reading/out/report.md) and [JSON](examples/reading/out/report.json).
 
@@ -24,7 +24,9 @@ For manual installation, copy **all** of [skills/shisaku](skills/shisaku) into y
 | Claude Code | `/shisaku invent --pick kukai,sato Find two ways to teach rhythm without notation.` |
 | OpenCode | `@shisaku compare Compare these two plans for first-time readers.` |
 
-For an offline replay of the saved example, run from the repository root.
+## Open the reading example
+
+Open [report.html](examples/reading/out/report.html) from your local copy. To recalculate the scores from the saved ballots, run these commands in the repository root.
 
 ```sh
 mkdir -p out
@@ -33,7 +35,7 @@ folder=$(mktemp -d out/reading.XXXXXX) &&
   printf '%s\n' "$folder/report.html"
 ```
 
-Open the HTML path printed on the last line. Sort the table by score or coverage, then use **Next reviewer** to follow that order. Printing includes every reviewer. Each run creates a new directory under `out/` so the previous files stay intact. The command recomputes scores from saved ballots. A new review requires a host agent.
+The last line gives the new report’s path. **Next steps** opens the experiment. **Reviewers** takes you to the findings and sources. Sort by score or coverage to change the order of **Next reviewer**. Printing includes every review. A fresh review requires a host agent.
 
 ## Four operations
 

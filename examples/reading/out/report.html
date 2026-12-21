@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-txUKGCGHRQWu0GzPkBZDIA9a8aKwAm+dP/JBgiddU7g='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-FxkvU6wBBctTtfi9mznLurMeiHSOYdalGoOMDNGd7Kc='; base-uri 'none'; form-action 'none'">
 <title>What counts as a finished section? · SHISAKU</title>
 <style>
 :root{--ink:#182e2b;--quiet:#566761;--line:#d6dad0;--green:#006855;--red:#a73317;--paper:#fbfaf5}
@@ -30,12 +30,14 @@ dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:cente
 .mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
 .mast{padding:20px 0;border-bottom:2px solid}
 .brand{gap:.75rem;font-weight:800;letter-spacing:.22em}
-.meta{gap:1.2rem}
-#print{font-weight:600;color:var(--green)}
+.meta{margin-top:1rem}
+#print,.contents a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:.92rem;font-weight:600;color:var(--green)}
+#print{padding-inline:.5rem;text-decoration:underline;text-underline-offset:.24em}
+.contents{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin-top:.65rem}
+.overall small{font:500 1rem/1.3 system-ui,sans-serif;color:var(--quiet)}
 #print:disabled{display:none}
 .hero{display:grid;grid-template-columns:2fr minmax(290px,1fr);gap:6%;align-items:center;padding:42px 0}
-.subject{font-size:.95rem;margin:.8rem 0 1.25rem;color:var(--quiet)}
-.summary{font-size:clamp(1.05rem,1.35vw,1.35rem);max-width:65ch}
+.summary{margin-top:1rem;font-size:clamp(1.05rem,1.35vw,1.35rem);max-width:65ch}
 .notice{font-size:.9rem;color:var(--quiet);margin-top:.5rem}
 .score{border-left:1px solid var(--line);padding-left:clamp(20px,4vw,60px)}
 .overall{font-size:clamp(3rem,6vw,5.8rem);color:var(--green);line-height:1.15}
@@ -51,13 +53,14 @@ li+li{margin-top:.6rem}
 table{width:100%;border-collapse:collapse;font-size:.94rem;text-align:right}
 td,th{padding:.75rem .4rem;border-bottom:1px solid var(--line)}
 thead th{font-weight:600}
-thead button{white-space:nowrap;min-height:28px}
+thead button{white-space:nowrap;min-height:44px;min-width:44px}
 thead button:enabled span:after{content:" ↕"}
 [aria-sort=descending] button:enabled span:after{content:" ↓";color:var(--green)}
 [aria-sort=ascending] button:enabled span:after{content:" ↑";color:var(--green)}
 td:first-child,th:first-child{color:var(--quiet);font-size:.75rem;text-align:center}
 th:nth-child(2){text-align:left}
-tbody a{display:block;padding:.25rem 0}
+tbody th{padding-block:0}
+tbody a{display:flex;align-items:center;min-height:44px;padding:.2rem 0}
 .status{font:600 .77rem/1.45 system-ui;white-space:nowrap;color:var(--green)}
 .reference{color:#9a4d0b}
 .held{color:var(--quiet)}
@@ -81,6 +84,7 @@ figcaption{grid-column:1/-1}
 .finding{font-size:1.4rem;line-height:1.45}
 .reading div,.source div{margin-top:1rem}
 .source{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
+.source a{display:inline-block;padding-block:.6rem}
 .source .muted{margin:.15rem 0 .5rem}
 .notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
 .actions{color:var(--green)}
@@ -92,10 +96,10 @@ figcaption{grid-column:1/-1}
 .versions b{font-size:1.3rem;color:var(--green)}
 .impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
 footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
-#ranking,#panels{scroll-margin-top:1rem}
+#ranking,#panels,#actions,#brief{scroll-margin-top:1rem}
 @media screen {
   .interactive .review-nav:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem;margin-bottom:1rem;color:var(--green);font-size:.875rem;font-weight:650}
-  .review-nav button{min-height:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
+  .review-nav button{min-height:44px;min-width:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
   .review-nav button:hover{text-decoration-thickness:2px}
   .interactive .panel:not(.current){display:none}
   .interactive .panel.current{margin:0;padding:0;border:none}
@@ -113,7 +117,6 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .score{padding:18px 0 0;border-top:1px solid var(--line);border-left:none;display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
   .score dl{margin:0}
   dl{gap:.85rem}
-  .meta{gap:.5rem}
 }
 @media(max-width:570px){
   body{font-size:15px}
@@ -121,8 +124,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .radar{max-width:250px}
   .panel-head dl{width:100%;text-align:left;justify-content:space-between;gap:.5rem}
   .panel-head dt{font-size:.75rem}
-  .mast{padding:16px 0}
-  .meta{justify-content:space-between;width:100%}
+  .mast{padding:9px 0}
   td,th{padding:.7rem .22rem}
   table,thead,.status{font-size:.76rem}
   td:first-child,thead th:first-child{display:none}
@@ -140,7 +142,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .panel,figure,li,.source,.reading div,.critical,.impact div,tr{break-inside:avoid}
   .panel-head,h2,h3,h4{break-after:avoid}
   .radar{max-width:190pt}
-  .review-nav,#print,thead button span,.guidance{display:none}
+  .contents,.review-nav,#print,thead button span,.guidance{display:none}
   a{text-decoration:none}
 }
 </style>
@@ -153,17 +155,24 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
    <path d="M16 9L23 16L16 23L9 16Z" fill="#a73317"/>
   </svg>SHISAKU
  </div>
- <div class="meta">Review · Custom · Parallel · 0 discussion rounds <button id="print" disabled>Print ↗</button></div>
+ <button id="print" disabled>Print</button>
 </header>
 <main>
  <div class="hero">
-  <div><h1>What counts as a finished section?</h1><p class="subject">A reading app turns public domain books into five-minute daily sessions. Every 5 minutes the screen automatically advances to the next section and marks the previous one complete. The reader can go back, but cannot change the completion state. The goal is to help new readers develop a sustainable reading habit while understanding the story.</p><p class="summary">Keep the five-minute milestone. Save the reader’s place and let them mark a section read or undo that decision. The open question is whether easier recovery improves story recall enough to justify an extra choice. This review of a fictional brief pairs Spinoza’s question about what the reader can do after an interruption with Descartes’s question about what the timer establishes.</p></div>
-  <div class="score"><div><p class="score-label">Median common score</p><div class="overall">43.6</div></div><dl><div><dt>Valid</dt><dd>2 / 2</dd></div><div><dt>Reference</dt><dd>0</dd></div><div><dt>Held</dt><dd>0</dd></div><div><dt>Range</dt><dd>7.2</dd></div></dl></div>
+  <div>
+   <h1>What counts as a finished section?</h1>
+   <p class="summary">Keep the five-minute reminder. Leave the page in place and let readers mark it read or undo that choice. The next day, can they find the first unread paragraph and explain what happens next?</p>
+   <nav class="contents" aria-label="In this report">
+    <a href="#actions">Next steps</a><a href="#ranking">Reviewers</a><a href="#brief">Review brief</a>
+   </nav>
+  </div>
+  <div class="score"><div><p class="score-label">Median common score</p><div class="overall">43.6 <small>/ 100</small></div></div><dl><div><dt>Valid reviews</dt><dd>2 / 2</dd></div><div><dt>Score spread</dt><dd>7.2</dd></div></dl></div>
  </div>
- <section class="critical"><h2>Critical issues</h2><ul><li>At five minutes, a reader who still has two paragraphs left gets the same permanent completion mark as someone who finished. Back restores access to those paragraphs, but the reader cannot correct the record.</li></ul></section>
+ <section id="critical" class="critical" tabindex="-1"><h2>Critical issues</h2><ul><li>Someone with two paragraphs left gets the same permanent “read” mark as someone who finished. Going back leaves the mark in place.</li></ul></section>
+ <div class="notes"><section id="actions" class="actions" tabindex="-1"><h2>Next steps</h2><ol><li>When the timer rings, keep the text on screen. Offer “Keep reading” and “Mark as read and continue”. Let readers undo the mark.</li><li>Give new readers the same story. Randomly assign them to the current or proposed version. Interrupt both groups just before the timer rings and record where each reader stopped.</li><li>The next day, count who resumes unaided at the right paragraph and can explain how one event leads to the next. Track voluntary reading days for two weeks. Decide in advance what gain would justify the change. Reconsider it if recall or return rates fall.</li></ol></section></div>
  <div class="matrix">
   <section class="ranking">
-   <h2 id="ranking" tabindex="-1">Reviewer comparison</h2><p class="guidance">Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.</p>
+   <h2 id="ranking" tabindex="-1">Reviewers</h2><p class="guidance">Choose a name to read the finding and its source. Only valid common scores count toward the rank.</p>
    <table aria-labelledby="ranking">
     <thead><tr><th scope="col">#</th><th scope="col">Reviewer</th><th scope="col" aria-sort="descending"><button data-sort="score" disabled>Common score<span aria-hidden="true"></span></button></th><th scope="col"><button data-sort="coverage" disabled>Coverage<span aria-hidden="true"></span></button></th><th scope="col">Status</th></tr></thead>
     <tbody><tr data-score="47.2" data-coverage="90"
@@ -178,43 +187,49 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
    </table>
   </section>
   <div id="panels">
-   <nav class="review-nav" aria-label="Reviewer comparison" hidden>
+   <nav class="review-nav" aria-label="Reviewers" hidden>
     <button id="prev-review">Previous reviewer</button>
     <button id="review-list">List</button>
     <button id="next-review">Next reviewer</button>
    </nav>
    <article id="review-0" class="panel" tabindex="-1" aria-labelledby="name-0">
             <div class="panel-head">
-              <h3 id="name-0">Descartes</h3><span class="status valid">Valid</span><dl><div><dt>Initial</dt><dd>47.2</dd></div><div><dt>Common score</dt><dd>47.2</dd></div><div><dt>Personal score</dt><dd>18</dd></div><div><dt>Personal coverage</dt><dd>100%</dd></div></dl>
+              <h3 id="name-0">Descartes</h3><span class="status valid">Valid</span><dl><div><dt>Common score</dt><dd>47.2</dd></div><div><dt>Personal score</dt><dd>18</dd></div><div><dt>Personal coverage</dt><dd>100%</dd></div></dl>
             </div>
-            <figure><svg class="radar" viewBox="0 0 260 260" aria-hidden="true"><polygon class="grid" points="130.00,31.00 207.40,68.27 226.52,152.03 172.95,219.20 87.05,219.20 33.48,152.03 52.60,68.27"/><polygon class="grid" points="130.00,55.75 188.05,83.71 202.39,146.52 162.22,196.90 97.78,196.90 57.61,146.52 71.95,83.71"/><polygon class="grid" points="130.00,80.50 168.70,99.14 178.26,141.01 151.48,174.60 108.52,174.60 81.74,141.01 91.30,99.14"/><polygon class="grid" points="130.00,105.25 149.35,114.57 154.13,135.51 140.74,152.30 119.26,152.30 105.87,135.51 110.65,114.57"/><path class="grid" d="M130 130 L130.00 31.00"/><text x="130.00" y="12.19" dy=".35em">1</text><path class="grid" d="M130 130 L207.40 68.27"/><text x="222.11" y="56.55" dy=".35em">2</text><path class="grid" d="M130 130 L226.52 152.03"/><text x="244.86" y="156.22" dy=".35em">3</text><path class="grid" d="M130 130 L172.95 219.20"/><text x="181.12" y="236.14" dy=".35em">4</text><path class="grid" d="M130 130 L87.05 219.20"/><text x="78.88" y="236.14" dy=".35em">5</text><path class="grid" d="M130 130 L33.48 152.03"/><text x="15.14" y="156.22" dy=".35em">6</text><path class="grid" d="M130 130 L52.60 68.27"/><text x="37.89" y="56.55" dy=".35em">7</text><path class="segment" d="M99.04 105.31 L130.00 60.70"/><path class="segment" d="M130.00 60.70 L150.64 113.54"/><path class="segment" d="M150.64 113.54 L181.48 141.75"/><path class="segment" d="M181.48 141.75 L151.48 174.60"/><path class="segment" d="M151.48 174.60 L115.68 159.73"/><circle cx="130.00" cy="60.70" r="4"/><circle cx="150.64" cy="113.54" r="4"/><circle cx="181.48" cy="141.75" r="4"/><circle cx="151.48" cy="174.60" r="4"/><circle cx="115.68" cy="159.73" r="4"/><circle cx="99.04" cy="105.31" r="4"/></svg><ol class="axes"><li><span>Core value</span><span><b>14</b> / 20</span></li><li><span>Coherence</span><span><b>4</b> / 15</span></li><li><span>Usability</span><span><b>8</b> / 15</span></li><li><span>Well-being</span><span><b>7.5</b> / 15</span></li><li><span>Agency &amp; ethics</span><span><b>5</b> / 15</span></li><li><span>Originality</span><span><small>Unassessed</small></span></li><li><span>Sustainability</span><span><b>4</b> / 10</span></li></ol>
-              <figcaption>Each axis shows the share of available points earned. Gaps mark unassessed criteria.</figcaption>
-            </figure>
             <div class="reading">
               <h4>D · Application</h4>
               <p class="finding">The timer can be right about elapsed time while the section record is wrong.</p>
               <div><h4>Observation</h4><p>A reader on the penultimate paragraph at five minutes receives a completed section. The reader can revisit it but cannot defer or reverse that judgment.</p></div><div><h4>Reasoning</h4><p>A short interval can support a routine, though the automatic transition can interrupt reading. The status would be defensible if it referred only to the interval. Applying it to the section bundles two events and commits before the reader can confirm finishing. Navigation offers partial recovery, yet the same error can recur. These limits explain the low scores for evidence, sequence, exceptions and control. The brief offers no comparison for originality. Let readers confirm completion separately, then test next-day recall to assess understanding.</p></div><details><summary>Personal score · Coverage 100%</summary><ol><li>Basis of the claim / 主張の根拠 · <b>5 / 20</b></li><li>Separable difficulties / 困難の分割 · <b>6 / 20</b></li><li>Order of dependencies / 前提と結論の順序 · <b>2 / 20</b></li><li>Coverage of exceptions / 例外の網羅 · <b>5 / 20</b></li><li>Judgment under uncertainty / 不確かな状況での判断 · <b>0 / 20</b></li></ol></details>
             </div>
             <div class="source"><h4>A · Source</h4><strong><a href="https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me" target="_blank" rel="noopener noreferrer">Méditations métaphysiques / Meditations on First Philosophy / 省察 ↗</a></strong><p class="muted">French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137 · Méditation IV, withholding judgment and accidentally judging truly / 第四省察 判断の保留と偶然に正しい判断</p><p>A lucky true judgment can still misuse the will when the matter is unclear. Withhold assent in that case. / 不明な事柄を偶然正しく判断しても意志の誤用になり得る。その場合は判断を控える。</p><div><h4>Source check</h4><p>An independent checker read the French Fourth Meditation in V. Cousin’s 1824 edition, vol. I, pp. 293–308 (Wikisource revision 1837137). The paragraph beginning “Or, si je m’abstiens” advises withholding judgment when understanding is unclear. Even a true judgment reached by chance can misuse the will. Applying this to a progress record is an analogy.</p></div></div>
-        </article><article id="review-1" class="panel" tabindex="-1" aria-labelledby="name-1">
-            <div class="panel-head">
-              <h3 id="name-1">Spinoza</h3><span class="status valid">Valid</span><dl><div><dt>Initial</dt><dd>40</dd></div><div><dt>Common score</dt><dd>40</dd></div><div><dt>Personal score</dt><dd>50 · Reference</dd></div><div><dt>Personal coverage</dt><dd>20%</dd></div></dl>
-            </div>
-            <figure><svg class="radar" viewBox="0 0 260 260" aria-hidden="true"><polygon class="grid" points="130.00,31.00 207.40,68.27 226.52,152.03 172.95,219.20 87.05,219.20 33.48,152.03 52.60,68.27"/><polygon class="grid" points="130.00,55.75 188.05,83.71 202.39,146.52 162.22,196.90 97.78,196.90 57.61,146.52 71.95,83.71"/><polygon class="grid" points="130.00,80.50 168.70,99.14 178.26,141.01 151.48,174.60 108.52,174.60 81.74,141.01 91.30,99.14"/><polygon class="grid" points="130.00,105.25 149.35,114.57 154.13,135.51 140.74,152.30 119.26,152.30 105.87,135.51 110.65,114.57"/><path class="grid" d="M130 130 L130.00 31.00"/><text x="130.00" y="12.19" dy=".35em">1</text><path class="grid" d="M130 130 L207.40 68.27"/><text x="222.11" y="56.55" dy=".35em">2</text><path class="grid" d="M130 130 L226.52 152.03"/><text x="244.86" y="156.22" dy=".35em">3</text><path class="grid" d="M130 130 L172.95 219.20"/><text x="181.12" y="236.14" dy=".35em">4</text><path class="grid" d="M130 130 L87.05 219.20"/><text x="78.88" y="236.14" dy=".35em">5</text><path class="grid" d="M130 130 L33.48 152.03"/><text x="15.14" y="156.22" dy=".35em">6</text><path class="grid" d="M130 130 L52.60 68.27"/><text x="37.89" y="56.55" dy=".35em">7</text><path class="segment" d="M91.30 99.14 L130.00 80.50"/><path class="segment" d="M130.00 80.50 L130.00 130.00"/><path class="segment" d="M130.00 130.00 L178.26 141.01"/><circle cx="130.00" cy="80.50" r="4"/><circle cx="130.00" cy="130.00" r="4"/><circle cx="178.26" cy="141.01" r="4"/><circle cx="108.52" cy="174.60" r="4"/><circle cx="91.30" cy="99.14" r="4"/></svg><ol class="axes"><li><span>Core value</span><span><b>10</b> / 20</span></li><li><span>Coherence</span><span><b>0</b> / 15</span></li><li><span>Usability</span><span><b>7.5</b> / 15</span></li><li><span>Well-being</span><span><small>Unassessed</small></span></li><li><span>Agency &amp; ethics</span><span><b>7.5</b> / 15</span></li><li><span>Originality</span><span><small>Unassessed</small></span></li><li><span>Sustainability</span><span><b>5</b> / 10</span></li></ol>
+            <figure><svg class="radar" viewBox="0 0 260 260" aria-hidden="true"><polygon class="grid" points="130.00,31.00 207.40,68.27 226.52,152.03 172.95,219.20 87.05,219.20 33.48,152.03 52.60,68.27"/><polygon class="grid" points="130.00,55.75 188.05,83.71 202.39,146.52 162.22,196.90 97.78,196.90 57.61,146.52 71.95,83.71"/><polygon class="grid" points="130.00,80.50 168.70,99.14 178.26,141.01 151.48,174.60 108.52,174.60 81.74,141.01 91.30,99.14"/><polygon class="grid" points="130.00,105.25 149.35,114.57 154.13,135.51 140.74,152.30 119.26,152.30 105.87,135.51 110.65,114.57"/><path class="grid" d="M130 130 L130.00 31.00"/><text x="130.00" y="12.19" dy=".35em">1</text><path class="grid" d="M130 130 L207.40 68.27"/><text x="222.11" y="56.55" dy=".35em">2</text><path class="grid" d="M130 130 L226.52 152.03"/><text x="244.86" y="156.22" dy=".35em">3</text><path class="grid" d="M130 130 L172.95 219.20"/><text x="181.12" y="236.14" dy=".35em">4</text><path class="grid" d="M130 130 L87.05 219.20"/><text x="78.88" y="236.14" dy=".35em">5</text><path class="grid" d="M130 130 L33.48 152.03"/><text x="15.14" y="156.22" dy=".35em">6</text><path class="grid" d="M130 130 L52.60 68.27"/><text x="37.89" y="56.55" dy=".35em">7</text><path class="segment" d="M99.04 105.31 L130.00 60.70"/><path class="segment" d="M130.00 60.70 L150.64 113.54"/><path class="segment" d="M150.64 113.54 L181.48 141.75"/><path class="segment" d="M181.48 141.75 L151.48 174.60"/><path class="segment" d="M151.48 174.60 L115.68 159.73"/><circle cx="130.00" cy="60.70" r="4"/><circle cx="150.64" cy="113.54" r="4"/><circle cx="181.48" cy="141.75" r="4"/><circle cx="151.48" cy="174.60" r="4"/><circle cx="115.68" cy="159.73" r="4"/><circle cx="99.04" cy="105.31" r="4"/></svg><ol class="axes"><li><span>Core value</span><span><b>14</b> / 20</span></li><li><span>Coherence</span><span><b>4</b> / 15</span></li><li><span>Usability</span><span><b>8</b> / 15</span></li><li><span>Well-being</span><span><b>7.5</b> / 15</span></li><li><span>Agency &amp; ethics</span><span><b>5</b> / 15</span></li><li><span>Originality</span><span><small>Unassessed</small></span></li><li><span>Sustainability</span><span><b>4</b> / 10</span></li></ol>
               <figcaption>Each axis shows the share of available points earned. Gaps mark unassessed criteria.</figcaption>
             </figure>
+        </article><article id="review-1" class="panel" tabindex="-1" aria-labelledby="name-1">
+            <div class="panel-head">
+              <h3 id="name-1">Spinoza</h3><span class="status valid">Valid</span><dl><div><dt>Common score</dt><dd>40</dd></div><div><dt>Personal score</dt><dd>50 · Reference</dd></div><div><dt>Personal coverage</dt><dd>20%</dd></div></dl>
+            </div>
             <div class="reading">
               <h4>D · Application</h4>
               <p class="finding">After an interruption, a reader may resume beyond an event needed to follow the story.</p>
               <div><h4>Observation</h4><p>Five minutes triggers both a page change and a completion mark, even when the reader is away. Going back leaves the mark unchanged.</p></div><div><h4>Reasoning</h4><p>Ask what produced the result and what the reader can do next. A short session makes daily practice manageable. An unattended section can still receive full credit, which contradicts the section label. Back lets readers recover the text, but the record can remain wrong after every interruption. Readers who use the mark only as a time log might find the extra choice unnecessary. Test whether they can resume and explain the missed event. The only personal criterion scored was recovery of activity. The brief gives no evidence of pressure, originality, motivation or transfer to other situations.</p></div><details><summary>Personal score · Coverage 20%</summary><ol><li>Change in power to act / 活動能力の変化 · <b>10 / 20</b></li><li>Understanding causes / 原因の理解 · <b>— / 20</b></li><li>Action after the cue / 合図を離れた後の能動性 · <b>— / 20</b></li><li>Response to competing affects / 相反する感情への対応 · <b>— / 20</b></li><li>Range of activity / 活動の幅 · <b>— / 20</b></li></ol></details>
             </div>
             <div class="source"><h4>A · Source</h4><strong><a href="https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum" target="_blank" rel="noopener noreferrer">Ethica / Ethics / エチカ ↗</a></strong><p class="muted">Latin Wikisource, rev. 248481 (transcription) · III, Definitions 1–3 / 第3部定義1–3 / IIId1–3</p><p>Acting requires being an adequate cause. In undergoing something one is only a partial cause. / 結果を自らの本性から説明できれば能動、部分的な原因にとどまれば受動。</p><div><h4>Source check</h4><p>An independent checker read the Latin text of Ethics III, Definitions 1–3, with the preface and Proposition 1 (Wikisource revision 248481). Definition 2 distinguishes acting as an adequate cause from undergoing something of which one is only a partial cause. This is a claim about causation. A button press alone cannot establish agency or understanding.</p></div></div>
+            <figure><svg class="radar" viewBox="0 0 260 260" aria-hidden="true"><polygon class="grid" points="130.00,31.00 207.40,68.27 226.52,152.03 172.95,219.20 87.05,219.20 33.48,152.03 52.60,68.27"/><polygon class="grid" points="130.00,55.75 188.05,83.71 202.39,146.52 162.22,196.90 97.78,196.90 57.61,146.52 71.95,83.71"/><polygon class="grid" points="130.00,80.50 168.70,99.14 178.26,141.01 151.48,174.60 108.52,174.60 81.74,141.01 91.30,99.14"/><polygon class="grid" points="130.00,105.25 149.35,114.57 154.13,135.51 140.74,152.30 119.26,152.30 105.87,135.51 110.65,114.57"/><path class="grid" d="M130 130 L130.00 31.00"/><text x="130.00" y="12.19" dy=".35em">1</text><path class="grid" d="M130 130 L207.40 68.27"/><text x="222.11" y="56.55" dy=".35em">2</text><path class="grid" d="M130 130 L226.52 152.03"/><text x="244.86" y="156.22" dy=".35em">3</text><path class="grid" d="M130 130 L172.95 219.20"/><text x="181.12" y="236.14" dy=".35em">4</text><path class="grid" d="M130 130 L87.05 219.20"/><text x="78.88" y="236.14" dy=".35em">5</text><path class="grid" d="M130 130 L33.48 152.03"/><text x="15.14" y="156.22" dy=".35em">6</text><path class="grid" d="M130 130 L52.60 68.27"/><text x="37.89" y="56.55" dy=".35em">7</text><path class="segment" d="M91.30 99.14 L130.00 80.50"/><path class="segment" d="M130.00 80.50 L130.00 130.00"/><path class="segment" d="M130.00 130.00 L178.26 141.01"/><circle cx="130.00" cy="80.50" r="4"/><circle cx="130.00" cy="130.00" r="4"/><circle cx="178.26" cy="141.01" r="4"/><circle cx="108.52" cy="174.60" r="4"/><circle cx="91.30" cy="99.14" r="4"/></svg><ol class="axes"><li><span>Core value</span><span><b>10</b> / 20</span></li><li><span>Coherence</span><span><b>0</b> / 15</span></li><li><span>Usability</span><span><b>7.5</b> / 15</span></li><li><span>Well-being</span><span><small>Unassessed</small></span></li><li><span>Agency &amp; ethics</span><span><b>7.5</b> / 15</span></li><li><span>Originality</span><span><small>Unassessed</small></span></li><li><span>Sustainability</span><span><b>5</b> / 10</span></li></ol>
+              <figcaption>Each axis shows the share of available points earned. Gaps mark unassessed criteria.</figcaption>
+            </figure>
         </article>
   </div>
  </div>
- <div class="notes"><section class=""><h2>Agreement</h2><ul><li>Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically.</li></ul></section><section class=""><h2>Points of tension</h2><ul><li>Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.</li><li>The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.</li></ul></section><section class="actions"><h2>Recommended actions</h2><ol><li>At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.</li><li>Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.</li><li>The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines.</li></ol></section><section class=""><h2>Human and AI impact</h2><div class="impact"><div><h3>Ease for people</h3><p>A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.</p></div><div><h3>Ease for AI</h3><p>An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.</p></div><div><h3>Capacity</h3><p>Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.</p></div><div><h3>Agency</h3><p>Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it.</p></div></div></section></div>
+ <div class="notes">
+  <section><h2>Agreement</h2><ul><li>The timer tells us how long the page was open. Only the reader can say they finished. Story recall needs a separate check.</li></ul></section><section><h2>Points of tension</h2><ul><li>Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.</li><li>The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.</li></ul></section><section><h2>Human and AI impact</h2><div class="impact"><div><h3>Ease for people</h3><p>A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.</p></div><div><h3>Ease for AI</h3><p>An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.</p></div><div><h3>Capacity</h3><p>Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.</p></div><div><h3>Agency</h3><p>Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it.</p></div></div></section>
+  <section id="brief" tabindex="-1">
+   <h2>Review brief</h2>
+   <div><p>In this fictional reading app, the timer advances to the next section every five minutes. The app marks the previous section read, even if the reader goes back. The team wants new readers to return each day and follow the story.</p><p class="meta">Review · Custom · Parallel</p></div>
+  </section>
+ </div>
 </main>
-<footer><strong>SHISAKU</strong><span>AI applied these perspectives to the product. The named people did not evaluate it.</span></footer>
+<footer><strong>SHISAKU</strong><span>AI applied ideas from the cited works. The named authors did not review this product.</span></footer>
 <script>
 "use strict";
 const body = document.querySelector("tbody");
@@ -254,6 +269,7 @@ if (links.length > 1) {
   document.getElementById("next-review").addEventListener("click", () => step(1));
   document.getElementById("review-list").addEventListener("click", () => {
     const ranking = document.getElementById("ranking");
+    history.replaceState(null, "", "#ranking");
     ranking.focus({preventScroll:true});
     ranking.scrollIntoView();
   });

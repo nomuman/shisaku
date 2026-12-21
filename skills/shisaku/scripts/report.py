@@ -92,7 +92,8 @@ def render_html(data: dict) -> str:
         return f'<div><dt>{title}</dt><dd>{value}</dd></div>'
 
     def section(title, body, kind=""):
-        return f'<section class="{kind}"><h2>{title}</h2>{body}</section>' if body else ""
+        attrs = f' id="{kind}" class="{kind}" tabindex="-1"' if kind else ""
+        return f'<section{attrs}><h2>{title}</h2>{body}</section>' if body else ""
 
     def listing(key, title, kind="", ordered=False):
         items = "".join(f"<li>{_text(s)}</li>" for s in data[key])
@@ -113,19 +114,23 @@ def render_html(data: dict) -> str:
     reference = sum(r["status"] == "reference" for r in reviews)
     held = sum(r["status"] == "held" for r in reviews)
     missing = data["pool"] - len(reviews)
-    counts = (metric(tr("Valid", "有効"), f'{_number(valid)} / {_number(data["pool"])}')
-              + metric(tr("Reference", "参考点"), reference)
-              + metric(tr("Held", "採点保留"), held))
+    counts = metric(tr("Valid reviews", "有効な採点"), f'{_number(valid)} / {_number(data["pool"])}')
+    if reference:
+        counts += metric(label("reference"), reference)
+    if held:
+        counts += metric(label("held"), held)
     if missing:
         counts += metric(tr("Missing", "未提出"), missing)
     if data.get("rounds"):
         counts += metric(tr("Initial median", "初回の中央値"), _number(data.get("initial_score")))
     if data.get("spread") is not None:
-        counts += metric(tr("Range", "最高点と最低点の差"), _number(data["spread"]))
-    overall = _number(data["score"]) if data["score"] is not None else label("held")
+        counts += metric(tr("Score spread", "最高点と最低点の差"), _number(data["spread"]))
+    overall = label("held")
+    if data["score"] is not None:
+        overall = f'{_number(data["score"])} <small>/ 100</small>'
     group = " · ".join(label(data[key]) for key in ("operation", "mode", "execution"))
-    if "rounds" in data:
-        group += " · " + _number(data["rounds"]) + tr(" discussion rounds", "回議論")
+    if data.get("rounds"):
+        group += tr(" · Discussion rounds ", " · 議論の回数 ") + _number(data["rounds"])
     notices = []
     if data["score"] is None:
         notices.append(tr("A majority of the panel must have valid scores for an overall score.",
@@ -167,8 +172,9 @@ def render_html(data: dict) -> str:
         personal_value = _number(review["personal"])
         if review["personal"] is not None and review["personal_coverage"] < 70:
             personal_value += ' · ' + label("reference")
-        details = (metric(tr("Initial", "初回"), _number(review["initial_score"]))
-                   + metric(common, _number(score)) + metric(personal, personal_value))
+        details = metric(common, _number(score)) + metric(personal, personal_value)
+        if data.get("rounds"):
+            details = metric(tr("Initial", "初回"), _number(review["initial_score"])) + details
         if review.get("personal_coverage") is not None and review["personal"] is not None:
             details += metric(tr("Personal coverage", "評者別の評価範囲"),
                               _number(review["personal_coverage"]) + "%")
@@ -187,16 +193,16 @@ def render_html(data: dict) -> str:
             <div class="panel-head">
               <h3 id="name-{i}">{name}</h3>{status(review)}<dl>{details}</dl>
             </div>
-            <figure>{radar}<ol class="axes">{"".join(axes)}</ol>
-              <figcaption>{tr("Each axis shows the share of available points earned. Gaps mark unassessed criteria.",
-                              "各軸は配点に対する得点の割合です。評価不能の項目は線をつなぎません。")}</figcaption>
-            </figure>
             <div class="reading">
               <h4>D · {tr("Application", "現代への応用")}</h4>
               <p class="finding">{_text(review["finding"])}</p>
               {evidence}{reason}{change}{personal_list}
             </div>
             <div class="source"><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</div>
+            <figure>{radar}<ol class="axes">{"".join(axes)}</ol>
+              <figcaption>{tr("Each axis shows the share of available points earned. Gaps mark unassessed criteria.",
+                              "各軸は配点に対する得点の割合です。評価不能の項目は線をつなぎません。")}</figcaption>
+            </figure>
         </article>''')
 
     comparisons = "".join(
@@ -207,11 +213,14 @@ def render_html(data: dict) -> str:
     impact_titles = tr(("Ease for people", "Ease for AI", "Capacity", "Agency"),
                        ("人間の使いやすさ", "AIの処理しやすさ", "能力の拡張", "本人の判断機会"))
     impact = "".join(note(k, v or tr("Unknown", "未確認"), "h3") for k, v in zip(impact_titles, data["impact"]))
+    next_title = tr("Next steps", "次に試すこと")
+    actions = listing("actions", next_title, "actions", ordered=True)
+    reviewer_title = tr("Reviewers", "評者と根拠")
+    brief_title = tr("Review brief", "レビュー対象")
     notes = "".join((
         listing("agreements", tr("Agreement", "合意点")),
         listing("tensions", tr("Points of tension", "対立点")),
         listing("minority", tr("Minority views", "少数意見")),
-        listing("actions", tr("Recommended actions", "優先する改善案"), "actions", ordered=True),
         comparison,
         section(tr("Human and AI impact", "人間とAIへの影響"),
                 f'<div class="impact">{impact}</div>' if impact else ""),
@@ -222,18 +231,20 @@ def render_html(data: dict) -> str:
     return Template(template).substitute(
         lang=tr("en", "ja"), digest=digest, title=title, group=group,
         subject=_text(data["subject"]), summary=_text(data["summary"]),
+        actions=actions, next_link=f'<a href="#actions">{next_title}</a>' if actions else "",
+        brief_title=brief_title, contents=tr("In this report", "レポート内の移動"),
         notices="".join(f'<p class="notice">{msg}</p>' for msg in notices),
         print_label=tr("Print", "印刷"), overall=overall, counts=counts,
         overall_label=tr("Median common score", "総合点 · 共通点数の中央値"),
         critical=listing("critical", tr("Critical issues", "重大な問題"), "critical"),
-        reviews_label=tr("Reviewer comparison", "評者別レビュー"),
-        guidance=tr("Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.",
-                    "評者名を選ぶと根拠を確認できます。順位は対象の共通点数順です。参考点と採点保留は順位に含めません。"),
+        reviews_label=reviewer_title,
+        guidance=tr("Choose a name to read the finding and its source. Only valid common scores count toward the rank.",
+                    "評者名を選ぶと指摘と出典が読めます。順位は有効な共通点数の順です。"),
         prev_label=tr("Previous reviewer", "前の評者"), next_label=tr("Next reviewer", "次の評者"),
         list_label=tr("List", "一覧へ"),
         reviewer=tr("Reviewer", "評者"), score_header=heading(common, "score", True),
         coverage_header=heading(coverage, "coverage"), status=tr("Status", "判定"),
         rows="".join(rows), panels="".join(panels), notes=notes,
-        disclaimer=tr("AI applied these perspectives to the product. The named people did not evaluate it.",
-                      "評者名は視点の出所を示します。対象の評価はAIによる現代への応用です。"),
+        disclaimer=tr("AI applied ideas from the cited works. The named authors did not review this product.",
+                      "AIが出典の考え方をこの事例に当てはめています。評者本人の発言ではありません。"),
     )
