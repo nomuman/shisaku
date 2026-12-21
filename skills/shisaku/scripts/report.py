@@ -99,8 +99,8 @@ def render_html(data: dict) -> str:
         tag = "ol" if ordered else "ul"
         return section(title, f"<{tag}>{items}</{tag}>", kind) if items else ""
 
-    def note(title, value):
-        return f'<div><h4>{title}</h4><p>{_text(value)}</p></div>' if value else ""
+    def note(title, value, heading="h4"):
+        return f'<div><{heading}>{title}</{heading}><p>{_text(value)}</p></div>' if value else ""
 
     def heading(title, sort_key, desc=False):
         sort = ' aria-sort="descending"' if desc else ""
@@ -196,7 +196,7 @@ def render_html(data: dict) -> str:
               <p class="finding">{_text(review["finding"])}</p>
               {evidence}{reason}{change}{personal_list}
             </div>
-            <aside><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</aside>
+            <div class="source"><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</div>
         </article>''')
 
     comparisons = "".join(
@@ -206,7 +206,7 @@ def render_html(data: dict) -> str:
                          f'<ol class="versions">{comparisons}</ol>' if comparisons else "")
     impact_titles = tr(("Ease for people", "Ease for AI", "Capacity", "Agency"),
                        ("人間の使いやすさ", "AIの処理しやすさ", "能力の拡張", "本人の判断機会"))
-    impact = "".join(note(k, v or tr("Unknown", "未確認")) for k, v in zip(impact_titles, data["impact"]))
+    impact = "".join(note(k, v or tr("Unknown", "未確認"), "h3") for k, v in zip(impact_titles, data["impact"]))
     notes = "".join((
         listing("agreements", tr("Agreement", "合意点")),
         listing("tensions", tr("Points of tension", "対立点")),
@@ -229,6 +229,8 @@ def render_html(data: dict) -> str:
         reviews_label=tr("Reviewer comparison", "評者別レビュー"),
         guidance=tr("Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.",
                     "評者名を選ぶと根拠を確認できます。順位は対象の共通点数順です。参考点と採点保留は順位に含めません。"),
+        prev_label=tr("Previous reviewer", "前の評者"), next_label=tr("Next reviewer", "次の評者"),
+        list_label=tr("List", "一覧へ"),
         reviewer=tr("Reviewer", "評者"), score_header=heading(common, "score", True),
         coverage_header=heading(coverage, "coverage"), status=tr("Status", "判定"),
         rows="".join(rows), panels="".join(panels), notes=notes,

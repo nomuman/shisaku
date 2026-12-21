@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-RfnuNku0IOqrsVrdIzDeCqHXphI1tWzxsYJsYJyMslM='; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-txUKGCGHRQWu0GzPkBZDIA9a8aKwAm+dP/JBgiddU7g='; base-uri 'none'; form-action 'none'">
 <title>What counts as a finished section? · SHISAKU</title>
 <style>
 :root{--ink:#182e2b;--quiet:#566761;--line:#d6dad0;--green:#006855;--red:#a73317;--paper:#fbfaf5}
@@ -22,9 +22,9 @@ h1,h2,h3,.finding,.overall{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN
 h1{font-size:clamp(2.25rem,4.25vw,4.6rem);text-wrap:balance}
 h2{font-size:clamp(1.5rem,2.2vw,2.15rem)}
 h3{font-size:1.55rem}
-h4,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
-h4,dt,.meta{font-weight:600;letter-spacing:.03em}
-h4{margin-bottom:.3rem;color:var(--green)}
+h4,.score-label,.impact h3,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
+h4,.score-label,.impact h3,dt,.meta{font-weight:600;letter-spacing:.03em}
+h4,.score-label,.impact h3{margin-bottom:.3rem;color:var(--green)}
 dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:center}
 .mast,footer,.axes li{justify-content:space-between}
 .mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
@@ -77,11 +77,11 @@ figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 5
 .axes li span:last-child{margin-left:auto;text-align:right;white-space:nowrap;color:var(--quiet)}
 .axes b{color:var(--green)}
 figcaption{grid-column:1/-1}
-.reading,aside{padding-top:22px}
+.reading,.source{padding-top:22px}
 .finding{font-size:1.4rem;line-height:1.45}
-.reading div,aside div{margin-top:1rem}
-aside{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
-aside .muted{margin:.15rem 0 .5rem}
+.reading div,.source div{margin-top:1rem}
+.source{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
+.source .muted{margin:.15rem 0 .5rem}
 .notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
 .actions{color:var(--green)}
 .actions li::marker{font-weight:700}
@@ -92,7 +92,11 @@ aside .muted{margin:.15rem 0 .5rem}
 .versions b{font-size:1.3rem;color:var(--green)}
 .impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
 footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
+#ranking,#panels{scroll-margin-top:1rem}
 @media screen {
+  .interactive .review-nav:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem;margin-bottom:1rem;color:var(--green);font-size:.875rem;font-weight:650}
+  .review-nav button{min-height:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
+  .review-nav button:hover{text-decoration-thickness:2px}
   .interactive .panel:not(.current){display:none}
   .interactive .panel.current{margin:0;padding:0;border:none}
   .interactive tbody tr:has([aria-current]){background:#e0eee7;box-shadow:inset 3px 0 var(--green)}
@@ -133,10 +137,10 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .ranking,.panel-head,h2{margin-bottom:12pt}
   .hero{padding:18pt 0}
   .panel-head{border-top:none}
-  .panel,figure,li,aside,.reading div,.critical,.impact div,tr{break-inside:avoid}
+  .panel,figure,li,.source,.reading div,.critical,.impact div,tr{break-inside:avoid}
   .panel-head,h2,h3,h4{break-after:avoid}
   .radar{max-width:190pt}
-  #print,thead button span,.guidance{display:none}
+  .review-nav,#print,thead button span,.guidance{display:none}
   a{text-decoration:none}
 }
 </style>
@@ -154,12 +158,12 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
 <main>
  <div class="hero">
   <div><h1>What counts as a finished section?</h1><p class="subject">A reading app turns public domain books into five-minute daily sessions. Every 5 minutes the screen automatically advances to the next section and marks the previous one complete. The reader can go back, but cannot change the completion state. The goal is to help new readers develop a sustainable reading habit while understanding the story.</p><p class="summary">Keep the five-minute milestone. Save the reader’s place and let them mark a section read or undo that decision. The open question is whether easier recovery improves story recall enough to justify an extra choice. This review of a fictional brief pairs Spinoza’s question about what the reader can do after an interruption with Descartes’s question about what the timer establishes.</p></div>
-  <div class="score"><div><h4>Median common score</h4><div class="overall">43.6</div></div><dl><div><dt>Valid</dt><dd>2 / 2</dd></div><div><dt>Reference</dt><dd>0</dd></div><div><dt>Held</dt><dd>0</dd></div><div><dt>Range</dt><dd>7.2</dd></div></dl></div>
+  <div class="score"><div><p class="score-label">Median common score</p><div class="overall">43.6</div></div><dl><div><dt>Valid</dt><dd>2 / 2</dd></div><div><dt>Reference</dt><dd>0</dd></div><div><dt>Held</dt><dd>0</dd></div><div><dt>Range</dt><dd>7.2</dd></div></dl></div>
  </div>
  <section class="critical"><h2>Critical issues</h2><ul><li>At five minutes, a reader who still has two paragraphs left gets the same permanent completion mark as someone who finished. Back restores access to those paragraphs, but the reader cannot correct the record.</li></ul></section>
  <div class="matrix">
   <section class="ranking">
-   <h2 id="ranking">Reviewer comparison</h2><p class="guidance">Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.</p>
+   <h2 id="ranking" tabindex="-1">Reviewer comparison</h2><p class="guidance">Select a reviewer to explore the evidence. Rank reflects the product’s common score. Reference and held scores are unranked.</p>
    <table aria-labelledby="ranking">
     <thead><tr><th scope="col">#</th><th scope="col">Reviewer</th><th scope="col" aria-sort="descending"><button data-sort="score" disabled>Common score<span aria-hidden="true"></span></button></th><th scope="col"><button data-sort="coverage" disabled>Coverage<span aria-hidden="true"></span></button></th><th scope="col">Status</th></tr></thead>
     <tbody><tr data-score="47.2" data-coverage="90"
@@ -173,7 +177,13 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
             <td>75%</td><td><span class="status valid">Valid</span></td></tr></tbody>
    </table>
   </section>
-  <div id="panels"><article id="review-0" class="panel" tabindex="-1" aria-labelledby="name-0">
+  <div id="panels">
+   <nav class="review-nav" aria-label="Reviewer comparison" hidden>
+    <button id="prev-review">Previous reviewer</button>
+    <button id="review-list">List</button>
+    <button id="next-review">Next reviewer</button>
+   </nav>
+   <article id="review-0" class="panel" tabindex="-1" aria-labelledby="name-0">
             <div class="panel-head">
               <h3 id="name-0">Descartes</h3><span class="status valid">Valid</span><dl><div><dt>Initial</dt><dd>47.2</dd></div><div><dt>Common score</dt><dd>47.2</dd></div><div><dt>Personal score</dt><dd>18</dd></div><div><dt>Personal coverage</dt><dd>100%</dd></div></dl>
             </div>
@@ -185,7 +195,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
               <p class="finding">The timer can be right about elapsed time while the section record is wrong.</p>
               <div><h4>Observation</h4><p>A reader on the penultimate paragraph at five minutes receives a completed section. The reader can revisit it but cannot defer or reverse that judgment.</p></div><div><h4>Reasoning</h4><p>A short interval can support a routine, though the automatic transition can interrupt reading. The status would be defensible if it referred only to the interval. Applying it to the section bundles two events and commits before the reader can confirm finishing. Navigation offers partial recovery, yet the same error can recur. These limits explain the low scores for evidence, sequence, exceptions and control. The brief offers no comparison for originality. Let readers confirm completion separately, then test next-day recall to assess understanding.</p></div><details><summary>Personal score · Coverage 100%</summary><ol><li>Basis of the claim / 主張の根拠 · <b>5 / 20</b></li><li>Separable difficulties / 困難の分割 · <b>6 / 20</b></li><li>Order of dependencies / 前提と結論の順序 · <b>2 / 20</b></li><li>Coverage of exceptions / 例外の網羅 · <b>5 / 20</b></li><li>Judgment under uncertainty / 不確かな状況での判断 · <b>0 / 20</b></li></ol></details>
             </div>
-            <aside><h4>A · Source</h4><strong><a href="https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me" target="_blank" rel="noopener noreferrer">Méditations métaphysiques / Meditations on First Philosophy / 省察 ↗</a></strong><p class="muted">French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137 · Méditation IV, withholding judgment and accidentally judging truly / 第四省察 判断の保留と偶然に正しい判断</p><p>A lucky true judgment can still misuse the will when the matter is unclear. Withhold assent in that case. / 不明な事柄を偶然正しく判断しても意志の誤用になり得る。その場合は判断を控える。</p><div><h4>Source check</h4><p>An independent checker read the French Fourth Meditation in V. Cousin’s 1824 edition, vol. I, pp. 293–308 (Wikisource revision 1837137). The paragraph beginning “Or, si je m’abstiens” advises withholding judgment when understanding is unclear. Even a true judgment reached by chance can misuse the will. Applying this to a progress record is an analogy.</p></div></aside>
+            <div class="source"><h4>A · Source</h4><strong><a href="https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques/M%C3%A9ditation_quatri%C3%A8me" target="_blank" rel="noopener noreferrer">Méditations métaphysiques / Meditations on First Philosophy / 省察 ↗</a></strong><p class="muted">French version, V. Cousin, Œuvres I (1824), pp. 293–308, Wikisource rev. 1837137 · Méditation IV, withholding judgment and accidentally judging truly / 第四省察 判断の保留と偶然に正しい判断</p><p>A lucky true judgment can still misuse the will when the matter is unclear. Withhold assent in that case. / 不明な事柄を偶然正しく判断しても意志の誤用になり得る。その場合は判断を控える。</p><div><h4>Source check</h4><p>An independent checker read the French Fourth Meditation in V. Cousin’s 1824 edition, vol. I, pp. 293–308 (Wikisource revision 1837137). The paragraph beginning “Or, si je m’abstiens” advises withholding judgment when understanding is unclear. Even a true judgment reached by chance can misuse the will. Applying this to a progress record is an analogy.</p></div></div>
         </article><article id="review-1" class="panel" tabindex="-1" aria-labelledby="name-1">
             <div class="panel-head">
               <h3 id="name-1">Spinoza</h3><span class="status valid">Valid</span><dl><div><dt>Initial</dt><dd>40</dd></div><div><dt>Common score</dt><dd>40</dd></div><div><dt>Personal score</dt><dd>50 · Reference</dd></div><div><dt>Personal coverage</dt><dd>20%</dd></div></dl>
@@ -198,10 +208,11 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
               <p class="finding">After an interruption, a reader may resume beyond an event needed to follow the story.</p>
               <div><h4>Observation</h4><p>Five minutes triggers both a page change and a completion mark, even when the reader is away. Going back leaves the mark unchanged.</p></div><div><h4>Reasoning</h4><p>Ask what produced the result and what the reader can do next. A short session makes daily practice manageable. An unattended section can still receive full credit, which contradicts the section label. Back lets readers recover the text, but the record can remain wrong after every interruption. Readers who use the mark only as a time log might find the extra choice unnecessary. Test whether they can resume and explain the missed event. The only personal criterion scored was recovery of activity. The brief gives no evidence of pressure, originality, motivation or transfer to other situations.</p></div><details><summary>Personal score · Coverage 20%</summary><ol><li>Change in power to act / 活動能力の変化 · <b>10 / 20</b></li><li>Understanding causes / 原因の理解 · <b>— / 20</b></li><li>Action after the cue / 合図を離れた後の能動性 · <b>— / 20</b></li><li>Response to competing affects / 相反する感情への対応 · <b>— / 20</b></li><li>Range of activity / 活動の幅 · <b>— / 20</b></li></ol></details>
             </div>
-            <aside><h4>A · Source</h4><strong><a href="https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum" target="_blank" rel="noopener noreferrer">Ethica / Ethics / エチカ ↗</a></strong><p class="muted">Latin Wikisource, rev. 248481 (transcription) · III, Definitions 1–3 / 第3部定義1–3 / IIId1–3</p><p>Acting requires being an adequate cause. In undergoing something one is only a partial cause. / 結果を自らの本性から説明できれば能動、部分的な原因にとどまれば受動。</p><div><h4>Source check</h4><p>An independent checker read the Latin text of Ethics III, Definitions 1–3, with the preface and Proposition 1 (Wikisource revision 248481). Definition 2 distinguishes acting as an adequate cause from undergoing something of which one is only a partial cause. This is a claim about causation. A button press alone cannot establish agency or understanding.</p></div></aside>
-        </article></div>
+            <div class="source"><h4>A · Source</h4><strong><a href="https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum" target="_blank" rel="noopener noreferrer">Ethica / Ethics / エチカ ↗</a></strong><p class="muted">Latin Wikisource, rev. 248481 (transcription) · III, Definitions 1–3 / 第3部定義1–3 / IIId1–3</p><p>Acting requires being an adequate cause. In undergoing something one is only a partial cause. / 結果を自らの本性から説明できれば能動、部分的な原因にとどまれば受動。</p><div><h4>Source check</h4><p>An independent checker read the Latin text of Ethics III, Definitions 1–3, with the preface and Proposition 1 (Wikisource revision 248481). Definition 2 distinguishes acting as an adequate cause from undergoing something of which one is only a partial cause. This is a claim about causation. A button press alone cannot establish agency or understanding.</p></div></div>
+        </article>
+  </div>
  </div>
- <div class="notes"><section class=""><h2>Agreement</h2><ul><li>Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically.</li></ul></section><section class=""><h2>Points of tension</h2><ul><li>Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.</li><li>The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.</li></ul></section><section class="actions"><h2>Recommended actions</h2><ol><li>At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.</li><li>Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.</li><li>The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines.</li></ol></section><section class=""><h2>Human and AI impact</h2><div class="impact"><div><h4>Ease for people</h4><p>A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.</p></div><div><h4>Ease for AI</h4><p>An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.</p></div><div><h4>Capacity</h4><p>Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.</p></div><div><h4>Agency</h4><p>Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it.</p></div></div></section></div>
+ <div class="notes"><section class=""><h2>Agreement</h2><ul><li>Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically.</li></ul></section><section class=""><h2>Points of tension</h2><ul><li>Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.</li><li>The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.</li></ul></section><section class="actions"><h2>Recommended actions</h2><ol><li>At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.</li><li>Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.</li><li>The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines.</li></ol></section><section class=""><h2>Human and AI impact</h2><div class="impact"><div><h3>Ease for people</h3><p>A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.</p></div><div><h3>Ease for AI</h3><p>An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.</p></div><div><h3>Capacity</h3><p>Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.</p></div><div><h3>Agency</h3><p>Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it.</p></div></div></section></div>
 </main>
 <footer><strong>SHISAKU</strong><span>AI applied these perspectives to the product. The named people did not evaluate it.</span></footer>
 <script>
@@ -214,13 +225,39 @@ function select(link, jump) {
   link.setAttribute("aria-current", "true");
   document.querySelectorAll(".panel").forEach(item => item.classList.toggle("current", item === panel));
   if (jump) {
+    history.replaceState(null, "", link.hash);
     panel.focus({preventScroll: true});
-    const top = panel.getBoundingClientRect().top;
-    if (top < -20 || top > window.innerHeight * .55) panel.scrollIntoView({block:"start"});
+    const container = document.getElementById("panels");
+    const top = container.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * .55) container.scrollIntoView();
   }
 }
-select(links.find(a => a.hash === location.hash) || links[0], false);
-document.documentElement.classList.add("interactive");
+const navigation = document.querySelector(".review-nav");
+function selectFromHash() {
+  const target = links.find(link => link.hash === location.hash);
+  if (target) select(target, false);
+}
+if (links.length) {
+  select(links[0], false);
+  selectFromHash();
+  document.documentElement.classList.add("interactive");
+  window.addEventListener("hashchange", selectFromHash);
+}
+function step(offset) {
+  const ordered = Array.from(body.querySelectorAll("a"));
+  const current = ordered.findIndex(item => item.hasAttribute("aria-current"));
+  select(ordered[(current + offset + ordered.length) % ordered.length], true);
+}
+if (links.length > 1) {
+  navigation.hidden = false;
+  document.getElementById("prev-review").addEventListener("click", () => step(-1));
+  document.getElementById("next-review").addEventListener("click", () => step(1));
+  document.getElementById("review-list").addEventListener("click", () => {
+    const ranking = document.getElementById("ranking");
+    ranking.focus({preventScroll:true});
+    ranking.scrollIntoView();
+  });
+}
 body.addEventListener("click", event => {
   const row = event.target.closest("tr");
   if (!row || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

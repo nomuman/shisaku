@@ -50,6 +50,6 @@ folder=$(mktemp -d out/reading.XXXXXX) &&
   printf '%s\n' "$folder/report.html"
 ```
 
-リポジトリの先頭で実行し、最後に表示されたパスのHTMLを開いてください。実行ごとに `out/` 配下に新しいフォルダを作るので、前の結果も残ります。架空の読書アプリについて同梱の採点結果を再計算し、HTML・Markdown・JSONを生成します。実行済みの点検と今後の検証は[検証記録](docs/validation.md)にまとめました。700問は採点用の問題数であり、正答数を表しません。
+リポジトリの先頭で実行し、最後に表示されたパスのHTMLを開いてください。表を点数順や評価範囲順にすると、「次の評者」もその順に切り替わります。英語の作例では「Next reviewer」です。印刷には全員分が入ります。実行ごとに `out/` 配下に新しいフォルダを作るので、前の結果も残ります。架空の読書アプリについて同梱の採点結果を再計算し、HTML・Markdown・JSONを生成します。実行済みの点検と今後の検証は[検証記録](docs/validation.md)にまとめました。700問は採点用の問題数であり、正答数を表しません。
 
 [出典と利用条件](docs/sources.md) · [評者の追加](skills/shisaku/references/contributing.md) · [MITライセンス](LICENSE)
