@@ -24,16 +24,20 @@ def markdown(data):
         return '—' if n is None else f'{n:.1f}'.removesuffix('.0')
     def add(items):
         lines.extend(['- '+md(x) for x in items])
-    lines=['# SHISAKU · '+md(data['title']),'',md(data['subject']),'',
-        f"**{t('Overall','総合点')} {num(data['score'])} / 100** · {data['valid']}/{data['pool']} "+t('valid','有効'),
-        '',f"{data['operation']} · {data['mode']} · {data['execution']} · {data['rounds']} "+t('rounds','回議論'),
-        '',md(data['summary']),'']
-    if data['score'] is None:
-        lines.append(t('No independent majority. Overall score withheld.','独立した有効採点が過半数に届かないため、総合点は保留。'))
+    grade = f"{num(data['score'])} / 100" if data['score'] is not None else t('Held', '保留')
+    count = f"{data['valid']}/{data['pool']} " + t('valid', '有効')
+    lines = ['# SHISAKU · ' + md(data['title']), '', md(data['summary']), '',
+             f"**{t('Overall', '総合点')} {grade}** · {count}"]
+    if data['execution'] == 'simulation':
+        lines.extend(['', t('Simulated scores are for reference only.', 'シミュレーションの点数は参考点です。')])
+    elif data['score'] is None:
+        lines.extend(['', t('An overall score requires valid scores from a majority of reviewers.',
+                            '選出した評者の過半数から有効な採点を得られなかったため、総合点を保留しました。')])
+
     if data['missing']:
-        lines.append(t('Missing — ','未提出 — ')+', '.join(data['missing']))
-    for k,h in [('critical',t('Critical','重大な問題')),('actions',t('Next tests','次に試すこと')),
-                ('agreements',t('Convergence','合意点')),('tensions',t('Tensions','対立点')),
+        lines.extend(['', t('Missing — ', '未提出 — ') + ', '.join(data['missing'])])
+    for k,h in [('critical',t('Critical','重大な問題')),('actions',t('Next steps','次に試すこと')),
+                ('agreements',t('Where reviewers agree','合意点')),('tensions',t('Where reviewers differ','対立点')),
                 ('minority',t('Minority views','少数意見'))]:
         if data[k]:
             lines.extend(['','## '+h,''])
@@ -44,16 +48,24 @@ def markdown(data):
     if data['comparison']:
         lines.extend(['','## '+t('Paired comparison','共通項目による比較'),''])
         add([f"{v['title']} · {num(v['score'])} / 100 · {v['notes']}" for v in data['comparison']])
-    lines.extend(['','## '+t('Reviewer scores','評者ごとの採点'),'',
-        t('| Reviewer | Initial | Common | Coverage | Distinct | Status |',
-          '| 評者 | 初回 | 共通 | 範囲 | 固有 | 状態 |'),'|---|---:|---:|---:|---:|---|'])
+    headers = t(['Reviewer', 'Common', 'Coverage', 'Personal', 'Status'],
+                ['評者', '共通点数', '評価範囲', '固有点数', '状態'])
+    if data['rounds']:
+        headers.insert(1, t('Initial', '初回'))
+    lines.extend(['', '## ' + t('Reviewer scores', '評者ごとの採点'), '',
+                  '| ' + ' | '.join(headers) + ' |', '|---|' + '---:|' * (len(headers) - 2) + '---|'])
+
     ranked=sorted(data['reviews'],key=lambda r:(r['status']!='valid',-(r['score'] or 0)))
     for r in ranked:
         personal=num(r['personal'])
         if r['personal'] is not None and r['personal_coverage']<70:
             personal+=t(' (reference)','（参考）')
         state={'valid':'有効','held':'保留','reference':'参考'}[r['status']] if ja else r['status']
-        lines.append(f"| {md(r['name'])} | {num(r['initial_score'])} | {num(r['score'])} | {r['coverage']}% | {personal} | {state} |")
+        cells = [md(r['name']), num(r['score']), f"{r['coverage']}%", personal, state]
+        if data['rounds']:
+            cells.insert(1, num(r['initial_score']))
+        lines.append('| ' + ' | '.join(cells) + ' |')
+
     for r in ranked:
         s=r['source']
         lines+=['','### '+md(r['name']),'','**'+md(r['finding'])+'**','',
@@ -66,7 +78,11 @@ def markdown(data):
             add([f"{c['criterion']} · {num(v)} / {c['max']}" for c,v in zip(r['personal_rubric'],r['personal_scores'])])
         if r['change']:
             lines+=['',md(r['change'])]
-    return '\n'.join(lines)+'\n'
+    method = " · ".join(data[k] for k in ("operation", "mode", "execution"))
+    if data["rounds"]:
+        method += t(" · Discussion rounds ", " · 議論の回数 ") + num(data["rounds"])
+    lines.extend(["", "## " + t("What was reviewed", "レビュー対象"), "", md(data["subject"]), "", method])
+    return "\n".join(lines)+"\n"
 
 
 def write_reports(data, out):

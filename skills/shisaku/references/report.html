@@ -30,12 +30,14 @@ dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:cente
 .mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
 .mast{padding:20px 0;border-bottom:2px solid}
 .brand{gap:.75rem;font-weight:800;letter-spacing:.22em}
-.meta{gap:1.2rem}
-#print{font-weight:600;color:var(--green)}
+.meta{margin-top:1rem}
+#print,.contents a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:.92rem;font-weight:600;color:var(--green)}
+#print{padding-inline:.5rem;text-decoration:underline;text-underline-offset:.24em}
+.contents{display:flex;flex-wrap:wrap;gap:0 1.2rem;margin-top:.65rem}
+.overall small{font:500 1rem/1.3 system-ui,sans-serif;color:var(--quiet)}
 #print:disabled{display:none}
 .hero{display:grid;grid-template-columns:2fr minmax(290px,1fr);gap:6%;align-items:center;padding:42px 0}
-.subject{font-size:.95rem;margin:.8rem 0 1.25rem;color:var(--quiet)}
-.summary{font-size:clamp(1.05rem,1.35vw,1.35rem);max-width:65ch}
+.summary{margin-top:1rem;font-size:clamp(1.05rem,1.35vw,1.35rem);max-width:65ch}
 .notice{font-size:.9rem;color:var(--quiet);margin-top:.5rem}
 .score{border-left:1px solid var(--line);padding-left:clamp(20px,4vw,60px)}
 .overall{font-size:clamp(3rem,6vw,5.8rem);color:var(--green);line-height:1.15}
@@ -51,13 +53,14 @@ li+li{margin-top:.6rem}
 table{width:100%;border-collapse:collapse;font-size:.94rem;text-align:right}
 td,th{padding:.75rem .4rem;border-bottom:1px solid var(--line)}
 thead th{font-weight:600}
-thead button{white-space:nowrap;min-height:28px}
+thead button{white-space:nowrap;min-height:44px;min-width:44px}
 thead button:enabled span:after{content:" ↕"}
 [aria-sort=descending] button:enabled span:after{content:" ↓";color:var(--green)}
 [aria-sort=ascending] button:enabled span:after{content:" ↑";color:var(--green)}
 td:first-child,th:first-child{color:var(--quiet);font-size:.75rem;text-align:center}
 th:nth-child(2){text-align:left}
-tbody a{display:block;padding:.25rem 0}
+tbody th{padding-block:0}
+tbody a{display:flex;align-items:center;min-height:44px;padding:.2rem 0}
 .status{font:600 .77rem/1.45 system-ui;white-space:nowrap;color:var(--green)}
 .reference{color:#9a4d0b}
 .held{color:var(--quiet)}
@@ -81,6 +84,7 @@ figcaption{grid-column:1/-1}
 .finding{font-size:1.4rem;line-height:1.45}
 .reading div,.source div{margin-top:1rem}
 .source{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
+.source a{display:inline-block;padding-block:.6rem}
 .source .muted{margin:.15rem 0 .5rem}
 .notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
 .actions{color:var(--green)}
@@ -92,10 +96,10 @@ figcaption{grid-column:1/-1}
 .versions b{font-size:1.3rem;color:var(--green)}
 .impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
 footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
-#ranking,#panels{scroll-margin-top:1rem}
+#ranking,#panels,#actions,#brief{scroll-margin-top:1rem}
 @media screen {
   .interactive .review-nav:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem;margin-bottom:1rem;color:var(--green);font-size:.875rem;font-weight:650}
-  .review-nav button{min-height:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
+  .review-nav button{min-height:44px;min-width:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
   .review-nav button:hover{text-decoration-thickness:2px}
   .interactive .panel:not(.current){display:none}
   .interactive .panel.current{margin:0;padding:0;border:none}
@@ -113,7 +117,6 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .score{padding:18px 0 0;border-top:1px solid var(--line);border-left:none;display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
   .score dl{margin:0}
   dl{gap:.85rem}
-  .meta{gap:.5rem}
 }
 @media(max-width:570px){
   body{font-size:15px}
@@ -121,8 +124,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .radar{max-width:250px}
   .panel-head dl{width:100%;text-align:left;justify-content:space-between;gap:.5rem}
   .panel-head dt{font-size:.75rem}
-  .mast{padding:16px 0}
-  .meta{justify-content:space-between;width:100%}
+  .mast{padding:9px 0}
   td,th{padding:.7rem .22rem}
   table,thead,.status{font-size:.76rem}
   td:first-child,thead th:first-child{display:none}
@@ -140,7 +142,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .panel,figure,li,.source,.reading div,.critical,.impact div,tr{break-inside:avoid}
   .panel-head,h2,h3,h4{break-after:avoid}
   .radar{max-width:190pt}
-  .review-nav,#print,thead button span,.guidance{display:none}
+  .contents,.review-nav,#print,thead button span,.guidance{display:none}
   a{text-decoration:none}
 }
 </style>
@@ -153,14 +155,21 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
    <path d="M16 9L23 16L16 23L9 16Z" fill="#a73317"/>
   </svg>SHISAKU
  </div>
- <div class="meta">$group <button id="print" disabled>$print_label ↗</button></div>
+ <button id="print" disabled>$print_label</button>
 </header>
 <main>
  <div class="hero">
-  <div><h1>$title</h1><p class="subject">$subject</p><p class="summary">$summary</p>$notices</div>
+  <div>
+   <h1>$title</h1>
+   <p class="summary">$summary</p>$notices
+   <nav class="contents" aria-label="$contents">
+    $next_link<a href="#ranking">$reviews_label</a><a href="#brief">$brief_title</a>
+   </nav>
+  </div>
   <div class="score"><div><p class="score-label">$overall_label</p><div class="overall">$overall</div></div><dl>$counts</dl></div>
  </div>
  $critical
+ <div class="notes">$actions</div>
  <div class="matrix">
   <section class="ranking">
    <h2 id="ranking" tabindex="-1">$reviews_label</h2><p class="guidance">$guidance</p>
@@ -178,7 +187,13 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
    $panels
   </div>
  </div>
- <div class="notes">$notes</div>
+ <div class="notes">
+  $notes
+  <section id="brief" tabindex="-1">
+   <h2>$brief_title</h2>
+   <div><p>$subject</p><p class="meta">$group</p></div>
+  </section>
+ </div>
 </main>
 <footer><strong>SHISAKU</strong><span>$disclaimer</span></footer>
 <script>
@@ -220,6 +235,7 @@ if (links.length > 1) {
   document.getElementById("next-review").addEventListener("click", () => step(1));
   document.getElementById("review-list").addEventListener("click", () => {
     const ranking = document.getElementById("ranking");
+    history.replaceState(null, "", "#ranking");
     ranking.focus({preventScroll:true});
     ranking.scrollIntoView();
   });

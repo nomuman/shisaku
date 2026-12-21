@@ -1,29 +1,24 @@
 # SHISAKU · What counts as a finished section?
 
-A reading app turns public domain books into five-minute daily sessions. Every 5 minutes the screen automatically advances to the next section and marks the previous one complete. The reader can go back, but cannot change the completion state. The goal is to help new readers develop a sustainable reading habit while understanding the story.
+Keep the five-minute reminder. Leave the page in place and let readers mark it read or undo that choice. The next day, can they find the first unread paragraph and explain what happens next?
 
 **Overall 43.6 / 100** · 2/2 valid
 
-review · custom · parallel · 0 rounds
-
-Keep the five-minute milestone. Save the reader’s place and let them mark a section read or undo that decision. The open question is whether easier recovery improves story recall enough to justify an extra choice. This review of a fictional brief pairs Spinoza’s question about what the reader can do after an interruption with Descartes’s question about what the timer establishes.
-
-
 ## Critical
 
-- At five minutes, a reader who still has two paragraphs left gets the same permanent completion mark as someone who finished. Back restores access to those paragraphs, but the reader cannot correct the record.
+- Someone with two paragraphs left gets the same permanent “read” mark as someone who finished. Going back leaves the mark in place.
 
-## Next tests
+## Next steps
 
-- At five minutes, show “Five minutes elapsed” and keep the passage in view. Offer “Keep reading” and “Mark section read and continue,” with undo.
-- Randomly assign new readers to the existing or proposed flow. Give both groups the same story and briefly interrupt them just before the five-minute mark. Record the first unread paragraph for each participant.
-- The next day, measure how many readers resume at that paragraph without help and explain how its key event leads to the next. Track voluntary reading days for two weeks. Set a minimum useful gain in advance. Drop the recovery claim if a precise result rules out that gain, and reconsider the change if recall or return declines.
+- When the timer rings, keep the text on screen. Offer “Keep reading” and “Mark as read and continue”. Let readers undo the mark.
+- Give new readers the same story. Randomly assign them to the current or proposed version. Interrupt both groups just before the timer rings and record where each reader stopped.
+- The next day, count who resumes unaided at the right paragraph and can explain how one event leads to the next. Track voluntary reading days for two weeks. Decide in advance what gain would justify the change. Reconsider it if recall or return rates fall.
 
-## Convergence
+## Where reviewers agree
 
-- Both reviews separate elapsed time, the reader’s decision that they finished, and evidence that they understood a story event. The app can record the first automatically.
+- The timer tells us how long the page was open. Only the reader can say they finished. Story recall needs a separate check.
 
-## Tensions
+## Where reviewers differ
 
 - Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.
 - The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.
@@ -37,10 +32,10 @@ Keep the five-minute milestone. Save the reader’s place and let them mark a se
 
 ## Reviewer scores
 
-| Reviewer | Initial | Common | Coverage | Distinct | Status |
-|---|---:|---:|---:|---:|---|
-| Descartes | 47.2 | 47.2 | 90% | 18 | valid |
-| Spinoza | 40 | 40 | 75% | 50 (reference) | valid |
+| Reviewer | Common | Coverage | Personal | Status |
+|---|---:|---:|---:|---|
+| Descartes | 47.2 | 90% | 18 | valid |
+| Spinoza | 40 | 75% | 50 (reference) | valid |
 
 ### Descartes
 
@@ -85,3 +80,9 @@ Personal criteria · 20%
 - Action after the cue / 合図を離れた後の能動性 · — / 20
 - Response to competing affects / 相反する感情への対応 · — / 20
 - Range of activity / 活動の幅 · — / 20
+
+## What was reviewed
+
+In this fictional reading app, the timer advances to the next section every five minutes. The app marks the previous section read, even if the reader goes back. The team wants new readers to return each day and follow the story.
+
+review · custom · parallel
