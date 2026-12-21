@@ -22,9 +22,9 @@ h1,h2,h3,.finding,.overall{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN
 h1{font-size:clamp(2.25rem,4.25vw,4.6rem);text-wrap:balance}
 h2{font-size:clamp(1.5rem,2.2vw,2.15rem)}
 h3{font-size:1.55rem}
-h4,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
-h4,dt,.meta{font-weight:600;letter-spacing:.03em}
-h4{margin-bottom:.3rem;color:var(--green)}
+h4,.score-label,.impact h3,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
+h4,.score-label,.impact h3,dt,.meta{font-weight:600;letter-spacing:.03em}
+h4,.score-label,.impact h3{margin-bottom:.3rem;color:var(--green)}
 dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:center}
 .mast,footer,.axes li{justify-content:space-between}
 .mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
@@ -77,11 +77,11 @@ figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 5
 .axes li span:last-child{margin-left:auto;text-align:right;white-space:nowrap;color:var(--quiet)}
 .axes b{color:var(--green)}
 figcaption{grid-column:1/-1}
-.reading,aside{padding-top:22px}
+.reading,.source{padding-top:22px}
 .finding{font-size:1.4rem;line-height:1.45}
-.reading div,aside div{margin-top:1rem}
-aside{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
-aside .muted{margin:.15rem 0 .5rem}
+.reading div,.source div{margin-top:1rem}
+.source{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
+.source .muted{margin:.15rem 0 .5rem}
 .notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
 .actions{color:var(--green)}
 .actions li::marker{font-weight:700}
@@ -92,7 +92,11 @@ aside .muted{margin:.15rem 0 .5rem}
 .versions b{font-size:1.3rem;color:var(--green)}
 .impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
 footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
+#ranking,#panels{scroll-margin-top:1rem}
 @media screen {
+  .interactive .review-nav:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem;margin-bottom:1rem;color:var(--green);font-size:.875rem;font-weight:650}
+  .review-nav button{min-height:44px;padding:0 .2rem;text-decoration:underline;text-underline-offset:.24em}
+  .review-nav button:hover{text-decoration-thickness:2px}
   .interactive .panel:not(.current){display:none}
   .interactive .panel.current{margin:0;padding:0;border:none}
   .interactive tbody tr:has([aria-current]){background:#e0eee7;box-shadow:inset 3px 0 var(--green)}
@@ -133,10 +137,10 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .ranking,.panel-head,h2{margin-bottom:12pt}
   .hero{padding:18pt 0}
   .panel-head{border-top:none}
-  .panel,figure,li,aside,.reading div,.critical,.impact div,tr{break-inside:avoid}
+  .panel,figure,li,.source,.reading div,.critical,.impact div,tr{break-inside:avoid}
   .panel-head,h2,h3,h4{break-after:avoid}
   .radar{max-width:190pt}
-  #print,thead button span,.guidance{display:none}
+  .review-nav,#print,thead button span,.guidance{display:none}
   a{text-decoration:none}
 }
 </style>
@@ -154,18 +158,25 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
 <main>
  <div class="hero">
   <div><h1>$title</h1><p class="subject">$subject</p><p class="summary">$summary</p>$notices</div>
-  <div class="score"><div><h4>$overall_label</h4><div class="overall">$overall</div></div><dl>$counts</dl></div>
+  <div class="score"><div><p class="score-label">$overall_label</p><div class="overall">$overall</div></div><dl>$counts</dl></div>
  </div>
  $critical
  <div class="matrix">
   <section class="ranking">
-   <h2 id="ranking">$reviews_label</h2><p class="guidance">$guidance</p>
+   <h2 id="ranking" tabindex="-1">$reviews_label</h2><p class="guidance">$guidance</p>
    <table aria-labelledby="ranking">
     <thead><tr><th scope="col">#</th><th scope="col">$reviewer</th>$score_header$coverage_header<th scope="col">$status</th></tr></thead>
     <tbody>$rows</tbody>
    </table>
   </section>
-  <div id="panels">$panels</div>
+  <div id="panels">
+   <nav class="review-nav" aria-label="$reviews_label" hidden>
+    <button id="prev-review">$prev_label</button>
+    <button id="review-list">$list_label</button>
+    <button id="next-review">$next_label</button>
+   </nav>
+   $panels
+  </div>
  </div>
  <div class="notes">$notes</div>
 </main>
@@ -180,13 +191,39 @@ function select(link, jump) {
   link.setAttribute("aria-current", "true");
   document.querySelectorAll(".panel").forEach(item => item.classList.toggle("current", item === panel));
   if (jump) {
+    history.replaceState(null, "", link.hash);
     panel.focus({preventScroll: true});
-    const top = panel.getBoundingClientRect().top;
-    if (top < -20 || top > window.innerHeight * .55) panel.scrollIntoView({block:"start"});
+    const container = document.getElementById("panels");
+    const top = container.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * .55) container.scrollIntoView();
   }
 }
-select(links.find(a => a.hash === location.hash) || links[0], false);
-document.documentElement.classList.add("interactive");
+const navigation = document.querySelector(".review-nav");
+function selectFromHash() {
+  const target = links.find(link => link.hash === location.hash);
+  if (target) select(target, false);
+}
+if (links.length) {
+  select(links[0], false);
+  selectFromHash();
+  document.documentElement.classList.add("interactive");
+  window.addEventListener("hashchange", selectFromHash);
+}
+function step(offset) {
+  const ordered = Array.from(body.querySelectorAll("a"));
+  const current = ordered.findIndex(item => item.hasAttribute("aria-current"));
+  select(ordered[(current + offset + ordered.length) % ordered.length], true);
+}
+if (links.length > 1) {
+  navigation.hidden = false;
+  document.getElementById("prev-review").addEventListener("click", () => step(-1));
+  document.getElementById("next-review").addEventListener("click", () => step(1));
+  document.getElementById("review-list").addEventListener("click", () => {
+    const ranking = document.getElementById("ranking");
+    ranking.focus({preventScroll:true});
+    ranking.scrollIntoView();
+  });
+}
 body.addEventListener("click", event => {
   const row = event.target.closest("tr");
   if (!row || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;

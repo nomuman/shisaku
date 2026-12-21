@@ -33,7 +33,7 @@ folder=$(mktemp -d out/reading.XXXXXX) &&
   printf '%s\n' "$folder/report.html"
 ```
 
-Open the HTML path printed on the last line. Each run creates a new directory under `out/` so the previous files stay intact. The command recomputes scores from saved ballots. A new review requires a host agent.
+Open the HTML path printed on the last line. Sort the table by score or coverage, then use **Next reviewer** to follow that order. Printing includes every reviewer. Each run creates a new directory under `out/` so the previous files stay intact. The command recomputes scores from saved ballots. A new review requires a host agent.
 
 ## Four operations
 

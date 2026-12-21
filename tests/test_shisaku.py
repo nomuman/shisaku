@@ -244,6 +244,15 @@ class Rendering(unittest.TestCase):
             self.assertNotIn(a['title'],markdown(out))
             self.assertIn('100',markdown(out))
 
+    def test_report_navigation_matches_language(self):
+        for lang, label in [('en', 'Next reviewer'), ('ja', '次の評者')]:
+            ballot = example()
+            ballot['lang'] = lang
+            page = render_html(aggregate(ballot))
+            self.assertIn(f'id="next-review">{label}</button>', page)
+            self.assertIn('id="ranking" tabindex="-1"', page)
+            self.assertIn('id="review-list"', page)
+
     def test_files(self):
         with tempfile.TemporaryDirectory() as d:
             out=aggregate(example())
