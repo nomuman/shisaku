@@ -95,10 +95,9 @@ def render_html(data: dict) -> str:
         attrs = f' id="{kind}" class="{kind}" tabindex="-1"' if kind else ""
         return f'<section{attrs}><h2>{title}</h2>{body}</section>' if body else ""
 
-    def listing(key, title, kind="", ordered=False):
+    def listing(key, title, kind=""):
         items = "".join(f"<li>{_text(s)}</li>" for s in data[key])
-        tag = "ol" if ordered else "ul"
-        return section(title, f"<{tag}>{items}</{tag}>", kind) if items else ""
+        return section(title, f"<ul>{items}</ul>", kind) if items else ""
 
     def note(title, value, heading="h4"):
         return f'<div><{heading}>{title}</{heading}><p>{_text(value)}</p></div>' if value else ""
@@ -182,7 +181,7 @@ def render_html(data: dict) -> str:
         if review['status'] != 'held' and review.get('personal_rubric'):
             body = ''.join(f'<li>{_text(c["criterion"])} · <b>{_number(x)} / {c["max"]}</b></li>'
                            for c,x in zip(review['personal_rubric'],review['personal_scores']))
-            personal_list = f'<details><summary>{personal} · {coverage} {review["personal_coverage"]}%</summary><ol>{body}</ol></details>'
+            personal_list = f'<div><h4>{personal}</h4><ol>{body}</ol></div>'
         evidence = note(tr("Observation", "対象の観察"), review["evidence"])
         reason = note(tr("Reasoning", "判断の理由"), review["reason"])
         change = note(tr("Reassessment", "再採点の理由"), review["change"])
@@ -196,13 +195,16 @@ def render_html(data: dict) -> str:
             <div class="reading">
               <h4>D · {tr("Application", "現代への応用")}</h4>
               <p class="finding">{_text(review["finding"])}</p>
-              {evidence}{reason}{change}{personal_list}
             </div>
-            <div class="source"><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</div>
-            <figure>{radar}<ol class="axes">{"".join(axes)}</ol>
-              <figcaption>{tr("Each axis shows the share of available points earned. Gaps mark unassessed criteria.",
-                              "各軸は配点に対する得点の割合です。評価不能の項目は線をつなぎません。")}</figcaption>
-            </figure>
+            <details open>
+              <summary>{tr("Evidence and scores", "根拠と採点の内訳")}</summary>
+              <div class="evidence">{evidence}{reason}{change}{personal_list}</div>
+              <div class="source"><h4>{kind} · {tr("Source", "出典")}</h4>{_citation(source)}{check}</div>
+              <figure>{radar}<ol class="axes">{"".join(axes)}</ol>
+                <figcaption>{tr("Each axis shows points earned as a share of its maximum. Gaps mark unassessed criteria.",
+                                "各軸は配点に対する得点の割合です。空白は評価不能です。")}</figcaption>
+              </figure>
+            </details>
         </article>''')
 
     comparisons = "".join(
@@ -214,37 +216,49 @@ def render_html(data: dict) -> str:
                        ("人間の使いやすさ", "AIの処理しやすさ", "能力の拡張", "本人の判断機会"))
     impact = "".join(note(k, v or tr("Unknown", "未確認"), "h3") for k, v in zip(impact_titles, data["impact"]))
     next_title = tr("Next steps", "次に試すこと")
-    actions = listing("actions", next_title, "actions", ordered=True)
+    actions = ""
+    if data["actions"]:
+        first, *rest = data["actions"]
+        steps = f"<ol><li>{_text(first)}</li></ol>"
+        if rest:
+            caption = tr(f"More steps ({len(rest)})", f"残りの手順（{len(rest)}件）")
+            items = "".join(f"<li>{_text(item)}</li>" for item in rest)
+            steps += f'<details open><summary>{caption}</summary><ol start="2">{items}</ol></details>'
+        actions = section(next_title, f"<div>{steps}</div>", "actions")
     reviewer_title = tr("Reviewers", "評者と根拠")
     brief_title = tr("Review brief", "レビュー対象")
-    notes = "".join((
+    discussion = "".join((
         listing("agreements", tr("Agreement", "合意点")),
         listing("tensions", tr("Points of tension", "対立点")),
         listing("minority", tr("Minority views", "少数意見")),
-        comparison,
-        section(tr("Human and AI impact", "人間とAIへの影響"),
-                f'<div class="impact">{impact}</div>' if impact else ""),
     ))
+    notes = comparison
+    if discussion:
+        title_discussion = tr("Discussion", "評者ごとの意見の違い")
+        notes += f'<details open><summary>{title_discussion}</summary>{discussion}</details>'
+    if impact:
+        title_impact = tr("Human and AI impact", "人間とAIへの影響")
+        notes += (f'<details open><summary>{title_impact}</summary>'
+                  f'<div class="impact">{impact}</div></details>')
     template = (Path(__file__).resolve().parents[1] / "references" / "report.html").read_text(encoding="utf-8")
     script = template.split("<script>", 1)[1].split("</script>", 1)[0]
     digest = b64encode(sha256(script.encode("utf-8")).digest()).decode("ascii")
     return Template(template).substitute(
         lang=tr("en", "ja"), digest=digest, title=title, group=group,
         subject=_text(data["subject"]), summary=_text(data["summary"]),
-        actions=actions, next_link=f'<a href="#actions">{next_title}</a>' if actions else "",
+        actions=actions, next_link=f'<a id="steps-link" href="#actions">{next_title}</a>' if actions else "",
         brief_title=brief_title, contents=tr("In this report", "レポート内の移動"),
         notices="".join(f'<p class="notice">{msg}</p>' for msg in notices),
         print_label=tr("Print", "印刷"), overall=overall, counts=counts,
         overall_label=tr("Median common score", "総合点 · 共通点数の中央値"),
         critical=listing("critical", tr("Critical issues", "重大な問題"), "critical"),
         reviews_label=reviewer_title,
-        guidance=tr("Choose a name to read the finding and its source. Only valid common scores count toward the rank.",
-                    "評者名を選ぶと指摘と出典が読めます。順位は有効な共通点数の順です。"),
+        guidance=tr("Only valid common scores count toward rank.", "順位は有効な共通点数の順です。"),
         prev_label=tr("Previous reviewer", "前の評者"), next_label=tr("Next reviewer", "次の評者"),
         list_label=tr("List", "一覧へ"),
         reviewer=tr("Reviewer", "評者"), score_header=heading(common, "score", True),
         coverage_header=heading(coverage, "coverage"), status=tr("Status", "判定"),
         rows="".join(rows), panels="".join(panels), notes=notes,
-        disclaimer=tr("AI applied ideas from the cited works. The named authors did not review this product.",
-                      "AIが出典の考え方をこの事例に当てはめています。評者本人の発言ではありません。"),
+        disclaimer=tr("AI wrote these reviews using the cited works. The authors did not participate.",
+                      "AIが原典をもとに作成しました。著者本人は参加していません。"),
     )

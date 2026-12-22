@@ -268,6 +268,31 @@ class Rendering(unittest.TestCase):
         ballot["actions"] = []
         self.assertNotIn('href="#actions"', render_html(aggregate(ballot)))
 
+    def test_next_steps_show_the_first_action_and_keep_the_order_of_the_rest(self):
+        ballot = example()
+        ballot["actions"] = ["Ask a reader", "Log the result", "Compare & report"]
+        page = render_html(aggregate(ballot))
+        steps = page.split('id="actions"', 1)[1].split("</section>", 1)[0]
+        self.assertLess(steps.index("Ask a reader"), steps.index("<details"))
+        self.assertIn('<ol start="2"><li>Log the result</li><li>Compare &amp; report</li></ol>', steps)
+        ballot["actions"] = ["Test one change"]
+        steps = render_html(aggregate(ballot)).split('id="actions"', 1)[1].split("</section>", 1)[0]
+        self.assertNotIn("<details", steps)
+
+    def test_report_keeps_the_finding_visible_before_the_supporting_detail(self):
+        for lang, heading in [('en', 'Evidence and scores'), ('ja', '根拠と採点の内訳')]:
+            ballot = example()
+            ballot['lang'] = lang
+            ballot['reviews'][0].update(finding='Visible finding', evidence='Observed behavior')
+            page = render_html(aggregate(ballot))
+            review = page.split("Visible finding", 1)[1].split("</article>", 1)[0]
+            self.assertIn(f"<summary>{heading}</summary>", review)
+            details = review.split("</summary>", 1)[1].split("</details>", 1)[0]
+            self.assertIn("Observed behavior", details)
+            self.assertIn('class="source"', details)
+            self.assertIn('<figure>', details)
+            self.assertIn('class="axes"', details)
+
     def test_simulated_review_labels_withheld_and_reference_scores(self):
         ballot = example()
         ballot["execution"] = "simulation"

@@ -22,12 +22,12 @@ h1,h2,h3,.finding,.overall{font-family:Georgia,"Yu Mincho","Hiragino Mincho ProN
 h1{font-size:clamp(2.25rem,4.25vw,4.6rem);text-wrap:balance}
 h2{font-size:clamp(1.5rem,2.2vw,2.15rem)}
 h3{font-size:1.55rem}
-h4,.score-label,.impact h3,dt,.meta,figcaption,.muted,footer,thead{font-size:.8rem;color:var(--quiet)}
+h4,.score-label,.impact h3,dt,.meta,figcaption,.muted,thead{font-size:.8rem;color:var(--quiet)}
 h4,.score-label,.impact h3,dt,.meta{font-weight:600;letter-spacing:.03em}
 h4,.score-label,.impact h3{margin-bottom:.3rem;color:var(--green)}
-dl,.mast,.brand,.meta,.panel-head,footer,.axes li{display:flex;align-items:center}
-.mast,footer,.axes li{justify-content:space-between}
-.mast,.meta,.panel-head,footer{flex-wrap:wrap;gap:.8rem}
+dl,.mast,.brand,.meta,.panel-head,.axes li{display:flex;align-items:center}
+.mast,.axes li{justify-content:space-between}
+.mast,.meta,.panel-head{flex-wrap:wrap;gap:.8rem}
 .mast{padding:20px 0;border-bottom:2px solid}
 .brand{gap:.75rem;font-weight:800;letter-spacing:.22em}
 .meta{margin-top:1rem}
@@ -82,20 +82,25 @@ figure{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 5
 figcaption{grid-column:1/-1}
 .reading,.source{padding-top:22px}
 .finding{font-size:1.4rem;line-height:1.45}
-.reading div,.source div{margin-top:1rem}
+.evidence div,.source div{margin-top:1rem}
 .source{border-top:1px solid var(--line);margin-top:20px;font-size:.94rem}
 .source a{display:inline-block;padding-block:.6rem}
 .source .muted{margin:.15rem 0 .5rem}
 .notes section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4%;padding:26px 0;border-top:1px solid var(--line)}
 .actions{color:var(--green)}
+.actions details{border-top:none}
+.actions summary{padding:.8rem 0 .25rem;min-height:44px;font-size:.94rem}
 .actions li::marker{font-weight:700}
 .versions{padding:0;list-style:none}
 .versions li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.5rem}
 .versions li+li{border-top:1px solid var(--line);padding-top:1rem;margin-top:1rem}
 .versions p{grid-column:1/-1}
 .versions b{font-size:1.3rem;color:var(--green)}
-.impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}
-footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
+.impact{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;padding-bottom:1.5rem}
+details{border-top:1px solid var(--line)}
+.panel details{margin-top:1.25rem}
+summary{color:var(--green);font-size:1rem;font-weight:650;cursor:pointer;padding:1rem 0}
+summary:hover{color:var(--red)}
 #ranking,#panels,#actions,#brief{scroll-margin-top:1rem}
 @media screen {
   .interactive .review-nav:not([hidden]){display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.35rem;margin-bottom:1rem;color:var(--green);font-size:.875rem;font-weight:650}
@@ -139,10 +144,17 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   .ranking,.panel-head,h2{margin-bottom:12pt}
   .hero{padding:18pt 0}
   .panel-head{border-top:none}
-  .panel,figure,li,.source,.reading div,.critical,.impact div,tr{break-inside:avoid}
+  figure,li,.source,.evidence div,.critical,.impact div,tr{break-inside:avoid}
+  .panel+.panel{break-before:page;padding-top:0;border:none}
+  .notes section,.notes>details,.actions li{break-inside:avoid}
+  .notes section{padding:14pt 0}
+  .actions summary{display:none}
+  .actions ol+details{margin-top:.5rem}
+  .notes details summary{break-after:avoid}
+  summary{break-after:avoid;display:block;padding:8pt 0}
   .panel-head,h2,h3,h4{break-after:avoid}
   .radar{max-width:190pt}
-  .contents,.review-nav,#print,thead button span,.guidance{display:none}
+  .contents,.review-nav,#print,thead button span,.guidance span{display:none}
   a{text-decoration:none}
 }
 </style>
@@ -172,7 +184,7 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
  <div class="notes">$actions</div>
  <div class="matrix">
   <section class="ranking">
-   <h2 id="ranking" tabindex="-1">$reviews_label</h2><p class="guidance">$guidance</p>
+   <h2 id="ranking" tabindex="-1">$reviews_label</h2><p class="guidance">$disclaimer <span>$guidance</span></p>
    <table aria-labelledby="ranking">
     <thead><tr><th scope="col">#</th><th scope="col">$reviewer</th>$score_header$coverage_header<th scope="col">$status</th></tr></thead>
     <tbody>$rows</tbody>
@@ -195,9 +207,28 @@ footer{padding:20px 0 40px;border-top:1px solid var(--ink)}
   </section>
  </div>
 </main>
-<footer><strong>SHISAKU</strong><span>$disclaimer</span></footer>
 <script>
 "use strict";
+const sections = Array.from(document.querySelectorAll("details"));
+sections.forEach(section => section.open = false);
+const moreSteps = document.querySelector("#actions details");
+if (moreSteps) {
+  if (location.hash === "#actions") moreSteps.open = true;
+  document.getElementById("steps-link").addEventListener("click", () => moreSteps.open = true);
+}
+const expandedForPrint = new Set();
+window.addEventListener("beforeprint", () => {
+  for (const section of sections) {
+    if (!section.open) {
+      expandedForPrint.add(section);
+      section.open = true;
+    }
+  }
+});
+window.addEventListener("afterprint", () => {
+  expandedForPrint.forEach(section => section.open = false);
+  expandedForPrint.clear();
+});
 const body = document.querySelector("tbody");
 const links = Array.from(body.querySelectorAll("a"));
 function select(link, jump) {

@@ -1,34 +1,34 @@
-# SHISAKU · What counts as a finished section?
+# SHISAKU · Did the reader finish?
 
-Keep the five-minute reminder. Leave the page in place and let readers mark it read or undo that choice. The next day, can they find the first unread paragraph and explain what happens next?
+Keep the five-minute reminder. Let the reader decide when to turn the page.
 
 **Overall 43.6 / 100** · 2/2 valid
 
 ## Critical
 
-- Someone with two paragraphs left gets the same permanent “read” mark as someone who finished. Going back leaves the mark in place.
+- The timer marks a section as read, even with two paragraphs left. Going back keeps the mark.
 
 ## Next steps
 
-- When the timer rings, keep the text on screen. Offer “Keep reading” and “Mark as read and continue”. Let readers undo the mark.
-- Give new readers the same story. Randomly assign them to the current or proposed version. Interrupt both groups just before the timer rings and record where each reader stopped.
-- The next day, count who resumes unaided at the right paragraph and can explain how one event leads to the next. Track voluntary reading days for two weeks. Decide in advance what gain would justify the change. Reconsider it if recall or return rates fall.
+- Offer “Keep reading” and “Mark as read”. Let readers undo the mark.
+- Randomly assign new readers to each version. Interrupt them before the timer rings and note the last paragraph they read.
+- Test where they resume and what they remember the next day. Track voluntary reading days for two weeks. Set targets in advance and reconsider if recall or returns fall.
 
 ## Where reviewers agree
 
-- The timer tells us how long the page was open. Only the reader can say they finished. Story recall needs a separate check.
+- Elapsed time, finishing a section and remembering the story need separate checks.
 
 ## Where reviewers differ
 
-- Automatic advance saves a decision for readers who like a fixed pace. A reader interrupted mid-scene may need that decision to keep their place.
-- The Descartes review weighs a short commitment against the forced interruption. The Spinoza review leaves well-being open until readers describe their experience.
+- Automatic paging suits a steady pace. It can lose an interrupted reader’s place.
+- The Descartes review weighs a short commitment against a forced interruption. The Spinoza review asks how readers experienced the break.
 
 ## Human and AI impact
 
-- Human ease — A short daily session gives readers a clear time commitment. Finding the right line again may require backtracking.
-- AI ease — An automated assistant could record elapsed time reliably. A completion mark alone would be a weak basis for skipping ahead or summarizing what a reader knows. The brief describes no AI feature.
-- Capacity — Following plot events across a break is the ability to test. The brief supplies no reader outcomes or evidence of lasting habit formation.
-- Agency — Readers can revisit the text. They currently have no control over the final status of a section. The proposed design gives them the decision and a way to reverse it.
+- Human ease — A daily session has a clear endpoint. Returning to a specific line may take work.
+- AI ease — An assistant could log time. Using a read mark to infer knowledge would be unreliable. This app has no stated AI feature.
+- Capacity — Can readers follow the plot across a break? No recall or habit data is available.
+- Agency — Readers can already go back. The proposed change lets them correct the read mark.
 
 ## Reviewer scores
 
@@ -83,6 +83,6 @@ Personal criteria · 20%
 
 ## What was reviewed
 
-In this fictional reading app, the timer advances to the next section every five minutes. The app marks the previous section read, even if the reader goes back. The team wants new readers to return each day and follow the story.
+A fictional reading app turns the page every five minutes. The team wants new readers to come back daily and follow the plot.
 
 review · custom · parallel
