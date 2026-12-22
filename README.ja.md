@@ -50,7 +50,7 @@ folder=$(mktemp -d out/reading.XXXXXX) &&
   printf '%s\n' "$folder/report.html"
 ```
 
-最後に表示されたパスのHTMLを開きます。手元の[作例](examples/reading/out/report.html)をそのまま開いても読めます。英語の作例では「Next steps」で検証の手順へ、「Reviewers」で指摘と出典へ移ります。表を並べ替えると「Next reviewer」もその順に切り替わります。印刷には全員分が入ります。
+表示されたパスのHTMLか、手元の[作例](examples/reading/out/report.html)を開きます。英語の作例は「Reviewers」で指摘へ、「Evidence and scores」で出典と採点の内訳へ進みます。表の並び替えは評者の切り替え順にも反映されます。印刷には全員分の根拠が入ります。
 
 計算結果は毎回 `out/` の別フォルダに保存します。[検証記録](docs/validation.md)には、実行済みの点検と今後の検証を分けて記載しています。700問は用意した問題の数です。
 

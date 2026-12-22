@@ -35,7 +35,7 @@ folder=$(mktemp -d out/reading.XXXXXX) &&
   printf '%s\n' "$folder/report.html"
 ```
 
-The last line gives the new report’s path. **Next steps** opens the experiment. **Reviewers** takes you to the findings and sources. Sort by score or coverage to change the order of **Next reviewer**. Printing includes every review. A fresh review requires a host agent.
+Open the HTML path printed by the command. Choose **Reviewers** for the findings and **Evidence and scores** for sources and the scoring breakdown. Sorting the table changes the reading order. Printing includes every review and its evidence. A fresh review requires a host agent.
 
 ## Four operations
 
