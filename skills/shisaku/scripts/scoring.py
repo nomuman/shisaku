@@ -1,6 +1,7 @@
 """Pure scoring functions. Verification records are attestations by independent agents."""
 import math
 import statistics
+from fractions import Fraction
 from catalog import CORE, NAMES, roster, rows, sources, require
 
 WEIGHTS = [20,15,15,15,15,10,10]
@@ -189,7 +190,7 @@ def stress(raw):
         if len(marks) < 2:
             continue
         lo, hi = min(marks.values()), max(marks.values())
-        gap = (hi - lo) / maximum
+        gap = (Fraction(str(hi)) - Fraction(str(lo))) / maximum
         if gap <= 0 or gap < widest:
             continue
         if gap > widest:

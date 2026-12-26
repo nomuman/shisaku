@@ -330,6 +330,14 @@ class Rendering(unittest.TestCase):
 
 
 class StressTest(unittest.TestCase):
+    def test_stress_keeps_equal_relative_gaps_with_fractional_marks(self):
+        from scoring import stress
+        raw = example()
+        for review in raw["reviews"]:
+            review["scores"] = [1, 3, 0, 0, 0, 0, 0]
+        raw["reviews"][1]["scores"][:2] = [1.2, 3.15]
+        self.assertEqual([item["axis"] for item in stress(raw)["widest"]], ["本質的価値", "一貫性"])
+
     def test_stress_uses_the_original_quorum_and_critical_blockers(self):
         from scoring import stress
         raw = example()
