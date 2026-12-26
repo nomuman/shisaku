@@ -4,6 +4,8 @@ Keep the five-minute reminder. Let the reader decide when to turn the page.
 
 **Overall 43.6 / 100** · 2/2 valid
 
+No majority of valid marks in this review for Originality 0/2 · Well-being 1/2. Check the evidence before relying on these criteria.
+
 ## Critical
 
 - The timer marks a section as read, even with two paragraphs left. Going back keeps the mark.

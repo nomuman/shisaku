@@ -18,6 +18,18 @@ def _number(value) -> str:
     return "—" if value is None else _text(f"{value:.1f}".removesuffix(".0"))
 
 
+def coverage_notice(data: dict, paired=False) -> str:
+    gaps = data.get("paired_gaps" if paired else "coverage_gaps")
+    if not gaps:
+        return ""
+    counts = " · ".join(f"{g['axis']} {g['assessed']}/{data['pool']}" for g in gaps)
+    if data["lang"] == "ja":
+        scope = "両案の共通項目" if paired else "今回の採点"
+        return f"{scope}で有効な評価が過半数に届かなかった観点　{counts}。この観点で判断する前に、根拠を確かめてください。"
+    scope = "on both versions" if paired else "in this review"
+    return f"No majority of valid marks {scope} for {counts}. Check the evidence before relying on these criteria."
+
+
 def comparison_notice(data: dict) -> str:
     if not data["comparison"] or data["comparison"][0]["score"] is not None:
         return ""
@@ -148,6 +160,8 @@ def render_html(data: dict) -> str:
     if data["score"] is None:
         notices.append(tr("A majority of the panel must have valid scores for an overall score.",
                           "有効な共通点数が選出した評者の過半数に届かないため、総合点は保留です。"))
+    if coverage_notice(data):
+        notices.append(_text(coverage_notice(data)))
     if data["execution"] == "simulation":
         notices.append(tr("Simulated reviews yield reference scores only.",
                           "シミュレーションの点数は参考点として扱います。"))
@@ -225,7 +239,7 @@ def render_html(data: dict) -> str:
         f'<li><h3>{_text(c["title"])}</h3><b>{_number(c["score"]) if c["score"] is not None else label("held")}</b>'
         f'<p>{_text(c["notes"])}</p></li>' for c in data["comparison"])
     versions = f'<ol class="versions">{comparisons}</ol>' if comparisons else ""
-    notice = comparison_notice(data)
+    notice = comparison_notice(data) or coverage_notice(data, paired=True)
     if notice:
         versions = f'<div><p>{_text(notice)}</p>{versions}</div>'
     comparison = section(tr("Paired comparison", "変更前後・案の比較"), versions)

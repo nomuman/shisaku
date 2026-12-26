@@ -18,6 +18,12 @@ Try this from the repository root with Python 3.10+. In the reading example, los
 
 Use your own raw ballots to check whether the decision depends on one voice. Each `without` row withholds one valid vote, keeping the original panel size and critical issues. A null score means no majority. `target_met` uses the unrounded median. `widest` compares the spread as a fraction of each axis maximum, ignoring unobserved marks. Without a majority, both lists stay empty. The command writes no files. Keep every vote in the actual decision.
 
+### A perfect median can still hide an unexamined question
+
+In the reading example, `coverage_gaps` shows zero valid marks for Originality and one for Well-being. What would readers gain over an ordinary bookmark? Compare the two before claiming novelty.
+
+`assessed` counts valid marks including zero. `needed` tells you how many more assessments would cover a majority of the original panel. In comparisons, `paired_gaps` checks only qualifying pairs that assessed the criterion on both versions. A null list indicates no quorum. An empty list means every criterion had majority coverage. Coverage says nothing about agreement. Scores and verdicts stay unchanged.
+
 ## Try it
 
 Install SHISAKU in an agent environment with skills and subagents.

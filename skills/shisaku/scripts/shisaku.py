@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 from catalog import CORE, NAMES, dump, load, require, roster, rows, search, validate
-from report import comparison_notice, render_html
+from report import comparison_notice, coverage_notice, render_html
 from scoring import MODES, OPS, aggregate, compare, draft, stress
 
 
@@ -35,6 +35,8 @@ def markdown(data):
         lines.extend(['', t('An overall score requires valid scores from a majority of reviewers.',
                             '選出した評者の過半数から有効な採点を得られなかったため、総合点を保留しました。')])
 
+    if coverage_notice(data):
+        lines.extend(["", md(coverage_notice(data))])
     if data['missing']:
         lines.extend(['', t('Missing — ', '未提出 — ') + ', '.join(data['missing'])])
     for k,h in [('critical',t('Critical','重大な問題')),('actions',t('Next steps','次に試すこと')),
@@ -48,7 +50,7 @@ def markdown(data):
         ['人間の使いやすさ','AIの処理しやすさ','能力の拡張','判断の機会']),data['impact'])])
     if data['comparison']:
         lines.extend(['','## '+t('Paired comparison','共通項目による比較'),''])
-        notice = comparison_notice(data)
+        notice = comparison_notice(data) or coverage_notice(data, paired=True)
         if notice:
             lines.extend([notice, ''])
         for version in data['comparison']:
@@ -120,7 +122,7 @@ def main():
     d.add_argument('--lang',default='ja',choices=['en','ja'])
     d.add_argument('--mode',default='custom',choices=MODES)
     d.add_argument('--operation',default='review',choices=OPS)
-    probe = h.add_parser('stress', help='Test missing votes and reveal the widest disagreement')
+    probe = h.add_parser('stress', help='Test missing votes, coverage gaps and the widest disagreement')
     probe.add_argument('ballots', help='Raw ballots from one review')
     r=h.add_parser('report')
     r.add_argument('ballots')

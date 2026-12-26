@@ -31,7 +31,7 @@ For each reviewer, request the observable evidence, a specific critique, the pri
 
 ## Challenge the result
 
-When a choice hinges on the score, run `python3 -B scripts/shisaku.py stress ballots.json` on one original ballot file at a time. Check which withheld votes would change the decision or leave no majority. Use the widest relative split to locate two opposing observations. Ask what one user action could distinguish them. If the reviewers differ only in degree, say so. Retain all votes and critical issues in the report. Never use this probe to select a more favorable panel.
+When a choice hinges on the score, run `python3 -B scripts/shisaku.py stress ballots.json` on one original ballot file at a time. Check which withheld votes would change the decision or leave no majority. Check `coverage_gaps` and, when comparing versions, `paired_gaps`. For a thinly covered criterion that matters to the decision, ask which observation is missing. Use the widest relative split to locate two opposing observations. Ask what one user action could distinguish them. If the reviewers differ only in degree, say so. Retain all votes and critical issues in the report. Never use this probe to select a more favorable panel.
 
 ## Deliver
 

@@ -211,5 +211,17 @@
   "missing": [],
   "spread": 7.2222,
   "target_met": false,
-  "comparison": []
+  "comparison": [],
+  "coverage_gaps": [
+    {
+      "axis": "Originality",
+      "assessed": 0,
+      "needed": 2
+    },
+    {
+      "axis": "Well-being",
+      "assessed": 1,
+      "needed": 1
+    }
+  ]
 }
