@@ -9,6 +9,7 @@ import sys
 from pathlib import Path
 
 from catalog import CORE, NAMES, dump, load, require, roster, rows, search, validate
+from report import comparison_notice, render_html
 from scoring import MODES, OPS, aggregate, compare, draft
 
 
@@ -47,7 +48,13 @@ def markdown(data):
         ['人間の使いやすさ','AIの処理しやすさ','能力の拡張','判断の機会']),data['impact'])])
     if data['comparison']:
         lines.extend(['','## '+t('Paired comparison','共通項目による比較'),''])
-        add([f"{v['title']} · {num(v['score'])} / 100 · {v['notes']}" for v in data['comparison']])
+        notice = comparison_notice(data)
+        if notice:
+            lines.extend([notice, ''])
+        for version in data['comparison']:
+            score = version['score']
+            grade = f'{num(score)} / 100' if score is not None else t('Held', '保留')
+            add([f"{version['title']} · {grade} · {version['notes']}"])
     headers = t(['Reviewer', 'Common', 'Coverage', 'Personal', 'Status'],
                 ['評者', '共通点数', '評価範囲', '固有点数', '状態'])
     if data['rounds']:
@@ -86,7 +93,6 @@ def markdown(data):
 
 
 def write_reports(data, out):
-    from report import render_html
     pages={'report.json':dump(data)+'\n','report.md':markdown(data),'report.html':render_html(data)}
     out=Path(out)
     out.mkdir(mode=0o700,parents=True,exist_ok=True)

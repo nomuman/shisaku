@@ -18,6 +18,20 @@ def _number(value) -> str:
     return "—" if value is None else _text(f"{value:.1f}".removesuffix(".0"))
 
 
+def comparison_notice(data: dict) -> str:
+    if not data["comparison"] or data["comparison"][0]["score"] is not None:
+        return ""
+    total = data["pool"]
+    matched = len(data["pairs"])
+    needed = total // 2 + 1
+    if data["lang"] == "ja":
+        return (f"比較は保留です。両案で採点が有効で、共通する評価項目が配点の70%以上ある評者は"
+                f"{total}人中{matched}人です。比較には{needed}人以上必要です。")
+    return (f"Comparison held. {matched} of {total} reviewer{'s' if total != 1 else ''} "
+            f"gave valid scores on both versions with at least 70% of the weight in common. "
+            f"At least {needed} must qualify.")
+
+
 def _citation(source: dict) -> str:
     """Untrusted links become plain text unless they are absolute web URLs."""
     title = _text(source["work"])
@@ -210,8 +224,11 @@ def render_html(data: dict) -> str:
     comparisons = "".join(
         f'<li><h3>{_text(c["title"])}</h3><b>{_number(c["score"]) if c["score"] is not None else label("held")}</b>'
         f'<p>{_text(c["notes"])}</p></li>' for c in data["comparison"])
-    comparison = section(tr("Paired comparison", "変更前後・案の比較"),
-                         f'<ol class="versions">{comparisons}</ol>' if comparisons else "")
+    versions = f'<ol class="versions">{comparisons}</ol>' if comparisons else ""
+    notice = comparison_notice(data)
+    if notice:
+        versions = f'<div><p>{_text(notice)}</p>{versions}</div>'
+    comparison = section(tr("Paired comparison", "変更前後・案の比較"), versions)
     impact_titles = tr(("Ease for people", "Ease for AI", "Capacity", "Agency"),
                        ("人間の使いやすさ", "AIの処理しやすさ", "能力の拡張", "本人の判断機会"))
     impact = "".join(note(k, v or tr("Unknown", "未確認"), "h3") for k, v in zip(impact_titles, data["impact"]))
