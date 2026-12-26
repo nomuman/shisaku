@@ -8,6 +8,16 @@ The timer rings with two paragraphs left. Going back reopens the page, but the a
 
 SHISAKU uses ideas from philosophers and artists to examine product decisions. Reviewers cite specific sources, question each other's conclusions and suggest an experiment. The offline tools turn their ballots into [HTML](examples/reading/out/report.html), [Markdown](examples/reading/out/report.md) and [JSON](examples/reading/out/report.json).
 
+## What if one reviewer had missed the meeting?
+
+```sh
+python3 -B skills/shisaku/scripts/shisaku.py stress examples/reading/ballots.json
+```
+
+Try this from the repository root with Python 3.10+. In the reading example, losing either ballot leaves no majority. The widest split is **Coherence**, 0 vs 4 out of 15. Interrupt a reader with two paragraphs left. Ask what the app recorded and what they believe it recorded. The mismatch gives both reviewers something to test.
+
+Use your own raw ballots to check whether the decision depends on one voice. Each `without` row withholds one valid vote, keeping the original panel size and critical issues. A null score means no majority. `target_met` uses the unrounded median. `widest` compares the spread as a fraction of each axis maximum, ignoring unobserved marks. Without a majority, both lists stay empty. The command writes no files. Keep every vote in the actual decision.
+
 ## Try it
 
 Install SHISAKU in an agent environment with skills and subagents.

@@ -329,5 +329,67 @@ class Rendering(unittest.TestCase):
                 write_reports(out,d)
 
 
+class StressTest(unittest.TestCase):
+    def test_stress_keeps_equal_relative_gaps_with_fractional_marks(self):
+        from scoring import stress
+        raw = example()
+        for review in raw["reviews"]:
+            review["scores"] = [1, 3, 0, 0, 0, 0, 0]
+        raw["reviews"][1]["scores"][:2] = [1.2, 3.15]
+        self.assertEqual([item["axis"] for item in stress(raw)["widest"]], ["本質的価値", "一貫性"])
+
+    def test_stress_uses_the_original_quorum_and_critical_blockers(self):
+        from scoring import stress
+        raw = example()
+        raw["reviews"][0]["scores"][0] = 0
+        raw["reviews"][0]["scores"][1] = 0
+        raw["summary"] = "private text"
+        before = json.dumps(raw)
+        check = stress(raw)
+        self.assertTrue(check["target_met"])
+        self.assertEqual([v["target_met"] for v in check["without"]], [True, False, False])
+        self.assertEqual(check["widest"][0]["axis"], "本質的価値")
+        self.assertEqual(len(check["widest"]), 2)
+        self.assertNotIn("private text", json.dumps(check))
+        self.assertEqual(json.dumps(raw), before)
+        raw["critical"] = ["major issue"]
+        self.assertFalse(any(v["target_met"] for v in stress(raw)["without"]))
+        raw["reviews"][0]["checked"] = False
+        check = stress(raw)
+        self.assertEqual(check["valid"], 2)
+        self.assertEqual(len(check["without"]), 2)
+        self.assertTrue(all(v["score"] is None for v in check["without"]))
+        self.assertEqual(check["widest"], [])
+
+    def test_no_quorum_or_simulation_cannot_generate_a_result(self):
+        from scoring import stress
+        for mode in ("simulation", "parallel"):
+            raw = example()
+            raw["execution"] = mode
+            raw["reviews"] = raw["reviews"][:1]
+            check = stress(raw)
+            self.assertIsNone(check["score"])
+            self.assertEqual((check["without"], check["widest"]), ([], []))
+
+    def test_unobserved_axes_are_not_zeros_and_90_is_not_rounded_up(self):
+        from scoring import stress
+        raw = example()
+        raw["reviews"][0]["scores"][-1] = None
+        for review in raw["reviews"][1:]:
+            review["scores"][0] = 9.99999999
+        check = stress(raw)
+        self.assertEqual(check["widest"][0]["axis"], "本質的価値")
+        self.assertFalse(check["target_met"])
+        self.assertFalse(check["without"][0]["target_met"])
+
+    def test_reading_example_is_an_offline_experiment(self):
+        raw = ROOT / "examples" / "reading" / "ballots.json"
+        data = json.loads(subprocess.check_output(
+            [sys.executable, "-B", str(SKILL/"scripts/shisaku.py"), "stress", str(raw)]))
+        self.assertFalse(data["target_met"])
+        self.assertEqual(data["widest"][0]["axis"], "Coherence")
+        self.assertEqual([v["score"] for v in data["without"]], [None, None])
+
+
 if __name__=='__main__':
     unittest.main()

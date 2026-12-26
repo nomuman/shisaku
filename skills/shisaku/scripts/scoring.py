@@ -1,6 +1,7 @@
 """Pure scoring functions. Verification records are attestations by independent agents."""
 import math
 import statistics
+from fractions import Fraction
 from catalog import CORE, NAMES, roster, rows, sources, require
 
 WEIGHTS = [20,15,15,15,15,10,10]
@@ -162,3 +163,40 @@ def compare(a,b):
                      for x,key in [(a,'before'),(b,'after')]]
     b['target_met']=bool(b['target_met'] and ok and statistics.median(x['after'] for x in pairs)>=90)
     return b
+
+
+def stress(raw):
+    """Test the stability of a single panel without changing the official report."""
+    data = aggregate(raw)
+    summary = {k: data[k] for k in ("execution", "pool", "valid", "score", "target_met")}
+    summary.update(critical_count=len(data["critical"]), without=[], widest=[])
+    if data["score"] is None:
+        return summary
+
+    eligible = [r for r in data["reviews"] if r["status"] == "valid"]
+    for reviewer in eligible:
+        # Keep the original panel size, blockers and unrounded scores.
+        reduced = [b for b in raw["reviews"] if b["id"] != reviewer["id"]]
+        if len(eligible) > 1:
+            trial = aggregate({**raw, "reviews": reduced})
+            score, met = trial["score"], trial["target_met"]
+        else:
+            score, met = None, False
+        summary["without"].append(dict(id=reviewer["id"], score=score, target_met=met))
+
+    widest = 0
+    for i, (axis, maximum) in enumerate(zip(data["axes"], data["weights"])):
+        marks = {r["id"]: r["scores"][i] for r in eligible if r["scores"][i] is not None}
+        if len(marks) < 2:
+            continue
+        lo, hi = min(marks.values()), max(marks.values())
+        gap = (Fraction(str(hi)) - Fraction(str(lo))) / maximum
+        if gap <= 0 or gap < widest:
+            continue
+        if gap > widest:
+            summary["widest"].clear()
+            widest = gap
+        summary["widest"].append(dict(axis=axis, maximum=maximum, low=lo, high=hi,
+            low_ids=[who for who in marks if marks[who] == lo],
+            high_ids=[who for who in marks if marks[who] == hi]))
+    return summary
