@@ -53,7 +53,7 @@ def _citation(source: dict) -> str:
         if (parts.scheme in {"https", "http"} and parts.hostname
                 and parts.username is None and parts.port != 0 and "\\" not in url
                 and url.isprintable() and not any(c.isspace() for c in url)):
-            title = f'<a href="{_text(url)}" target="_blank" rel="noopener noreferrer">{title} ↗</a>'
+            title = f'<a href="{_text(url)}" target="_blank" rel="noopener noreferrer">{title} →</a>'
     except ValueError:
         pass  # Malformed netloc or port.
     locator = " · ".join(_text(source[k]) for k in ("edition", "locator") if source.get(k))
@@ -271,10 +271,15 @@ def render_html(data: dict) -> str:
         title_impact = tr("Human and AI impact", "人間とAIへの影響")
         notes += (f'<details open><summary>{title_impact}</summary>'
                   f'<div class="impact">{impact}</div></details>')
-    template = (Path(__file__).resolve().parents[1] / "references" / "report.html").read_text(encoding="utf-8")
+    skill = Path(__file__).resolve().parents[1]
+    template = (skill / "references" / "report.html").read_text(encoding="utf-8")
+    # Keep the exported HTML portable, including when opened directly via file://.
+    font = (skill / "assets" / "LINESeedJP-Regular.woff2").read_bytes()
+    license_text = (skill / "LINE-Seed-JP-OFL.txt").read_text(encoding="utf-8")
     script = template.split("<script>", 1)[1].split("</script>", 1)[0]
     digest = b64encode(sha256(script.encode("utf-8")).digest()).decode("ascii")
     return Template(template).substitute(
+        font_data=b64encode(font).decode("ascii"), font_license=license_text,
         lang=tr("en", "ja"), digest=digest, title=title, group=group,
         subject=_text(data["subject"]), summary=_text(data["summary"]),
         actions=actions, next_link=f'<a id="steps-link" href="#actions">{next_title}</a>' if actions else "",

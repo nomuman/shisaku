@@ -31,6 +31,15 @@ def example(n=3):
 
 
 class Data(unittest.TestCase):
+    def test_self_contained_typeface(self):
+        import base64
+        page = render_html(aggregate(example()))
+        self.assertIn("font-src data:;", page)
+        self.assertIn('font-family:"LINE Seed JP"', page)
+        data = page.split("data:font/woff2;base64,", 1)[1].split(")", 1)[0]
+        self.assertTrue(base64.b64decode(data, validate=True) == (SKILL / "assets/LINESeedJP-Regular.woff2").read_bytes())
+        self.assertIn("© LY Corporation", page)
+
     def test_published_reading_example(self):
         sample = ROOT / 'examples' / 'reading'
         with tempfile.TemporaryDirectory() as directory:
