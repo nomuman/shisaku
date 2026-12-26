@@ -356,6 +356,21 @@ class Rendering(unittest.TestCase):
             for page in (markdown(comparable), render_html(comparable)):
                 self.assertNotIn(reason, page)
 
+    def test_comparison_cli_writes_paired_gaps_to_report_json(self):
+        before, after = example(), example()
+        before["reviews"][0]["scores"][2] = None
+        after["reviews"][1]["scores"][2] = None
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for name, sample in (("old.json", before), ("new.json", after)):
+                (root / name).write_text(json.dumps(sample), encoding="utf-8")
+            subprocess.run([sys.executable, "-B", SKILL / "scripts/shisaku.py", "report",
+                            "new.json", "--before", "old.json", "--out", "results"],
+                           cwd=root, capture_output=True, check=True)
+            result = json.loads((root / "results/report.json").read_text(encoding="utf-8"))
+            self.assertEqual(result["coverage_gaps"], [])
+            self.assertEqual(result["paired_gaps"], [{"axis": "使いやすさ", "assessed": 1, "needed": 1}])
+
     def test_files(self):
         with tempfile.TemporaryDirectory() as d:
             out=aggregate(example())

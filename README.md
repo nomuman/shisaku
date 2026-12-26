@@ -22,7 +22,7 @@ Use your own raw ballots to check whether the decision depends on one voice. Eac
 
 In the reading example, `coverage_gaps` shows zero valid marks for Originality and one for Well-being. What would readers gain over an ordinary bookmark? Compare the two before claiming novelty.
 
-`assessed` counts valid marks including zero. `needed` tells you how many more assessments would cover a majority of the original panel. In comparisons, `paired_gaps` checks only qualifying pairs that assessed the criterion on both versions. A null list indicates no quorum. An empty list means every criterion had majority coverage. Coverage says nothing about agreement. Scores and verdicts stay unchanged.
+`assessed` counts valid marks including zero. `needed` tells you how many more assessments would cover a majority of the original panel. Run `python3 -B skills/shisaku/scripts/shisaku.py report new.json --before old.json --out results` in a fresh output directory. In `results/report.json`, `paired_gaps` checks only qualifying pairs that assessed the criterion on both versions. A null list indicates no quorum. An empty list means every criterion had majority coverage. Coverage says nothing about agreement. Scores and verdicts stay unchanged.
 
 ## Try it
 
