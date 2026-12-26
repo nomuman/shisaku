@@ -29,6 +29,10 @@ For each reviewer, request the observable evidence, a specific critique, the pri
 - `compare` — Keep the brief, roster, source versions and rubrics fixed. Assess unlabeled alternatives independently. Report paired results only on overlapping criteria using `report --before`. Explain tradeoffs. If there is insufficient overlap, withhold the comparison.
 - `improve` — Only apply changes when explicitly requested and in authorized scope. Preserve the baseline and unrelated edits. Delegate implementation separately from evaluation. Test and fairly compare each revision against the best retained version. Stop at 90/100 with an independent majority and no unresolved critical issue, a plateau, missing comparable evidence, the stated budget, or three revisions, whichever comes first. Retain the best safe version. Do not sacrifice an essential experience for a higher score. Never deploy or publish by default.
 
+## Challenge the result
+
+When a choice hinges on the score, run `python3 -B scripts/shisaku.py stress ballots.json` on one original ballot file at a time. Check which withheld votes would change the decision or leave no majority. Use the widest relative split to locate two opposing observations. Ask what one user action could distinguish them. If the reviewers differ only in degree, say so. Retain all votes and critical issues in the report. Never use this probe to select a more favorable panel.
+
 ## Deliver
 
 Lead with the decision and largest uncertainty. Show evidence-backed tensions, critical issues regardless of score, a minority view when present, a concrete next test and a separate four-part human/AI assessment. Report coverage, abstentions, execution, verifier scope, points before/after debate and any before/after product comparison. Provide readable Markdown and the local HTML and JSON when possible. Keep all output private by default. For adding a thinker or testing fidelity read [contribution and evaluation guide](references/contributing.md).

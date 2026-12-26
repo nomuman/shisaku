@@ -10,7 +10,7 @@ from pathlib import Path
 
 from catalog import CORE, NAMES, dump, load, require, roster, rows, search, validate
 from report import comparison_notice, render_html
-from scoring import MODES, OPS, aggregate, compare, draft
+from scoring import MODES, OPS, aggregate, compare, draft, stress
 
 
 def md(s):
@@ -120,6 +120,8 @@ def main():
     d.add_argument('--lang',default='ja',choices=['en','ja'])
     d.add_argument('--mode',default='custom',choices=MODES)
     d.add_argument('--operation',default='review',choices=OPS)
+    probe = h.add_parser('stress', help='Test missing votes and reveal the widest disagreement')
+    probe.add_argument('ballots', help='Raw ballots from one review')
     r=h.add_parser('report')
     r.add_argument('ballots')
     r.add_argument('--before',help='Earlier raw ballots from the same panel')
@@ -140,6 +142,8 @@ def main():
     if args.cmd=='draft':
         panel=list(CORE) if args.pick=='all' and args.mode=='deep' else (roster() if args.pick=='all' else args.pick.split(','))
         return draft(panel,args.mode,args.lang,args.operation)
+    if args.cmd == 'stress':
+        return stress(load(args.ballots))
     result=aggregate(load(args.ballots))
     if args.before:
         result=compare(aggregate(load(args.before)),result)
