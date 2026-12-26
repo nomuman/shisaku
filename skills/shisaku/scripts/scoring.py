@@ -53,6 +53,19 @@ def draft(panel, mode='custom', lang='ja', operation='review'):
                          for p in panel])
 
 
+def coverage_gaps(data, masks):
+    """Flag thin evidence without assigning values to unobserved criteria."""
+    majority = data["pool"] // 2 + 1
+    if len(masks) < majority:
+        return None
+    gaps = []
+    for axis, observed in zip(data["axes"], zip(*masks)):
+        count = sum(observed)
+        if count < majority:
+            gaps.append(dict(axis=axis, assessed=count, needed=majority - count))
+    return sorted(gaps, key=lambda gap: gap["assessed"])
+
+
 def aggregate(raw):
     lang, mode, panel = raw['lang'],raw['mode'],raw['panel']
     check_panel(mode,panel)
@@ -135,6 +148,8 @@ def aggregate(raw):
                   spread=rate(max(counted)-min(counted)) if counted else None,
                   target_met=bool(ok and statistics.median(counted)>=90 and not raw['critical']),
                   comparison=[])
+    masks = [[score is not None for score in r["scores"]] for r in reports if r["status"] == "valid"]
+    result["coverage_gaps"] = coverage_gaps(result, masks)
     return result
 
 
@@ -143,6 +158,7 @@ def compare(a,b):
     require(set(a['panel'])==set(b['panel']), 'Re-run with identical panel')
     byid={r['id']:r for r in b['reviews'] if r['status']=='valid'}
     pairs=[]
+    masks=[]
     for left in a['reviews']:
         if left['status']!='valid' or left['id'] not in byid:
             continue
@@ -155,9 +171,11 @@ def compare(a,b):
         old,coverage=matched(left)
         new,_=matched(right)
         if coverage>=70:
+            masks.append(both)
             pairs.append(dict(id=left['id'], before=old, after=new, coverage=coverage))
     ok=len(pairs)*2>a['pool']
     b['pairs']=pairs
+    b['paired_gaps'] = coverage_gaps(b, masks)
     b['comparison']=[dict(title=x['title'],score=rate(statistics.median(p[key] for p in pairs)) if ok else None,
                          notes=f"{len(pairs)} / {a['pool']} · "+x['summary'])
                      for x,key in [(a,'before'),(b,'after')]]
@@ -169,7 +187,7 @@ def stress(raw):
     """Test the stability of a single panel without changing the official report."""
     data = aggregate(raw)
     summary = {k: data[k] for k in ("execution", "pool", "valid", "score", "target_met")}
-    summary.update(critical_count=len(data["critical"]), without=[], widest=[])
+    summary.update(coverage_gaps=data["coverage_gaps"], critical_count=len(data["critical"]), without=[], widest=[])
     if data["score"] is None:
         return summary
 

@@ -188,6 +188,43 @@ class Scoring(unittest.TestCase):
             draft(['kukai','spinoza'],'standard')
         self.assertEqual(len(draft(list(CORE),'deep')['reviews']),14)
 
+    def test_perfect_median_with_an_unseen_axis(self):
+        from scoring import stress
+        raw = example(5)
+        raw["reviews"] = raw["reviews"][:4]
+        raw["reviews"][-1]["checked"] = False
+        for ballot in raw["reviews"][:3]:
+            ballot["scores"][4] = None
+        raw["reviews"][0]["scores"][1] = 0
+        raw["reviews"][1]["scores"][1] = None
+        out = aggregate(raw)
+        self.assertEqual(out["score"], 100)
+        self.assertTrue(out["target_met"])
+        expected = [{"axis": "自律性・倫理", "assessed": 0, "needed": 3},
+                    {"axis": "一貫性", "assessed": 2, "needed": 1}]
+        self.assertEqual(out["coverage_gaps"], expected)
+        self.assertEqual(stress(raw)["coverage_gaps"], expected)
+        for render in (markdown, render_html):
+            self.assertIn("自律性・倫理 0/5", render(out))
+        raw["execution"] = "simulation"
+        self.assertIsNone(stress(raw)["coverage_gaps"])
+
+    def test_common_evidence_can_be_sparse_even_when_each_panel_covers_the_axis(self):
+        a, b = example(), example()
+        a["lang"] = b["lang"] = "en"
+        a["reviews"][0]["scores"][2] = None
+        b["reviews"][1]["scores"][2] = None
+        result = compare(aggregate(a), aggregate(b))
+        self.assertEqual(result["coverage_gaps"], [])
+        self.assertEqual(result["paired_gaps"], [{"axis": "Usability", "assessed": 1, "needed": 1}])
+        self.assertEqual(result["comparison"][1]["score"], 100)
+        for render in (markdown, render_html):
+            self.assertIn("Usability 1/3", render(result))
+        for voter in a["reviews"]:
+            voter["scores"][0] = None
+            voter["scores"][1] = None
+        self.assertIsNone(compare(aggregate(a), aggregate(b))["paired_gaps"])
+
     def test_paired_mask(self):
         a,b=example(),example()
         for x,y in zip(a['reviews'],b['reviews']):
@@ -318,6 +355,21 @@ class Rendering(unittest.TestCase):
             comparable = compare(aggregate(before), aggregate(before))
             for page in (markdown(comparable), render_html(comparable)):
                 self.assertNotIn(reason, page)
+
+    def test_comparison_cli_writes_paired_gaps_to_report_json(self):
+        before, after = example(), example()
+        before["reviews"][0]["scores"][2] = None
+        after["reviews"][1]["scores"][2] = None
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for name, sample in (("old.json", before), ("new.json", after)):
+                (root / name).write_text(json.dumps(sample), encoding="utf-8")
+            subprocess.run([sys.executable, "-B", SKILL / "scripts/shisaku.py", "report",
+                            "new.json", "--before", "old.json", "--out", "results"],
+                           cwd=root, capture_output=True, check=True)
+            result = json.loads((root / "results/report.json").read_text(encoding="utf-8"))
+            self.assertEqual(result["coverage_gaps"], [])
+            self.assertEqual(result["paired_gaps"], [{"axis": "使いやすさ", "assessed": 1, "needed": 1}])
 
     def test_files(self):
         with tempfile.TemporaryDirectory() as d:
