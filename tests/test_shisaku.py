@@ -301,6 +301,24 @@ class Rendering(unittest.TestCase):
         self.assertIn("参考点", markdown(out))
         self.assertIn("採点保留", render_html(out))
 
+    def test_comparison_explains_why_two_valid_totals_cannot_be_compared(self):
+        for lang, reason in [('en', '1 of 3 reviewers'), ('ja', '3人中1人')]:
+            before, after = example(), example()
+            before['lang'] = after['lang'] = lang
+            for old, new in zip(before['reviews'][1:], after['reviews'][1:]):
+                old['scores'][0] = None
+                new['scores'][2] = None
+            result = compare(aggregate(before), aggregate(after))
+            self.assertEqual(result['score'], 100)
+            self.assertIsNone(result['comparison'][1]['score'])
+            for page in (markdown(result), render_html(result)):
+                self.assertNotIn('— / 100', page)
+                self.assertIn(reason, page)
+                self.assertIn('70%', page)
+            comparable = compare(aggregate(before), aggregate(before))
+            for page in (markdown(comparable), render_html(comparable)):
+                self.assertNotIn(reason, page)
+
     def test_files(self):
         with tempfile.TemporaryDirectory() as d:
             out=aggregate(example())
